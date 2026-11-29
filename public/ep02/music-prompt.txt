@@ -1,0 +1,21 @@
+provider: lyria
+
+Instrumental underscore for a 197-second short architecture documentary: "AI Is Coming for Architects. So What Exactly Is Our Job Now?". No vocals. It sits under a spoken voiceover, so keep it sparse, mid-low register, nothing busy in the speech frequencies.
+
+Minimalist architectural documentary score: warm felt piano, muted upright bass pulse, crisp pizzicato strings, subtle analog synth arpeggio for technology moments, soft cello swells. Key: D minor moving to F major. Tempo around 92 BPM. Thoughtful, modern, editorial — never cheesy tech-corporate.
+
+Structure (timestamps):
+- 0s–24s: provocative and sharp: ticking muted pulse, sparse felt piano notes, subtle tension.
+- 25s–56s: reflective historical arc: warm cello enters, then strips back to a single exposed piano line as the slices pull away.
+- 57s–82s: sharp and analytical: rhythmic pizzicato and subtle analog pulse, building tension.
+- 83s–105s: grounded shift: deep warm bass and resonant piano chords, authoritative and human.
+- 105s–157s: constructive momentum: layered pizzicato, warm strings, confident forward motion as each pillar locks in.
+- 157s–197s: open and resonant: warm major resolution with a lingering final piano question, fading out cleanly.
+
+--- model notes ---
+[[A0]]
+[[B1]]
+[[C2]]
+[[D3]]
+[[E4]]
+[[F5]]

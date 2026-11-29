@@ -1,0 +1,2346 @@
+{
+ "beats": [
+  {
+   "id": "hook1",
+   "start": 0.5,
+   "end": 13.672,
+   "audio": "ep02/audio/hook1.wav"
+  },
+  {
+   "id": "hook2",
+   "start": 14.172,
+   "end": 24.041,
+   "audio": "ep02/audio/hook2.wav"
+  },
+  {
+   "id": "master",
+   "start": 24.541,
+   "end": 34.932,
+   "audio": "ep02/audio/master.wav"
+  },
+  {
+   "id": "sliced",
+   "start": 35.432,
+   "end": 45.977,
+   "audio": "ep02/audio/sliced.wav"
+  },
+  {
+   "id": "sliver",
+   "start": 46.477,
+   "end": 56.272,
+   "audio": "ep02/audio/sliver.wav"
+  },
+  {
+   "id": "truth1",
+   "start": 56.772,
+   "end": 67.59,
+   "audio": "ep02/audio/truth1.wav"
+  },
+  {
+   "id": "truth2",
+   "start": 68.09,
+   "end": 82.21,
+   "audio": "ep02/audio/truth2.wav"
+  },
+  {
+   "id": "turning",
+   "start": 82.71,
+   "end": 104.663,
+   "audio": "ep02/audio/turning.wav"
+  },
+  {
+   "id": "move1",
+   "start": 105.163,
+   "end": 120.777,
+   "audio": "ep02/audio/move1.wav"
+  },
+  {
+   "id": "move2",
+   "start": 121.277,
+   "end": 128.627,
+   "audio": "ep02/audio/move2.wav"
+  },
+  {
+   "id": "move3",
+   "start": 129.127,
+   "end": 141.133,
+   "audio": "ep02/audio/move3.wav"
+  },
+  {
+   "id": "move4",
+   "start": 141.633,
+   "end": 156.919,
+   "audio": "ep02/audio/move4.wav"
+  },
+  {
+   "id": "outro",
+   "start": 157.419,
+   "end": 191.195,
+   "audio": "ep02/audio/outro.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "Architects,",
+   "startMs": 500,
+   "endMs": 1182
+  },
+  {
+   "text": " I",
+   "startMs": 1591,
+   "endMs": 1851
+  },
+  {
+   "text": " have",
+   "startMs": 1851,
+   "endMs": 2189
+  },
+  {
+   "text": " a",
+   "startMs": 2189,
+   "endMs": 2450
+  },
+  {
+   "text": " serious",
+   "startMs": 2450,
+   "endMs": 2904
+  },
+  {
+   "text": " question",
+   "startMs": 2904,
+   "endMs": 3358
+  },
+  {
+   "text": " for",
+   "startMs": 3358,
+   "endMs": 3619
+  },
+  {
+   "text": " you.",
+   "startMs": 3619,
+   "endMs": 3880
+  },
+  {
+   "text": " If",
+   "startMs": 4114,
+   "endMs": 4384
+  },
+  {
+   "text": " AI",
+   "startMs": 4384,
+   "endMs": 4653
+  },
+  {
+   "text": " can",
+   "startMs": 4653,
+   "endMs": 4923
+  },
+  {
+   "text": " design",
+   "startMs": 4923,
+   "endMs": 5392
+  },
+  {
+   "text": " a",
+   "startMs": 5392,
+   "endMs": 5662
+  },
+  {
+   "text": " building,",
+   "startMs": 5662,
+   "endMs": 6131
+  },
+  {
+   "text": " produce",
+   "startMs": 6331,
+   "endMs": 6854
+  },
+  {
+   "text": " architectural",
+   "startMs": 6854,
+   "endMs": 7871
+  },
+  {
+   "text": " drawings",
+   "startMs": 7871,
+   "endMs": 8318
+  },
+  {
+   "text": " and",
+   "startMs": 8318,
+   "endMs": 8574
+  },
+  {
+   "text": " generate",
+   "startMs": 8574,
+   "endMs": 9287
+  },
+  {
+   "text": " a",
+   "startMs": 9287,
+   "endMs": 9544
+  },
+  {
+   "text": " 3D",
+   "startMs": 9544,
+   "endMs": 9800
+  },
+  {
+   "text": " model",
+   "startMs": 9800,
+   "endMs": 10247
+  },
+  {
+   "text": " in",
+   "startMs": 10247,
+   "endMs": 10504
+  },
+  {
+   "text": " minutes,",
+   "startMs": 10504,
+   "endMs": 11141
+  },
+  {
+   "text": " what",
+   "startMs": 11378,
+   "endMs": 11613
+  },
+  {
+   "text": " exactly",
+   "startMs": 11613,
+   "endMs": 12195
+  },
+  {
+   "text": " are",
+   "startMs": 12195,
+   "endMs": 12499
+  },
+  {
+   "text": " clients",
+   "startMs": 12499,
+   "endMs": 12734
+  },
+  {
+   "text": " still",
+   "startMs": 12734,
+   "endMs": 12968
+  },
+  {
+   "text": " paying",
+   "startMs": 12968,
+   "endMs": 13203
+  },
+  {
+   "text": " us",
+   "startMs": 13203,
+   "endMs": 13438
+  },
+  {
+   "text": " for?",
+   "startMs": 13438,
+   "endMs": 13672
+  },
+  {
+   "text": " I",
+   "startMs": 14172,
+   "endMs": 14383
+  },
+  {
+   "text": " want",
+   "startMs": 14383,
+   "endMs": 14593
+  },
+  {
+   "text": " your",
+   "startMs": 14593,
+   "endMs": 14804
+  },
+  {
+   "text": " honest",
+   "startMs": 14804,
+   "endMs": 15170
+  },
+  {
+   "text": " answer",
+   "startMs": 15170,
+   "endMs": 15536
+  },
+  {
+   "text": " in",
+   "startMs": 15536,
+   "endMs": 15747
+  },
+  {
+   "text": " the",
+   "startMs": 15747,
+   "endMs": 15957
+  },
+  {
+   "text": " comments.",
+   "startMs": 15957,
+   "endMs": 16324
+  },
+  {
+   "text": " Because",
+   "startMs": 16710,
+   "endMs": 17124
+  },
+  {
+   "text": " I",
+   "startMs": 17124,
+   "endMs": 17328
+  },
+  {
+   "text": " think",
+   "startMs": 17328,
+   "endMs": 17531
+  },
+  {
+   "text": " the",
+   "startMs": 17531,
+   "endMs": 17735
+  },
+  {
+   "text": " biggest",
+   "startMs": 17735,
+   "endMs": 18089
+  },
+  {
+   "text": " threat",
+   "startMs": 18089,
+   "endMs": 18293
+  },
+  {
+   "text": " to",
+   "startMs": 18293,
+   "endMs": 18496
+  },
+  {
+   "text": " architecture",
+   "startMs": 18496,
+   "endMs": 19212
+  },
+  {
+   "text": " isn't",
+   "startMs": 19212,
+   "endMs": 19416
+  },
+  {
+   "text": " actually",
+   "startMs": 19416,
+   "endMs": 19921
+  },
+  {
+   "text": " artificial",
+   "startMs": 19921,
+   "endMs": 20576
+  },
+  {
+   "text": " intelligence.",
+   "startMs": 20576,
+   "endMs": 21292
+  },
+  {
+   "text": " It's",
+   "startMs": 21464,
+   "endMs": 21652
+  },
+  {
+   "text": " something",
+   "startMs": 21652,
+   "endMs": 22117
+  },
+  {
+   "text": " we've",
+   "startMs": 22117,
+   "endMs": 22360
+  },
+  {
+   "text": " been",
+   "startMs": 22360,
+   "endMs": 22548
+  },
+  {
+   "text": " doing",
+   "startMs": 22548,
+   "endMs": 22735
+  },
+  {
+   "text": " to",
+   "startMs": 22735,
+   "endMs": 22923
+  },
+  {
+   "text": " ourselves",
+   "startMs": 22923,
+   "endMs": 23388
+  },
+  {
+   "text": " for",
+   "startMs": 23388,
+   "endMs": 23576
+  },
+  {
+   "text": " centuries.",
+   "startMs": 23576,
+   "endMs": 24041
+  },
+  {
+   "text": " Think",
+   "startMs": 24541,
+   "endMs": 24700
+  },
+  {
+   "text": " about",
+   "startMs": 24700,
+   "endMs": 24977
+  },
+  {
+   "text": " it.",
+   "startMs": 24977,
+   "endMs": 25136
+  },
+  {
+   "text": " For",
+   "startMs": 25446,
+   "endMs": 25761
+  },
+  {
+   "text": " centuries,",
+   "startMs": 25761,
+   "endMs": 26544
+  },
+  {
+   "text": " the",
+   "startMs": 26742,
+   "endMs": 26996
+  },
+  {
+   "text": " architect",
+   "startMs": 26996,
+   "endMs": 27627
+  },
+  {
+   "text": " was",
+   "startMs": 27627,
+   "endMs": 27882
+  },
+  {
+   "text": " the",
+   "startMs": 27882,
+   "endMs": 28136
+  },
+  {
+   "text": " Master",
+   "startMs": 28136,
+   "endMs": 28579
+  },
+  {
+   "text": " Builder.",
+   "startMs": 28579,
+   "endMs": 29022
+  },
+  {
+   "text": " One",
+   "startMs": 29287,
+   "endMs": 29631
+  },
+  {
+   "text": " person",
+   "startMs": 29631,
+   "endMs": 30093
+  },
+  {
+   "text": " understood",
+   "startMs": 30093,
+   "endMs": 30752
+  },
+  {
+   "text": " the",
+   "startMs": 30752,
+   "endMs": 31018
+  },
+  {
+   "text": " design,",
+   "startMs": 31018,
+   "endMs": 31480
+  },
+  {
+   "text": " the",
+   "startMs": 31480,
+   "endMs": 31933
+  },
+  {
+   "text": " structure,",
+   "startMs": 31933,
+   "endMs": 32857
+  },
+  {
+   "text": " the",
+   "startMs": 33029,
+   "endMs": 33195
+  },
+  {
+   "text": " materials,",
+   "startMs": 33195,
+   "endMs": 33607
+  },
+  {
+   "text": " the",
+   "startMs": 33786,
+   "endMs": 33963
+  },
+  {
+   "text": " cost",
+   "startMs": 33963,
+   "endMs": 34140
+  },
+  {
+   "text": " and",
+   "startMs": 34140,
+   "endMs": 34317
+  },
+  {
+   "text": " the",
+   "startMs": 34317,
+   "endMs": 34494
+  },
+  {
+   "text": " construction.",
+   "startMs": 34494,
+   "endMs": 34932
+  },
+  {
+   "text": " But",
+   "startMs": 35432,
+   "endMs": 35642
+  },
+  {
+   "text": " gradually,",
+   "startMs": 35642,
+   "endMs": 36163
+  },
+  {
+   "text": " the",
+   "startMs": 36323,
+   "endMs": 36505
+  },
+  {
+   "text": " industry",
+   "startMs": 36505,
+   "endMs": 36957
+  },
+  {
+   "text": " became",
+   "startMs": 36957,
+   "endMs": 37328
+  },
+  {
+   "text": " specialised.",
+   "startMs": 37328,
+   "endMs": 37915
+  },
+  {
+   "text": " Contractors",
+   "startMs": 38244,
+   "endMs": 38920
+  },
+  {
+   "text": " took",
+   "startMs": 38920,
+   "endMs": 39193
+  },
+  {
+   "text": " over",
+   "startMs": 39193,
+   "endMs": 39667
+  },
+  {
+   "text": " construction.",
+   "startMs": 39667,
+   "endMs": 40343
+  },
+  {
+   "text": " Quantity",
+   "startMs": 40507,
+   "endMs": 41043
+  },
+  {
+   "text": " surveyors",
+   "startMs": 41043,
+   "endMs": 41419
+  },
+  {
+   "text": " took",
+   "startMs": 41419,
+   "endMs": 41635
+  },
+  {
+   "text": " over",
+   "startMs": 41635,
+   "endMs": 42011
+  },
+  {
+   "text": " cost",
+   "startMs": 42011,
+   "endMs": 42227
+  },
+  {
+   "text": " management.",
+   "startMs": 42227,
+   "endMs": 42923
+  },
+  {
+   "text": " Interior",
+   "startMs": 43300,
+   "endMs": 43952
+  },
+  {
+   "text": " designers",
+   "startMs": 43952,
+   "endMs": 44604
+  },
+  {
+   "text": " took",
+   "startMs": 44604,
+   "endMs": 44867
+  },
+  {
+   "text": " over",
+   "startMs": 44867,
+   "endMs": 45325
+  },
+  {
+   "text": " interiors.",
+   "startMs": 45325,
+   "endMs": 45977
+  },
+  {
+   "text": " And",
+   "startMs": 46477,
+   "endMs": 46732
+  },
+  {
+   "text": " architects",
+   "startMs": 46732,
+   "endMs": 47364
+  },
+  {
+   "text": " became",
+   "startMs": 47364,
+   "endMs": 47883
+  },
+  {
+   "text": " increasingly",
+   "startMs": 47883,
+   "endMs": 48704
+  },
+  {
+   "text": " identified",
+   "startMs": 48704,
+   "endMs": 49525
+  },
+  {
+   "text": " with",
+   "startMs": 49525,
+   "endMs": 49780
+  },
+  {
+   "text": " one",
+   "startMs": 49780,
+   "endMs": 50110
+  },
+  {
+   "text": " thing:",
+   "startMs": 50110,
+   "endMs": 50365
+  },
+  {
+   "text": " design.",
+   "startMs": 50690,
+   "endMs": 51121
+  },
+  {
+   "text": " Now,",
+   "startMs": 51813,
+   "endMs": 52048
+  },
+  {
+   "text": " AI",
+   "startMs": 52048,
+   "endMs": 52324
+  },
+  {
+   "text": " is",
+   "startMs": 52324,
+   "endMs": 52600
+  },
+  {
+   "text": " coming",
+   "startMs": 52600,
+   "endMs": 53081
+  },
+  {
+   "text": " for",
+   "startMs": 53081,
+   "endMs": 53358
+  },
+  {
+   "text": " that",
+   "startMs": 53358,
+   "endMs": 53634
+  },
+  {
+   "text": " too.",
+   "startMs": 53634,
+   "endMs": 53911
+  },
+  {
+   "text": " So,",
+   "startMs": 54227,
+   "endMs": 54443
+  },
+  {
+   "text": " are",
+   "startMs": 54651,
+   "endMs": 54855
+  },
+  {
+   "text": " we",
+   "startMs": 54855,
+   "endMs": 55012
+  },
+  {
+   "text": " about",
+   "startMs": 55012,
+   "endMs": 55287
+  },
+  {
+   "text": " to",
+   "startMs": 55287,
+   "endMs": 55444
+  },
+  {
+   "text": " become",
+   "startMs": 55444,
+   "endMs": 55765
+  },
+  {
+   "text": " irrelevant?",
+   "startMs": 55765,
+   "endMs": 56272
+  },
+  {
+   "text": " Here's",
+   "startMs": 56772,
+   "endMs": 57208
+  },
+  {
+   "text": " where",
+   "startMs": 57208,
+   "endMs": 57533
+  },
+  {
+   "text": " things",
+   "startMs": 57533,
+   "endMs": 57784
+  },
+  {
+   "text": " get",
+   "startMs": 57784,
+   "endMs": 58034
+  },
+  {
+   "text": " interesting.",
+   "startMs": 58034,
+   "endMs": 58841
+  },
+  {
+   "text": " AI",
+   "startMs": 59355,
+   "endMs": 59646
+  },
+  {
+   "text": " isn't",
+   "startMs": 59646,
+   "endMs": 59936
+  },
+  {
+   "text": " necessarily",
+   "startMs": 59936,
+   "endMs": 61086
+  },
+  {
+   "text": " replacing",
+   "startMs": 61086,
+   "endMs": 61806
+  },
+  {
+   "text": " the",
+   "startMs": 61806,
+   "endMs": 62096
+  },
+  {
+   "text": " architect.",
+   "startMs": 62096,
+   "endMs": 62817
+  },
+  {
+   "text": " It's",
+   "startMs": 63134,
+   "endMs": 63362
+  },
+  {
+   "text": " exposing",
+   "startMs": 63362,
+   "endMs": 63929
+  },
+  {
+   "text": " how",
+   "startMs": 63929,
+   "endMs": 64157
+  },
+  {
+   "text": " much",
+   "startMs": 64157,
+   "endMs": 64385
+  },
+  {
+   "text": " of",
+   "startMs": 64385,
+   "endMs": 64613
+  },
+  {
+   "text": " our",
+   "startMs": 64613,
+   "endMs": 64842
+  },
+  {
+   "text": " professional",
+   "startMs": 64842,
+   "endMs": 65577
+  },
+  {
+   "text": " value",
+   "startMs": 65577,
+   "endMs": 65873
+  },
+  {
+   "text": " we've",
+   "startMs": 65873,
+   "endMs": 66169
+  },
+  {
+   "text": " tied",
+   "startMs": 66169,
+   "endMs": 66397
+  },
+  {
+   "text": " to",
+   "startMs": 66397,
+   "endMs": 66626
+  },
+  {
+   "text": " producing",
+   "startMs": 66626,
+   "endMs": 67192
+  },
+  {
+   "text": " drawings.",
+   "startMs": 67192,
+   "endMs": 67590
+  },
+  {
+   "text": " Think",
+   "startMs": 68090,
+   "endMs": 68201
+  },
+  {
+   "text": " about",
+   "startMs": 68201,
+   "endMs": 68396
+  },
+  {
+   "text": " it.",
+   "startMs": 68396,
+   "endMs": 68507
+  },
+  {
+   "text": " If",
+   "startMs": 68871,
+   "endMs": 69103
+  },
+  {
+   "text": " a",
+   "startMs": 69103,
+   "endMs": 69336
+  },
+  {
+   "text": " task",
+   "startMs": 69336,
+   "endMs": 69568
+  },
+  {
+   "text": " that",
+   "startMs": 69568,
+   "endMs": 69800
+  },
+  {
+   "text": " previously",
+   "startMs": 69800,
+   "endMs": 70375
+  },
+  {
+   "text": " took",
+   "startMs": 70375,
+   "endMs": 70607
+  },
+  {
+   "text": " you",
+   "startMs": 70607,
+   "endMs": 70839
+  },
+  {
+   "text": " three",
+   "startMs": 70839,
+   "endMs": 71072
+  },
+  {
+   "text": " days",
+   "startMs": 71072,
+   "endMs": 71304
+  },
+  {
+   "text": " can",
+   "startMs": 71304,
+   "endMs": 71536
+  },
+  {
+   "text": " now",
+   "startMs": 71536,
+   "endMs": 71768
+  },
+  {
+   "text": " be",
+   "startMs": 71768,
+   "endMs": 72000
+  },
+  {
+   "text": " completed",
+   "startMs": 72000,
+   "endMs": 72575
+  },
+  {
+   "text": " in",
+   "startMs": 72575,
+   "endMs": 72808
+  },
+  {
+   "text": " thirty",
+   "startMs": 72808,
+   "endMs": 73211
+  },
+  {
+   "text": " minutes,",
+   "startMs": 73211,
+   "endMs": 73787
+  },
+  {
+   "text": " should",
+   "startMs": 73787,
+   "endMs": 74001
+  },
+  {
+   "text": " your",
+   "startMs": 74001,
+   "endMs": 74216
+  },
+  {
+   "text": " client",
+   "startMs": 74216,
+   "endMs": 74430
+  },
+  {
+   "text": " still",
+   "startMs": 74430,
+   "endMs": 74644
+  },
+  {
+   "text": " be",
+   "startMs": 74644,
+   "endMs": 74858
+  },
+  {
+   "text": " paying",
+   "startMs": 74858,
+   "endMs": 75073
+  },
+  {
+   "text": " you",
+   "startMs": 75073,
+   "endMs": 75287
+  },
+  {
+   "text": " for",
+   "startMs": 75287,
+   "endMs": 75501
+  },
+  {
+   "text": " three",
+   "startMs": 75501,
+   "endMs": 75715
+  },
+  {
+   "text": " days",
+   "startMs": 75715,
+   "endMs": 75930
+  },
+  {
+   "text": " of",
+   "startMs": 75930,
+   "endMs": 76144
+  },
+  {
+   "text": " work?",
+   "startMs": 76144,
+   "endMs": 76358
+  },
+  {
+   "text": " And",
+   "startMs": 76810,
+   "endMs": 77033
+  },
+  {
+   "text": " if",
+   "startMs": 77033,
+   "endMs": 77255
+  },
+  {
+   "text": " you're",
+   "startMs": 77255,
+   "endMs": 77543
+  },
+  {
+   "text": " charging",
+   "startMs": 77543,
+   "endMs": 77930
+  },
+  {
+   "text": " only",
+   "startMs": 77930,
+   "endMs": 78316
+  },
+  {
+   "text": " for",
+   "startMs": 78316,
+   "endMs": 78539
+  },
+  {
+   "text": " the",
+   "startMs": 78539,
+   "endMs": 78761
+  },
+  {
+   "text": " hours",
+   "startMs": 78761,
+   "endMs": 78983
+  },
+  {
+   "text": " you",
+   "startMs": 78983,
+   "endMs": 79205
+  },
+  {
+   "text": " spend",
+   "startMs": 79205,
+   "endMs": 79428
+  },
+  {
+   "text": " drawing,",
+   "startMs": 79428,
+   "endMs": 79814
+  },
+  {
+   "text": " you",
+   "startMs": 79814,
+   "endMs": 80037
+  },
+  {
+   "text": " might",
+   "startMs": 80037,
+   "endMs": 80259
+  },
+  {
+   "text": " have",
+   "startMs": 80259,
+   "endMs": 80547
+  },
+  {
+   "text": " a",
+   "startMs": 80547,
+   "endMs": 80769
+  },
+  {
+   "text": " much",
+   "startMs": 80769,
+   "endMs": 80991
+  },
+  {
+   "text": " bigger",
+   "startMs": 80991,
+   "endMs": 81378
+  },
+  {
+   "text": " problem",
+   "startMs": 81378,
+   "endMs": 81765
+  },
+  {
+   "text": " than",
+   "startMs": 81765,
+   "endMs": 81987
+  },
+  {
+   "text": " AI.",
+   "startMs": 81987,
+   "endMs": 82210
+  },
+  {
+   "text": " Because",
+   "startMs": 82710,
+   "endMs": 83103
+  },
+  {
+   "text": " generating",
+   "startMs": 83103,
+   "endMs": 83726
+  },
+  {
+   "text": " a",
+   "startMs": 83726,
+   "endMs": 83919
+  },
+  {
+   "text": " building",
+   "startMs": 83919,
+   "endMs": 84256
+  },
+  {
+   "text": " is",
+   "startMs": 84256,
+   "endMs": 84449
+  },
+  {
+   "text": " not",
+   "startMs": 84449,
+   "endMs": 84642
+  },
+  {
+   "text": " the",
+   "startMs": 84642,
+   "endMs": 84835
+  },
+  {
+   "text": " same",
+   "startMs": 84835,
+   "endMs": 85086
+  },
+  {
+   "text": " as",
+   "startMs": 85086,
+   "endMs": 85279
+  },
+  {
+   "text": " taking",
+   "startMs": 85279,
+   "endMs": 85615
+  },
+  {
+   "text": " responsibility",
+   "startMs": 85615,
+   "endMs": 86524
+  },
+  {
+   "text": " for",
+   "startMs": 86524,
+   "endMs": 86718
+  },
+  {
+   "text": " one.",
+   "startMs": 86718,
+   "endMs": 86968
+  },
+  {
+   "text": " AI",
+   "startMs": 87396,
+   "endMs": 87723
+  },
+  {
+   "text": " can",
+   "startMs": 87723,
+   "endMs": 88049
+  },
+  {
+   "text": " suggest",
+   "startMs": 88049,
+   "endMs": 88617
+  },
+  {
+   "text": " a",
+   "startMs": 88617,
+   "endMs": 88944
+  },
+  {
+   "text": " design.",
+   "startMs": 88944,
+   "endMs": 89512
+  },
+  {
+   "text": " But",
+   "startMs": 89850,
+   "endMs": 90142
+  },
+  {
+   "text": " who",
+   "startMs": 90142,
+   "endMs": 90435
+  },
+  {
+   "text": " understands",
+   "startMs": 90435,
+   "endMs": 91161
+  },
+  {
+   "text": " the",
+   "startMs": 91161,
+   "endMs": 91454
+  },
+  {
+   "text": " client's",
+   "startMs": 91454,
+   "endMs": 91746
+  },
+  {
+   "text": " actual",
+   "startMs": 91746,
+   "endMs": 92256
+  },
+  {
+   "text": " needs?",
+   "startMs": 92256,
+   "endMs": 92548
+  },
+  {
+   "text": " Who",
+   "startMs": 92829,
+   "endMs": 93065
+  },
+  {
+   "text": " navigates",
+   "startMs": 93065,
+   "endMs": 93826
+  },
+  {
+   "text": " regulations,",
+   "startMs": 93826,
+   "endMs": 94586
+  },
+  {
+   "text": " coordinates",
+   "startMs": 94586,
+   "endMs": 96080
+  },
+  {
+   "text": " consultants,",
+   "startMs": 96080,
+   "endMs": 97230
+  },
+  {
+   "text": " evaluates",
+   "startMs": 97405,
+   "endMs": 98037
+  },
+  {
+   "text": " risks,",
+   "startMs": 98037,
+   "endMs": 98234
+  },
+  {
+   "text": " makes",
+   "startMs": 98234,
+   "endMs": 98532
+  },
+  {
+   "text": " decisions",
+   "startMs": 98532,
+   "endMs": 98958
+  },
+  {
+   "text": " on",
+   "startMs": 98958,
+   "endMs": 99130
+  },
+  {
+   "text": " site",
+   "startMs": 99130,
+   "endMs": 99353
+  },
+  {
+   "text": " and",
+   "startMs": 99353,
+   "endMs": 99524
+  },
+  {
+   "text": " takes",
+   "startMs": 99524,
+   "endMs": 99823
+  },
+  {
+   "text": " professional",
+   "startMs": 99823,
+   "endMs": 100376
+  },
+  {
+   "text": " responsibility",
+   "startMs": 100376,
+   "endMs": 101184
+  },
+  {
+   "text": " when",
+   "startMs": 101184,
+   "endMs": 101356
+  },
+  {
+   "text": " something",
+   "startMs": 101356,
+   "endMs": 101782
+  },
+  {
+   "text": " goes",
+   "startMs": 101782,
+   "endMs": 101953
+  },
+  {
+   "text": " wrong?",
+   "startMs": 101953,
+   "endMs": 102125
+  },
+  {
+   "text": " That's",
+   "startMs": 102554,
+   "endMs": 102762
+  },
+  {
+   "text": " where",
+   "startMs": 102762,
+   "endMs": 103033
+  },
+  {
+   "text": " the",
+   "startMs": 103033,
+   "endMs": 103241
+  },
+  {
+   "text": " architect's",
+   "startMs": 103241,
+   "endMs": 103759
+  },
+  {
+   "text": " value",
+   "startMs": 103759,
+   "endMs": 104029
+  },
+  {
+   "text": " must",
+   "startMs": 104029,
+   "endMs": 104238
+  },
+  {
+   "text": " evolve.",
+   "startMs": 104238,
+   "endMs": 104663
+  },
+  {
+   "text": " So,",
+   "startMs": 105163,
+   "endMs": 105493
+  },
+  {
+   "text": " what",
+   "startMs": 105730,
+   "endMs": 106054
+  },
+  {
+   "text": " should",
+   "startMs": 106054,
+   "endMs": 106377
+  },
+  {
+   "text": " architects",
+   "startMs": 106377,
+   "endMs": 107181
+  },
+  {
+   "text": " do?",
+   "startMs": 107181,
+   "endMs": 107504
+  },
+  {
+   "text": " I",
+   "startMs": 108073,
+   "endMs": 108393
+  },
+  {
+   "text": " think",
+   "startMs": 108393,
+   "endMs": 108714
+  },
+  {
+   "text": " there",
+   "startMs": 108714,
+   "endMs": 109128
+  },
+  {
+   "text": " are",
+   "startMs": 109128,
+   "endMs": 109543
+  },
+  {
+   "text": " four",
+   "startMs": 109543,
+   "endMs": 109863
+  },
+  {
+   "text": " major",
+   "startMs": 109863,
+   "endMs": 110421
+  },
+  {
+   "text": " opportunities.",
+   "startMs": 110421,
+   "endMs": 111689
+  },
+  {
+   "text": " First,",
+   "startMs": 112127,
+   "endMs": 113662
+  },
+  {
+   "text": " stop",
+   "startMs": 114128,
+   "endMs": 114517
+  },
+  {
+   "text": " selling",
+   "startMs": 114517,
+   "endMs": 115193
+  },
+  {
+   "text": " drawings.",
+   "startMs": 115193,
+   "endMs": 115869
+  },
+  {
+   "text": " Start",
+   "startMs": 116085,
+   "endMs": 116225
+  },
+  {
+   "text": " selling",
+   "startMs": 116225,
+   "endMs": 116468
+  },
+  {
+   "text": " outcomes.",
+   "startMs": 116468,
+   "endMs": 116814
+  },
+  {
+   "text": " Feasibility,",
+   "startMs": 116977,
+   "endMs": 117952
+  },
+  {
+   "text": " problem-solving,",
+   "startMs": 117952,
+   "endMs": 118745
+  },
+  {
+   "text": " strategic",
+   "startMs": 118745,
+   "endMs": 119356
+  },
+  {
+   "text": " design",
+   "startMs": 119356,
+   "endMs": 119784
+  },
+  {
+   "text": " and",
+   "startMs": 119784,
+   "endMs": 120030
+  },
+  {
+   "text": " value",
+   "startMs": 120030,
+   "endMs": 120349
+  },
+  {
+   "text": " creation.",
+   "startMs": 120349,
+   "endMs": 120777
+  },
+  {
+   "text": " Second,",
+   "startMs": 121277,
+   "endMs": 121723
+  },
+  {
+   "text": " move",
+   "startMs": 121723,
+   "endMs": 122020
+  },
+  {
+   "text": " closer",
+   "startMs": 122020,
+   "endMs": 122420
+  },
+  {
+   "text": " to",
+   "startMs": 122420,
+   "endMs": 122650
+  },
+  {
+   "text": " the",
+   "startMs": 122650,
+   "endMs": 122880
+  },
+  {
+   "text": " business",
+   "startMs": 122880,
+   "endMs": 123450
+  },
+  {
+   "text": " of",
+   "startMs": 123450,
+   "endMs": 123680
+  },
+  {
+   "text": " building.",
+   "startMs": 123680,
+   "endMs": 124080
+  },
+  {
+   "text": " Explore",
+   "startMs": 124531,
+   "endMs": 125191
+  },
+  {
+   "text": " design-build,",
+   "startMs": 125191,
+   "endMs": 125995
+  },
+  {
+   "text": " real",
+   "startMs": 126250,
+   "endMs": 126444
+  },
+  {
+   "text": " estate",
+   "startMs": 126444,
+   "endMs": 126840
+  },
+  {
+   "text": " development",
+   "startMs": 126840,
+   "endMs": 127467
+  },
+  {
+   "text": " and",
+   "startMs": 127467,
+   "endMs": 127662
+  },
+  {
+   "text": " property",
+   "startMs": 127662,
+   "endMs": 128144
+  },
+  {
+   "text": " investment.",
+   "startMs": 128144,
+   "endMs": 128627
+  },
+  {
+   "text": " Third,",
+   "startMs": 129127,
+   "endMs": 130244
+  },
+  {
+   "text": " become",
+   "startMs": 130428,
+   "endMs": 130784
+  },
+  {
+   "text": " orchestrators",
+   "startMs": 130784,
+   "endMs": 131347
+  },
+  {
+   "text": " of",
+   "startMs": 131347,
+   "endMs": 131521
+  },
+  {
+   "text": " technology.",
+   "startMs": 131521,
+   "endMs": 132084
+  },
+  {
+   "text": " Understand",
+   "startMs": 132688,
+   "endMs": 133659
+  },
+  {
+   "text": " AI,",
+   "startMs": 133659,
+   "endMs": 134049
+  },
+  {
+   "text": " BIM,",
+   "startMs": 134285,
+   "endMs": 134551
+  },
+  {
+   "text": " computational",
+   "startMs": 134551,
+   "endMs": 135589
+  },
+  {
+   "text": " design",
+   "startMs": 135589,
+   "endMs": 136045
+  },
+  {
+   "text": " and",
+   "startMs": 136045,
+   "endMs": 136307
+  },
+  {
+   "text": " automation.",
+   "startMs": 136307,
+   "endMs": 137151
+  },
+  {
+   "text": " Don't",
+   "startMs": 137448,
+   "endMs": 137697
+  },
+  {
+   "text": " just",
+   "startMs": 137697,
+   "endMs": 137946
+  },
+  {
+   "text": " use",
+   "startMs": 137946,
+   "endMs": 138268
+  },
+  {
+   "text": " these",
+   "startMs": 138268,
+   "endMs": 138590
+  },
+  {
+   "text": " tools.",
+   "startMs": 138590,
+   "endMs": 138839
+  },
+  {
+   "text": " Learn",
+   "startMs": 138839,
+   "endMs": 139088
+  },
+  {
+   "text": " how",
+   "startMs": 139088,
+   "endMs": 139337
+  },
+  {
+   "text": " to",
+   "startMs": 139337,
+   "endMs": 139585
+  },
+  {
+   "text": " direct",
+   "startMs": 139585,
+   "endMs": 140018
+  },
+  {
+   "text": " and",
+   "startMs": 140018,
+   "endMs": 140267
+  },
+  {
+   "text": " verify",
+   "startMs": 140267,
+   "endMs": 140884
+  },
+  {
+   "text": " them.",
+   "startMs": 140884,
+   "endMs": 141133
+  },
+  {
+   "text": " Fourth,",
+   "startMs": 141633,
+   "endMs": 142127
+  },
+  {
+   "text": " diversify.",
+   "startMs": 142327,
+   "endMs": 144773
+  },
+  {
+   "text": " Explore",
+   "startMs": 144949,
+   "endMs": 145800
+  },
+  {
+   "text": " proptech,",
+   "startMs": 145800,
+   "endMs": 146528
+  },
+  {
+   "text": " sustainable",
+   "startMs": 146798,
+   "endMs": 147881
+  },
+  {
+   "text": " building",
+   "startMs": 147881,
+   "endMs": 148560
+  },
+  {
+   "text": " consultancy,",
+   "startMs": 148560,
+   "endMs": 149817
+  },
+  {
+   "text": " furniture",
+   "startMs": 150073,
+   "endMs": 150508
+  },
+  {
+   "text": " and",
+   "startMs": 150508,
+   "endMs": 150665
+  },
+  {
+   "text": " product",
+   "startMs": 150665,
+   "endMs": 150937
+  },
+  {
+   "text": " design,",
+   "startMs": 150937,
+   "endMs": 151210
+  },
+  {
+   "text": " architectural",
+   "startMs": 151675,
+   "endMs": 152275
+  },
+  {
+   "text": " education",
+   "startMs": 152275,
+   "endMs": 152763
+  },
+  {
+   "text": " and",
+   "startMs": 152763,
+   "endMs": 152914
+  },
+  {
+   "text": " digital",
+   "startMs": 152914,
+   "endMs": 153290
+  },
+  {
+   "text": " products.",
+   "startMs": 153290,
+   "endMs": 153554
+  },
+  {
+   "text": " The",
+   "startMs": 153554,
+   "endMs": 153705
+  },
+  {
+   "text": " goal",
+   "startMs": 153705,
+   "endMs": 153856
+  },
+  {
+   "text": " is",
+   "startMs": 153856,
+   "endMs": 154008
+  },
+  {
+   "text": " not",
+   "startMs": 154008,
+   "endMs": 154159
+  },
+  {
+   "text": " to",
+   "startMs": 154159,
+   "endMs": 154311
+  },
+  {
+   "text": " abandon",
+   "startMs": 154311,
+   "endMs": 154686
+  },
+  {
+   "text": " architecture.",
+   "startMs": 154686,
+   "endMs": 155219
+  },
+  {
+   "text": " It's",
+   "startMs": 155219,
+   "endMs": 155371
+  },
+  {
+   "text": " to",
+   "startMs": 155371,
+   "endMs": 155522
+  },
+  {
+   "text": " expand",
+   "startMs": 155522,
+   "endMs": 155786
+  },
+  {
+   "text": " what",
+   "startMs": 155786,
+   "endMs": 155937
+  },
+  {
+   "text": " being",
+   "startMs": 155937,
+   "endMs": 156088
+  },
+  {
+   "text": " an",
+   "startMs": 156088,
+   "endMs": 156240
+  },
+  {
+   "text": " architect",
+   "startMs": 156240,
+   "endMs": 156616
+  },
+  {
+   "text": " can",
+   "startMs": 156616,
+   "endMs": 156767
+  },
+  {
+   "text": " mean.",
+   "startMs": 156767,
+   "endMs": 156919
+  },
+  {
+   "text": " Maybe",
+   "startMs": 157419,
+   "endMs": 157724
+  },
+  {
+   "text": " the",
+   "startMs": 157724,
+   "endMs": 157959
+  },
+  {
+   "text": " future",
+   "startMs": 157959,
+   "endMs": 158439
+  },
+  {
+   "text": " doesn't",
+   "startMs": 158439,
+   "endMs": 158674
+  },
+  {
+   "text": " belong",
+   "startMs": 158674,
+   "endMs": 159084
+  },
+  {
+   "text": " to",
+   "startMs": 159084,
+   "endMs": 159319
+  },
+  {
+   "text": " the",
+   "startMs": 159319,
+   "endMs": 159554
+  },
+  {
+   "text": " architect",
+   "startMs": 159554,
+   "endMs": 160139
+  },
+  {
+   "text": " who",
+   "startMs": 160139,
+   "endMs": 160374
+  },
+  {
+   "text": " can",
+   "startMs": 160374,
+   "endMs": 160609
+  },
+  {
+   "text": " draw",
+   "startMs": 160609,
+   "endMs": 160845
+  },
+  {
+   "text": " the",
+   "startMs": 160845,
+   "endMs": 161080
+  },
+  {
+   "text": " fastest.",
+   "startMs": 161080,
+   "endMs": 161490
+  },
+  {
+   "text": " Maybe",
+   "startMs": 161757,
+   "endMs": 162442
+  },
+  {
+   "text": " it",
+   "startMs": 162442,
+   "endMs": 162971
+  },
+  {
+   "text": " belongs",
+   "startMs": 162971,
+   "endMs": 163892
+  },
+  {
+   "text": " to",
+   "startMs": 163892,
+   "endMs": 164420
+  },
+  {
+   "text": " the",
+   "startMs": 164420,
+   "endMs": 164949
+  },
+  {
+   "text": " architect",
+   "startMs": 164949,
+   "endMs": 166261
+  },
+  {
+   "text": " who",
+   "startMs": 166261,
+   "endMs": 166790
+  },
+  {
+   "text": " understands",
+   "startMs": 166790,
+   "endMs": 168102
+  },
+  {
+   "text": " the",
+   "startMs": 168102,
+   "endMs": 168631
+  },
+  {
+   "text": " entire",
+   "startMs": 168631,
+   "endMs": 169708
+  },
+  {
+   "text": " process,",
+   "startMs": 169708,
+   "endMs": 170628
+  },
+  {
+   "text": " makes",
+   "startMs": 170848,
+   "endMs": 171650
+  },
+  {
+   "text": " better",
+   "startMs": 171650,
+   "endMs": 172451
+  },
+  {
+   "text": " decisions",
+   "startMs": 172451,
+   "endMs": 173594
+  },
+  {
+   "text": " and",
+   "startMs": 173594,
+   "endMs": 174054
+  },
+  {
+   "text": " knows",
+   "startMs": 174054,
+   "endMs": 174515
+  },
+  {
+   "text": " how",
+   "startMs": 174515,
+   "endMs": 174975
+  },
+  {
+   "text": " to",
+   "startMs": 174975,
+   "endMs": 175436
+  },
+  {
+   "text": " bring",
+   "startMs": 175436,
+   "endMs": 175896
+  },
+  {
+   "text": " people,",
+   "startMs": 175896,
+   "endMs": 176493
+  },
+  {
+   "text": " technology",
+   "startMs": 176839,
+   "endMs": 177211
+  },
+  {
+   "text": " and",
+   "startMs": 177211,
+   "endMs": 177327
+  },
+  {
+   "text": " buildings",
+   "startMs": 177327,
+   "endMs": 177528
+  },
+  {
+   "text": " together.",
+   "startMs": 177528,
+   "endMs": 177814
+  },
+  {
+   "text": " AI",
+   "startMs": 178260,
+   "endMs": 178401
+  },
+  {
+   "text": " might",
+   "startMs": 178401,
+   "endMs": 178541
+  },
+  {
+   "text": " actually",
+   "startMs": 178541,
+   "endMs": 178889
+  },
+  {
+   "text": " give",
+   "startMs": 178889,
+   "endMs": 179071
+  },
+  {
+   "text": " us",
+   "startMs": 179071,
+   "endMs": 179212
+  },
+  {
+   "text": " an",
+   "startMs": 179212,
+   "endMs": 179352
+  },
+  {
+   "text": " opportunity",
+   "startMs": 179352,
+   "endMs": 179909
+  },
+  {
+   "text": " to",
+   "startMs": 179909,
+   "endMs": 180049
+  },
+  {
+   "text": " reclaim",
+   "startMs": 180049,
+   "endMs": 180294
+  },
+  {
+   "text": " some",
+   "startMs": 180294,
+   "endMs": 180476
+  },
+  {
+   "text": " of",
+   "startMs": 180476,
+   "endMs": 180616
+  },
+  {
+   "text": " the",
+   "startMs": 180616,
+   "endMs": 180757
+  },
+  {
+   "text": " territory",
+   "startMs": 180757,
+   "endMs": 181209
+  },
+  {
+   "text": " we've",
+   "startMs": 181209,
+   "endMs": 181391
+  },
+  {
+   "text": " gradually",
+   "startMs": 181391,
+   "endMs": 181740
+  },
+  {
+   "text": " lost.",
+   "startMs": 181740,
+   "endMs": 181880
+  },
+  {
+   "text": " But",
+   "startMs": 181880,
+   "endMs": 182020
+  },
+  {
+   "text": " here's",
+   "startMs": 182020,
+   "endMs": 182265
+  },
+  {
+   "text": " my",
+   "startMs": 182265,
+   "endMs": 182405
+  },
+  {
+   "text": " question:",
+   "startMs": 182405,
+   "endMs": 182650
+  },
+  {
+   "text": " Are",
+   "startMs": 182650,
+   "endMs": 182796
+  },
+  {
+   "text": " we",
+   "startMs": 182796,
+   "endMs": 182909
+  },
+  {
+   "text": " training",
+   "startMs": 182909,
+   "endMs": 183105
+  },
+  {
+   "text": " architects",
+   "startMs": 183105,
+   "endMs": 183386
+  },
+  {
+   "text": " to",
+   "startMs": 183386,
+   "endMs": 183498
+  },
+  {
+   "text": " become",
+   "startMs": 183498,
+   "endMs": 183728
+  },
+  {
+   "text": " Master",
+   "startMs": 183728,
+   "endMs": 183925
+  },
+  {
+   "text": " Builders",
+   "startMs": 183925,
+   "endMs": 184121
+  },
+  {
+   "text": " again,",
+   "startMs": 184121,
+   "endMs": 184318
+  },
+  {
+   "text": " or",
+   "startMs": 184966,
+   "endMs": 185039
+  },
+  {
+   "text": " are",
+   "startMs": 185039,
+   "endMs": 185135
+  },
+  {
+   "text": " we",
+   "startMs": 185135,
+   "endMs": 185208
+  },
+  {
+   "text": " training",
+   "startMs": 185208,
+   "endMs": 185336
+  },
+  {
+   "text": " them",
+   "startMs": 185336,
+   "endMs": 185410
+  },
+  {
+   "text": " to",
+   "startMs": 185410,
+   "endMs": 185483
+  },
+  {
+   "text": " become",
+   "startMs": 185483,
+   "endMs": 185633
+  },
+  {
+   "text": " better",
+   "startMs": 185633,
+   "endMs": 185761
+  },
+  {
+   "text": " draftsmen?",
+   "startMs": 185761,
+   "endMs": 185890
+  },
+  {
+   "text": " Let",
+   "startMs": 186056,
+   "endMs": 186210
+  },
+  {
+   "text": " me",
+   "startMs": 186210,
+   "endMs": 186363
+  },
+  {
+   "text": " know",
+   "startMs": 186363,
+   "endMs": 186516
+  },
+  {
+   "text": " what",
+   "startMs": 186516,
+   "endMs": 186670
+  },
+  {
+   "text": " you",
+   "startMs": 186670,
+   "endMs": 186823
+  },
+  {
+   "text": " think.",
+   "startMs": 186823,
+   "endMs": 186976
+  },
+  {
+   "text": " And",
+   "startMs": 186976,
+   "endMs": 187130
+  },
+  {
+   "text": " if",
+   "startMs": 187130,
+   "endMs": 187283
+  },
+  {
+   "text": " you're",
+   "startMs": 187283,
+   "endMs": 187482
+  },
+  {
+   "text": " an",
+   "startMs": 187482,
+   "endMs": 187635
+  },
+  {
+   "text": " architecture",
+   "startMs": 187635,
+   "endMs": 188174
+  },
+  {
+   "text": " student",
+   "startMs": 188174,
+   "endMs": 188441
+  },
+  {
+   "text": " or",
+   "startMs": 188441,
+   "endMs": 188595
+  },
+  {
+   "text": " a",
+   "startMs": 188595,
+   "endMs": 188748
+  },
+  {
+   "text": " practising",
+   "startMs": 188748,
+   "endMs": 189128
+  },
+  {
+   "text": " architect,",
+   "startMs": 189128,
+   "endMs": 189509
+  },
+  {
+   "text": " I",
+   "startMs": 189509,
+   "endMs": 189662
+  },
+  {
+   "text": " especially",
+   "startMs": 189662,
+   "endMs": 190156
+  },
+  {
+   "text": " want",
+   "startMs": 190156,
+   "endMs": 190309
+  },
+  {
+   "text": " to",
+   "startMs": 190309,
+   "endMs": 190463
+  },
+  {
+   "text": " hear",
+   "startMs": 190463,
+   "endMs": 190616
+  },
+  {
+   "text": " your",
+   "startMs": 190616,
+   "endMs": 190769
+  },
+  {
+   "text": " perspective.",
+   "startMs": 190769,
+   "endMs": 191195
+  }
+ ],
+ "total": 196.695,
+ "music": "ep02/music.wav"
+}
