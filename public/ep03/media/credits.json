@@ -1,0 +1,61 @@
+[
+  {
+    "name": "aerial",
+    "file": "ep03/media/aerial.jpg",
+    "provider": "openverse",
+    "title": "Palm Jumeirah on 8 May 2008 Pict 1",
+    "creator": "Imre Solt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=4124776"
+  },
+  {
+    "name": "atlantis",
+    "file": "ep03/media/atlantis.jpg",
+    "provider": "openverse",
+    "title": "Hotel Atlantis The Palm, Dubai",
+    "creator": "Edgardo W. Olivera",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/124137421@N04/35492798343"
+  },
+  {
+    "name": "monorail",
+    "file": "ep03/media/monorail.jpg",
+    "provider": "openverse",
+    "title": "Palm Jumeirah From The Monorail",
+    "creator": "travelourplanet.com",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/63503049@N03/8973482934"
+  },
+  {
+    "name": "palm-view",
+    "file": "ep03/media/palm-view.jpg",
+    "provider": "openverse",
+    "title": "Vereinigte Arabische Emirate - Dubai - Palm Jumeirah und Dubai Marina - im Vordergrund das Hotel Atlantis - panoramio",
+    "creator": "giggel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=53256903"
+  },
+  {
+    "name": "construction-iss",
+    "file": "ep03/media/construction-iss.jpg",
+    "provider": "wikimedia",
+    "title": "Palm Island Resort.jpg",
+    "creator": "Commander Leroy Chiao",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Palm_Island_Resort.jpg"
+  },
+  {
+    "name": "desert",
+    "file": "ep03/media/desert.jpg",
+    "provider": "wikimedia",
+    "title": "Dunes in the Dubai Desert Conservation.jpg",
+    "creator": "Mlewis114",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Dunes_in_the_Dubai_Desert_Conservation.jpg"
+  }
+]

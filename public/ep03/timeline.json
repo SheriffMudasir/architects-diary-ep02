@@ -1,0 +1,1400 @@
+{
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.5,
+   "end": 9.189,
+   "audio": "ep03/audio/hook.wav"
+  },
+  {
+   "id": "why",
+   "start": 9.689,
+   "end": 18.847,
+   "audio": "ep03/audio/why.wav"
+  },
+  {
+   "id": "desert",
+   "start": 19.347,
+   "end": 29.921,
+   "audio": "ep03/audio/desert.wav"
+  },
+  {
+   "id": "rainbow",
+   "start": 30.421,
+   "end": 38.134,
+   "audio": "ep03/audio/rainbow.wav"
+  },
+  {
+   "id": "breakwater",
+   "start": 38.634,
+   "end": 45.814,
+   "audio": "ep03/audio/breakwater.wav"
+  },
+  {
+   "id": "quake",
+   "start": 46.314,
+   "end": 55.481,
+   "audio": "ep03/audio/quake.wav"
+  },
+  {
+   "id": "stagnant",
+   "start": 55.981,
+   "end": 65.157,
+   "audio": "ep03/audio/stagnant.wav"
+  },
+  {
+   "id": "gaps",
+   "start": 65.657,
+   "end": 73.869,
+   "audio": "ep03/audio/gaps.wav"
+  },
+  {
+   "id": "villas",
+   "start": 74.369,
+   "end": 83.893,
+   "audio": "ep03/audio/villas.wav"
+  },
+  {
+   "id": "sky",
+   "start": 84.393,
+   "end": 93.028,
+   "audio": "ep03/audio/sky.wav"
+  },
+  {
+   "id": "erosion",
+   "start": 93.528,
+   "end": 104.669,
+   "audio": "ep03/audio/erosion.wav"
+  },
+  {
+   "id": "outro",
+   "start": 105.169,
+   "end": 115.73,
+   "audio": "ep03/audio/outro.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "In",
+   "startMs": 500,
+   "endMs": 771
+  },
+  {
+   "text": " 2001,",
+   "startMs": 771,
+   "endMs": 2057
+  },
+  {
+   "text": " Dubai",
+   "startMs": 2057,
+   "endMs": 2454
+  },
+  {
+   "text": " built",
+   "startMs": 2454,
+   "endMs": 2682
+  },
+  {
+   "text": " a",
+   "startMs": 2682,
+   "endMs": 2911
+  },
+  {
+   "text": " giant",
+   "startMs": 2911,
+   "endMs": 3139
+  },
+  {
+   "text": " palm",
+   "startMs": 3139,
+   "endMs": 3367
+  },
+  {
+   "text": " tree",
+   "startMs": 3367,
+   "endMs": 3595
+  },
+  {
+   "text": " in",
+   "startMs": 3595,
+   "endMs": 3823
+  },
+  {
+   "text": " the",
+   "startMs": 3823,
+   "endMs": 4051
+  },
+  {
+   "text": " sea.",
+   "startMs": 4051,
+   "endMs": 4280
+  },
+  {
+   "text": " Yet",
+   "startMs": 4617,
+   "endMs": 4893
+  },
+  {
+   "text": " surrounded",
+   "startMs": 4893,
+   "endMs": 5578
+  },
+  {
+   "text": " by",
+   "startMs": 5578,
+   "endMs": 5855
+  },
+  {
+   "text": " desert,",
+   "startMs": 5855,
+   "endMs": 6335
+  },
+  {
+   "text": " they",
+   "startMs": 6335,
+   "endMs": 6611
+  },
+  {
+   "text": " couldn't",
+   "startMs": 6611,
+   "endMs": 6888
+  },
+  {
+   "text": " use",
+   "startMs": 6888,
+   "endMs": 7246
+  },
+  {
+   "text": " a",
+   "startMs": 7246,
+   "endMs": 7522
+  },
+  {
+   "text": " single",
+   "startMs": 7522,
+   "endMs": 7880
+  },
+  {
+   "text": " grain",
+   "startMs": 7880,
+   "endMs": 8156
+  },
+  {
+   "text": " of",
+   "startMs": 8156,
+   "endMs": 8432
+  },
+  {
+   "text": " desert",
+   "startMs": 8432,
+   "endMs": 8913
+  },
+  {
+   "text": " sand.",
+   "startMs": 8913,
+   "endMs": 9189
+  },
+  {
+   "text": " Dubai",
+   "startMs": 9689,
+   "endMs": 10179
+  },
+  {
+   "text": " had",
+   "startMs": 10179,
+   "endMs": 10461
+  },
+  {
+   "text": " a",
+   "startMs": 10461,
+   "endMs": 10743
+  },
+  {
+   "text": " short",
+   "startMs": 10743,
+   "endMs": 11025
+  },
+  {
+   "text": " natural",
+   "startMs": 11025,
+   "endMs": 11724
+  },
+  {
+   "text": " coastline.",
+   "startMs": 11724,
+   "endMs": 12298
+  },
+  {
+   "text": " A",
+   "startMs": 12720,
+   "endMs": 13012
+  },
+  {
+   "text": " round",
+   "startMs": 13012,
+   "endMs": 13305
+  },
+  {
+   "text": " island",
+   "startMs": 13305,
+   "endMs": 13814
+  },
+  {
+   "text": " wastes",
+   "startMs": 13814,
+   "endMs": 14323
+  },
+  {
+   "text": " shoreline.",
+   "startMs": 14323,
+   "endMs": 15135
+  },
+  {
+   "text": " Seventeen",
+   "startMs": 15532,
+   "endMs": 16155
+  },
+  {
+   "text": " narrow",
+   "startMs": 16155,
+   "endMs": 16593
+  },
+  {
+   "text": " fronds",
+   "startMs": 16593,
+   "endMs": 16845
+  },
+  {
+   "text": " roughly",
+   "startMs": 16845,
+   "endMs": 17282
+  },
+  {
+   "text": " doubled",
+   "startMs": 17282,
+   "endMs": 17720
+  },
+  {
+   "text": " the",
+   "startMs": 17720,
+   "endMs": 17971
+  },
+  {
+   "text": " city's",
+   "startMs": 17971,
+   "endMs": 18409
+  },
+  {
+   "text": " beaches.",
+   "startMs": 18409,
+   "endMs": 18847
+  },
+  {
+   "text": " Wind",
+   "startMs": 19347,
+   "endMs": 19652
+  },
+  {
+   "text": " tumbles",
+   "startMs": 19652,
+   "endMs": 20183
+  },
+  {
+   "text": " desert",
+   "startMs": 20183,
+   "endMs": 20714
+  },
+  {
+   "text": " sand",
+   "startMs": 20714,
+   "endMs": 21019
+  },
+  {
+   "text": " too",
+   "startMs": 21019,
+   "endMs": 21324
+  },
+  {
+   "text": " smooth",
+   "startMs": 21324,
+   "endMs": 21629
+  },
+  {
+   "text": " to",
+   "startMs": 21629,
+   "endMs": 21934
+  },
+  {
+   "text": " lock",
+   "startMs": 21934,
+   "endMs": 22239
+  },
+  {
+   "text": " together.",
+   "startMs": 22239,
+   "endMs": 22996
+  },
+  {
+   "text": " So",
+   "startMs": 22996,
+   "endMs": 23301
+  },
+  {
+   "text": " Dutch",
+   "startMs": 23301,
+   "endMs": 23606
+  },
+  {
+   "text": " engineers",
+   "startMs": 23606,
+   "endMs": 24363
+  },
+  {
+   "text": " dredged",
+   "startMs": 24363,
+   "endMs": 24894
+  },
+  {
+   "text": " ninety-four",
+   "startMs": 24894,
+   "endMs": 25876
+  },
+  {
+   "text": " million",
+   "startMs": 25876,
+   "endMs": 26407
+  },
+  {
+   "text": " cubic",
+   "startMs": 26407,
+   "endMs": 26938
+  },
+  {
+   "text": " metres",
+   "startMs": 26938,
+   "endMs": 27469
+  },
+  {
+   "text": " of",
+   "startMs": 27469,
+   "endMs": 27774
+  },
+  {
+   "text": " coarse",
+   "startMs": 27774,
+   "endMs": 28170
+  },
+  {
+   "text": " sand",
+   "startMs": 28170,
+   "endMs": 28475
+  },
+  {
+   "text": " from",
+   "startMs": 28475,
+   "endMs": 28780
+  },
+  {
+   "text": " the",
+   "startMs": 28780,
+   "endMs": 29085
+  },
+  {
+   "text": " Gulf",
+   "startMs": 29085,
+   "endMs": 29390
+  },
+  {
+   "text": " seabed.",
+   "startMs": 29390,
+   "endMs": 29921
+  },
+  {
+   "text": " Ships",
+   "startMs": 30421,
+   "endMs": 30768
+  },
+  {
+   "text": " sprayed",
+   "startMs": 30768,
+   "endMs": 31115
+  },
+  {
+   "text": " it",
+   "startMs": 31115,
+   "endMs": 31462
+  },
+  {
+   "text": " in",
+   "startMs": 31462,
+   "endMs": 31809
+  },
+  {
+   "text": " giant",
+   "startMs": 31809,
+   "endMs": 32156
+  },
+  {
+   "text": " arcs",
+   "startMs": 32156,
+   "endMs": 32503
+  },
+  {
+   "text": " called",
+   "startMs": 32503,
+   "endMs": 33107
+  },
+  {
+   "text": " rainbowing,",
+   "startMs": 33107,
+   "endMs": 33969
+  },
+  {
+   "text": " sculpted",
+   "startMs": 34331,
+   "endMs": 34766
+  },
+  {
+   "text": " into",
+   "startMs": 34766,
+   "endMs": 35201
+  },
+  {
+   "text": " a",
+   "startMs": 35201,
+   "endMs": 35451
+  },
+  {
+   "text": " palm",
+   "startMs": 35451,
+   "endMs": 35701
+  },
+  {
+   "text": " silhouette",
+   "startMs": 35701,
+   "endMs": 36209
+  },
+  {
+   "text": " by",
+   "startMs": 36209,
+   "endMs": 36459
+  },
+  {
+   "text": " GPS",
+   "startMs": 36459,
+   "endMs": 36709
+  },
+  {
+   "text": " satellites",
+   "startMs": 36709,
+   "endMs": 37514
+  },
+  {
+   "text": " overhead.",
+   "startMs": 37514,
+   "endMs": 38134
+  },
+  {
+   "text": " No",
+   "startMs": 38634,
+   "endMs": 38942
+  },
+  {
+   "text": " concrete",
+   "startMs": 38942,
+   "endMs": 39571
+  },
+  {
+   "text": " slab",
+   "startMs": 39571,
+   "endMs": 39880
+  },
+  {
+   "text": " sits",
+   "startMs": 39880,
+   "endMs": 40189
+  },
+  {
+   "text": " underneath.",
+   "startMs": 40189,
+   "endMs": 40954
+  },
+  {
+   "text": " Just",
+   "startMs": 41144,
+   "endMs": 41390
+  },
+  {
+   "text": " seabed",
+   "startMs": 41390,
+   "endMs": 41820
+  },
+  {
+   "text": " sand",
+   "startMs": 41820,
+   "endMs": 42067
+  },
+  {
+   "text": " wrapped",
+   "startMs": 42067,
+   "endMs": 42496
+  },
+  {
+   "text": " in",
+   "startMs": 42496,
+   "endMs": 42743
+  },
+  {
+   "text": " a",
+   "startMs": 42743,
+   "endMs": 42990
+  },
+  {
+   "text": " giant",
+   "startMs": 42990,
+   "endMs": 43237
+  },
+  {
+   "text": " crescent",
+   "startMs": 43237,
+   "endMs": 43666
+  },
+  {
+   "text": " breakwater",
+   "startMs": 43666,
+   "endMs": 44279
+  },
+  {
+   "text": " of",
+   "startMs": 44279,
+   "endMs": 44526
+  },
+  {
+   "text": " natural",
+   "startMs": 44526,
+   "endMs": 45138
+  },
+  {
+   "text": " quarry",
+   "startMs": 45138,
+   "endMs": 45568
+  },
+  {
+   "text": " rock.",
+   "startMs": 45568,
+   "endMs": 45814
+  },
+  {
+   "text": " Loose",
+   "startMs": 46314,
+   "endMs": 46677
+  },
+  {
+   "text": " wet",
+   "startMs": 46677,
+   "endMs": 46957
+  },
+  {
+   "text": " sand",
+   "startMs": 46957,
+   "endMs": 47236
+  },
+  {
+   "text": " can",
+   "startMs": 47236,
+   "endMs": 47516
+  },
+  {
+   "text": " liquefy",
+   "startMs": 47516,
+   "endMs": 48210
+  },
+  {
+   "text": " in",
+   "startMs": 48210,
+   "endMs": 48490
+  },
+  {
+   "text": " an",
+   "startMs": 48490,
+   "endMs": 48769
+  },
+  {
+   "text": " earthquake.",
+   "startMs": 48769,
+   "endMs": 49339
+  },
+  {
+   "text": " So",
+   "startMs": 49339,
+   "endMs": 49601
+  },
+  {
+   "text": " fifteen",
+   "startMs": 49601,
+   "endMs": 50056
+  },
+  {
+   "text": " cranes",
+   "startMs": 50056,
+   "endMs": 50512
+  },
+  {
+   "text": " vibrated",
+   "startMs": 50512,
+   "endMs": 51161
+  },
+  {
+   "text": " two",
+   "startMs": 51161,
+   "endMs": 51423
+  },
+  {
+   "text": " hundred",
+   "startMs": 51423,
+   "endMs": 51879
+  },
+  {
+   "text": " thousand",
+   "startMs": 51879,
+   "endMs": 52334
+  },
+  {
+   "text": " holes,",
+   "startMs": 52334,
+   "endMs": 52790
+  },
+  {
+   "text": " twelve",
+   "startMs": 52993,
+   "endMs": 53354
+  },
+  {
+   "text": " metres",
+   "startMs": 53354,
+   "endMs": 53839
+  },
+  {
+   "text": " deep,",
+   "startMs": 53839,
+   "endMs": 54118
+  },
+  {
+   "text": " to",
+   "startMs": 54293,
+   "endMs": 54544
+  },
+  {
+   "text": " lock",
+   "startMs": 54544,
+   "endMs": 54794
+  },
+  {
+   "text": " it",
+   "startMs": 54794,
+   "endMs": 55045
+  },
+  {
+   "text": " solid.",
+   "startMs": 55045,
+   "endMs": 55481
+  },
+  {
+   "text": " Then",
+   "startMs": 55981,
+   "endMs": 56278
+  },
+  {
+   "text": " came",
+   "startMs": 56278,
+   "endMs": 56664
+  },
+  {
+   "text": " a",
+   "startMs": 56664,
+   "endMs": 56961
+  },
+  {
+   "text": " brutal",
+   "startMs": 56961,
+   "endMs": 57479
+  },
+  {
+   "text": " surprise.",
+   "startMs": 57479,
+   "endMs": 58084
+  },
+  {
+   "text": " That",
+   "startMs": 58575,
+   "endMs": 58858
+  },
+  {
+   "text": " solid",
+   "startMs": 58858,
+   "endMs": 59350
+  },
+  {
+   "text": " outer",
+   "startMs": 59350,
+   "endMs": 59841
+  },
+  {
+   "text": " wall",
+   "startMs": 59841,
+   "endMs": 60124
+  },
+  {
+   "text": " blocked",
+   "startMs": 60124,
+   "endMs": 60616
+  },
+  {
+   "text": " the",
+   "startMs": 60616,
+   "endMs": 60898
+  },
+  {
+   "text": " tide,",
+   "startMs": 60898,
+   "endMs": 61264
+  },
+  {
+   "text": " turning",
+   "startMs": 61441,
+   "endMs": 61911
+  },
+  {
+   "text": " the",
+   "startMs": 61911,
+   "endMs": 62182
+  },
+  {
+   "text": " calm",
+   "startMs": 62182,
+   "endMs": 62452
+  },
+  {
+   "text": " lagoon",
+   "startMs": 62452,
+   "endMs": 62923
+  },
+  {
+   "text": " inside",
+   "startMs": 62923,
+   "endMs": 63474
+  },
+  {
+   "text": " into",
+   "startMs": 63474,
+   "endMs": 63945
+  },
+  {
+   "text": " a",
+   "startMs": 63945,
+   "endMs": 64216
+  },
+  {
+   "text": " stagnant",
+   "startMs": 64216,
+   "endMs": 64686
+  },
+  {
+   "text": " bathtub.",
+   "startMs": 64686,
+   "endMs": 65157
+  },
+  {
+   "text": " Engineers",
+   "startMs": 65657,
+   "endMs": 66380
+  },
+  {
+   "text": " cut",
+   "startMs": 66380,
+   "endMs": 66672
+  },
+  {
+   "text": " two",
+   "startMs": 66672,
+   "endMs": 66963
+  },
+  {
+   "text": " hundred-metre",
+   "startMs": 66963,
+   "endMs": 67772
+  },
+  {
+   "text": " gaps",
+   "startMs": 67772,
+   "endMs": 68064
+  },
+  {
+   "text": " right",
+   "startMs": 68064,
+   "endMs": 68355
+  },
+  {
+   "text": " through",
+   "startMs": 68355,
+   "endMs": 68646
+  },
+  {
+   "text": " the",
+   "startMs": 68646,
+   "endMs": 68938
+  },
+  {
+   "text": " rock",
+   "startMs": 68938,
+   "endMs": 69229
+  },
+  {
+   "text": " crescent,",
+   "startMs": 69229,
+   "endMs": 69736
+  },
+  {
+   "text": " letting",
+   "startMs": 69736,
+   "endMs": 70244
+  },
+  {
+   "text": " natural",
+   "startMs": 70244,
+   "endMs": 70967
+  },
+  {
+   "text": " tides",
+   "startMs": 70967,
+   "endMs": 71474
+  },
+  {
+   "text": " flush",
+   "startMs": 71474,
+   "endMs": 71765
+  },
+  {
+   "text": " the",
+   "startMs": 71765,
+   "endMs": 72057
+  },
+  {
+   "text": " lagoon",
+   "startMs": 72057,
+   "endMs": 72564
+  },
+  {
+   "text": " every",
+   "startMs": 72564,
+   "endMs": 73287
+  },
+  {
+   "text": " two",
+   "startMs": 73287,
+   "endMs": 73578
+  },
+  {
+   "text": " weeks.",
+   "startMs": 73578,
+   "endMs": 73869
+  },
+  {
+   "text": " Residents",
+   "startMs": 74369,
+   "endMs": 74881
+  },
+  {
+   "text": " moved",
+   "startMs": 74881,
+   "endMs": 75240
+  },
+  {
+   "text": " in",
+   "startMs": 75240,
+   "endMs": 75446
+  },
+  {
+   "text": " by",
+   "startMs": 75446,
+   "endMs": 75652
+  },
+  {
+   "text": " 2007.",
+   "startMs": 75652,
+   "endMs": 76630
+  },
+  {
+   "text": " Atlantis",
+   "startMs": 76840,
+   "endMs": 77339
+  },
+  {
+   "text": " opened",
+   "startMs": 77339,
+   "endMs": 77839
+  },
+  {
+   "text": " a",
+   "startMs": 77839,
+   "endMs": 78040
+  },
+  {
+   "text": " year",
+   "startMs": 78040,
+   "endMs": 78241
+  },
+  {
+   "text": " later.",
+   "startMs": 78241,
+   "endMs": 78592
+  },
+  {
+   "text": " By",
+   "startMs": 79123,
+   "endMs": 79396
+  },
+  {
+   "text": " 2009,",
+   "startMs": 79396,
+   "endMs": 80686
+  },
+  {
+   "text": " the",
+   "startMs": 80686,
+   "endMs": 80959
+  },
+  {
+   "text": " Middle",
+   "startMs": 80959,
+   "endMs": 81311
+  },
+  {
+   "text": " East's",
+   "startMs": 81311,
+   "endMs": 81584
+  },
+  {
+   "text": " first",
+   "startMs": 81584,
+   "endMs": 81856
+  },
+  {
+   "text": " monorail",
+   "startMs": 81856,
+   "endMs": 82531
+  },
+  {
+   "text": " ran",
+   "startMs": 82531,
+   "endMs": 82804
+  },
+  {
+   "text": " straight",
+   "startMs": 82804,
+   "endMs": 83076
+  },
+  {
+   "text": " down",
+   "startMs": 83076,
+   "endMs": 83348
+  },
+  {
+   "text": " the",
+   "startMs": 83348,
+   "endMs": 83620
+  },
+  {
+   "text": " trunk.",
+   "startMs": 83620,
+   "endMs": 83893
+  },
+  {
+   "text": " Here's",
+   "startMs": 84393,
+   "endMs": 84740
+  },
+  {
+   "text": " the",
+   "startMs": 84740,
+   "endMs": 84940
+  },
+  {
+   "text": " architectural",
+   "startMs": 84940,
+   "endMs": 85730
+  },
+  {
+   "text": " irony:",
+   "startMs": 85730,
+   "endMs": 86225
+  },
+  {
+   "text": " stand",
+   "startMs": 86755,
+   "endMs": 87237
+  },
+  {
+   "text": " on",
+   "startMs": 87237,
+   "endMs": 87719
+  },
+  {
+   "text": " the",
+   "startMs": 87719,
+   "endMs": 88201
+  },
+  {
+   "text": " fronds,",
+   "startMs": 88201,
+   "endMs": 88684
+  },
+  {
+   "text": " and",
+   "startMs": 88871,
+   "endMs": 89068
+  },
+  {
+   "text": " you",
+   "startMs": 89068,
+   "endMs": 89264
+  },
+  {
+   "text": " can't",
+   "startMs": 89264,
+   "endMs": 89461
+  },
+  {
+   "text": " see",
+   "startMs": 89461,
+   "endMs": 89657
+  },
+  {
+   "text": " a",
+   "startMs": 89657,
+   "endMs": 89854
+  },
+  {
+   "text": " palm",
+   "startMs": 89854,
+   "endMs": 90050
+  },
+  {
+   "text": " tree",
+   "startMs": 90050,
+   "endMs": 90247
+  },
+  {
+   "text": " at",
+   "startMs": 90247,
+   "endMs": 90443
+  },
+  {
+   "text": " all.",
+   "startMs": 90443,
+   "endMs": 90640
+  },
+  {
+   "text": " It's",
+   "startMs": 91016,
+   "endMs": 91252
+  },
+  {
+   "text": " a",
+   "startMs": 91252,
+   "endMs": 91489
+  },
+  {
+   "text": " shape",
+   "startMs": 91489,
+   "endMs": 91795
+  },
+  {
+   "text": " built",
+   "startMs": 91795,
+   "endMs": 92031
+  },
+  {
+   "text": " for",
+   "startMs": 92031,
+   "endMs": 92267
+  },
+  {
+   "text": " satellites.",
+   "startMs": 92267,
+   "endMs": 93028
+  },
+  {
+   "text": " Rumours",
+   "startMs": 93528,
+   "endMs": 94002
+  },
+  {
+   "text": " claimed",
+   "startMs": 94002,
+   "endMs": 94476
+  },
+  {
+   "text": " it",
+   "startMs": 94476,
+   "endMs": 94748
+  },
+  {
+   "text": " was",
+   "startMs": 94748,
+   "endMs": 95020
+  },
+  {
+   "text": " sinking.",
+   "startMs": 95020,
+   "endMs": 95494
+  },
+  {
+   "text": " The",
+   "startMs": 95762,
+   "endMs": 96076
+  },
+  {
+   "text": " truth",
+   "startMs": 96076,
+   "endMs": 96391
+  },
+  {
+   "text": " is",
+   "startMs": 96391,
+   "endMs": 96706
+  },
+  {
+   "text": " constant",
+   "startMs": 96706,
+   "endMs": 97254
+  },
+  {
+   "text": " erosion.",
+   "startMs": 97254,
+   "endMs": 98035
+  },
+  {
+   "text": " In",
+   "startMs": 98255,
+   "endMs": 98478
+  },
+  {
+   "text": " 2024,",
+   "startMs": 98478,
+   "endMs": 99537
+  },
+  {
+   "text": " dredgers",
+   "startMs": 99537,
+   "endMs": 99926
+  },
+  {
+   "text": " pumped",
+   "startMs": 99926,
+   "endMs": 100315
+  },
+  {
+   "text": " another",
+   "startMs": 100315,
+   "endMs": 100870
+  },
+  {
+   "text": " one",
+   "startMs": 100870,
+   "endMs": 101160
+  },
+  {
+   "text": " and",
+   "startMs": 101160,
+   "endMs": 101383
+  },
+  {
+   "text": " a",
+   "startMs": 101383,
+   "endMs": 101606
+  },
+  {
+   "text": " half",
+   "startMs": 101606,
+   "endMs": 101830
+  },
+  {
+   "text": " million",
+   "startMs": 101830,
+   "endMs": 102219
+  },
+  {
+   "text": " cubic",
+   "startMs": 102219,
+   "endMs": 102608
+  },
+  {
+   "text": " metres",
+   "startMs": 102608,
+   "endMs": 102997
+  },
+  {
+   "text": " of",
+   "startMs": 102997,
+   "endMs": 103220
+  },
+  {
+   "text": " sand",
+   "startMs": 103220,
+   "endMs": 103444
+  },
+  {
+   "text": " back",
+   "startMs": 103444,
+   "endMs": 103667
+  },
+  {
+   "text": " onto",
+   "startMs": 103667,
+   "endMs": 104056
+  },
+  {
+   "text": " its",
+   "startMs": 104056,
+   "endMs": 104280
+  },
+  {
+   "text": " beaches.",
+   "startMs": 104280,
+   "endMs": 104669
+  },
+  {
+   "text": " Palm",
+   "startMs": 105169,
+   "endMs": 105409
+  },
+  {
+   "text": " Jumeirah",
+   "startMs": 105409,
+   "endMs": 106007
+  },
+  {
+   "text": " isn't",
+   "startMs": 106007,
+   "endMs": 106248
+  },
+  {
+   "text": " conquered",
+   "startMs": 106248,
+   "endMs": 106845
+  },
+  {
+   "text": " nature.",
+   "startMs": 106845,
+   "endMs": 107336
+  },
+  {
+   "text": " It's",
+   "startMs": 107584,
+   "endMs": 107830
+  },
+  {
+   "text": " a",
+   "startMs": 107830,
+   "endMs": 108077
+  },
+  {
+   "text": " permanent",
+   "startMs": 108077,
+   "endMs": 108688
+  },
+  {
+   "text": " bargain",
+   "startMs": 108688,
+   "endMs": 109117
+  },
+  {
+   "text": " with",
+   "startMs": 109117,
+   "endMs": 109364
+  },
+  {
+   "text": " the",
+   "startMs": 109364,
+   "endMs": 109610
+  },
+  {
+   "text": " sea.",
+   "startMs": 109610,
+   "endMs": 109856
+  },
+  {
+   "text": " And",
+   "startMs": 110271,
+   "endMs": 110555
+  },
+  {
+   "text": " Dubai's",
+   "startMs": 110555,
+   "endMs": 111049
+  },
+  {
+   "text": " second",
+   "startMs": 111049,
+   "endMs": 111544
+  },
+  {
+   "text": " palm",
+   "startMs": 111544,
+   "endMs": 111828
+  },
+  {
+   "text": " is",
+   "startMs": 111828,
+   "endMs": 112112
+  },
+  {
+   "text": " already",
+   "startMs": 112112,
+   "endMs": 112817
+  },
+  {
+   "text": " twice",
+   "startMs": 112817,
+   "endMs": 113185
+  },
+  {
+   "text": " its",
+   "startMs": 113185,
+   "endMs": 113470
+  },
+  {
+   "text": " size.",
+   "startMs": 113470,
+   "endMs": 113838
+  },
+  {
+   "text": " Would",
+   "startMs": 114320,
+   "endMs": 114586
+  },
+  {
+   "text": " you",
+   "startMs": 114586,
+   "endMs": 114853
+  },
+  {
+   "text": " live",
+   "startMs": 114853,
+   "endMs": 115198
+  },
+  {
+   "text": " on",
+   "startMs": 115198,
+   "endMs": 115464
+  },
+  {
+   "text": " sand?",
+   "startMs": 115464,
+   "endMs": 115730
+  }
+ ],
+ "total": 121.23,
+ "music": "ep03/music.wav"
+}

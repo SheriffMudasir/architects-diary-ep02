@@ -1,0 +1,21 @@
+provider: lyria
+
+Instrumental underscore for a 122-second short architecture documentary: "Palm Jumeirah: The Island Made of Sea Sand". No vocals. It sits under a spoken voiceover, so keep it sparse, mid-low register, nothing busy in the speech frequencies.
+
+Instruments: warm oud plucks, cinematic felt piano, crisp marimba pulse, subtle atmospheric strings, light desert percussion. Key: D minor shifting to F major. Tempo around 92 BPM. Modern architectural documentary score.
+
+Structure (timestamps):
+- 0s–19s: curious and crisp: plucked oud and light marimba pulse building intrigue.
+- 19s–46s: industrial momentum: steady percussive drive with warm low strings as land rises from the sea.
+- 46s–65s: tense and uneasy: low cello drone and muted pulse, building engineering suspense.
+- 66s–74s: release and clarity: rushing bright arpeggio as fresh tides sweep in.
+- 74s–93s: expansive and luminous: warm strings and piano, panoramic wonder.
+- 94s–121s: reflective and wry: sparse oud and felt piano, resolving cleanly on an open chord.
+
+--- model notes ---
+[[A0]]
+[[B1]]
+[[C2]]
+[[D3]]
+[[E4]]
+[[F5]]
