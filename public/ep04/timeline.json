@@ -1,0 +1,1430 @@
+{
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.5,
+   "end": 11.03,
+   "audio": "ep04/audio/hook.wav"
+  },
+  {
+   "id": "region",
+   "start": 11.53,
+   "end": 19.44,
+   "audio": "ep04/audio/region.wav"
+  },
+  {
+   "id": "specs",
+   "start": 19.94,
+   "end": 28.85,
+   "audio": "ep04/audio/specs.wav"
+  },
+  {
+   "id": "promise",
+   "start": 29.35,
+   "end": 40.206,
+   "audio": "ep04/audio/promise.wav"
+  },
+  {
+   "id": "cut",
+   "start": 40.706,
+   "end": 52.286,
+   "audio": "ep04/audio/cut.wav"
+  },
+  {
+   "id": "audit",
+   "start": 52.786,
+   "end": 62.456,
+   "audio": "ep04/audio/audit.wav"
+  },
+  {
+   "id": "pause",
+   "start": 62.956,
+   "end": 73.606,
+   "audio": "ep04/audio/pause.wav"
+  },
+  {
+   "id": "dominoes",
+   "start": 74.106,
+   "end": 85.026,
+   "audio": "ep04/audio/dominoes.wav"
+  },
+  {
+   "id": "pif",
+   "start": 85.526,
+   "end": 95.466,
+   "audio": "ep04/audio/pif.wav"
+  },
+  {
+   "id": "survived",
+   "start": 95.966,
+   "end": 106.806,
+   "audio": "ep04/audio/survived.wav"
+  },
+  {
+   "id": "lesson",
+   "start": 107.306,
+   "end": 116.296,
+   "audio": "ep04/audio/lesson.wav"
+  },
+  {
+   "id": "outro",
+   "start": 116.796,
+   "end": 125.046,
+   "audio": "ep04/audio/outro.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "First,",
+   "startMs": 500,
+   "endMs": 1899
+  },
+  {
+   "text": " it's",
+   "startMs": 2090,
+   "endMs": 2623
+  },
+  {
+   "text": " NEOM,",
+   "startMs": 2623,
+   "endMs": 3155
+  },
+  {
+   "text": " not",
+   "startMs": 3425,
+   "endMs": 3635
+  },
+  {
+   "text": " Neon.",
+   "startMs": 3635,
+   "endMs": 3846
+  },
+  {
+   "text": " In",
+   "startMs": 3846,
+   "endMs": 4056
+  },
+  {
+   "text": " 2021,",
+   "startMs": 4056,
+   "endMs": 5053
+  },
+  {
+   "text": " Saudi",
+   "startMs": 5053,
+   "endMs": 5361
+  },
+  {
+   "text": " Arabia",
+   "startMs": 5361,
+   "endMs": 5800
+  },
+  {
+   "text": " unveiled",
+   "startMs": 5800,
+   "endMs": 6239
+  },
+  {
+   "text": " a",
+   "startMs": 6239,
+   "endMs": 6416
+  },
+  {
+   "text": " hundred-and-seventy-kilometre",
+   "startMs": 6416,
+   "endMs": 7694
+  },
+  {
+   "text": " mirrored",
+   "startMs": 7694,
+   "endMs": 8133
+  },
+  {
+   "text": " city.",
+   "startMs": 8133,
+   "endMs": 8441
+  },
+  {
+   "text": " Five",
+   "startMs": 8822,
+   "endMs": 9073
+  },
+  {
+   "text": " years",
+   "startMs": 9073,
+   "endMs": 9266
+  },
+  {
+   "text": " later,",
+   "startMs": 9266,
+   "endMs": 9603
+  },
+  {
+   "text": " what",
+   "startMs": 9899,
+   "endMs": 10116
+  },
+  {
+   "text": " really",
+   "startMs": 10116,
+   "endMs": 10493
+  },
+  {
+   "text": " happened?",
+   "startMs": 10493,
+   "endMs": 11030
+  },
+  {
+   "text": " NEOM",
+   "startMs": 11530,
+   "endMs": 11779
+  },
+  {
+   "text": " began",
+   "startMs": 11779,
+   "endMs": 12214
+  },
+  {
+   "text": " in",
+   "startMs": 12214,
+   "endMs": 12463
+  },
+  {
+   "text": " 2017",
+   "startMs": 12463,
+   "endMs": 13646
+  },
+  {
+   "text": " as",
+   "startMs": 13646,
+   "endMs": 13895
+  },
+  {
+   "text": " a",
+   "startMs": 13895,
+   "endMs": 14145
+  },
+  {
+   "text": " five-hundred-billion-dollar",
+   "startMs": 14145,
+   "endMs": 15688
+  },
+  {
+   "text": " Red",
+   "startMs": 15688,
+   "endMs": 15937
+  },
+  {
+   "text": " Sea",
+   "startMs": 15937,
+   "endMs": 16187
+  },
+  {
+   "text": " region.",
+   "startMs": 16187,
+   "endMs": 16621
+  },
+  {
+   "text": " Its",
+   "startMs": 17021,
+   "endMs": 17296
+  },
+  {
+   "text": " viral",
+   "startMs": 17296,
+   "endMs": 17773
+  },
+  {
+   "text": " centrepiece",
+   "startMs": 17773,
+   "endMs": 18536
+  },
+  {
+   "text": " was",
+   "startMs": 18536,
+   "endMs": 18810
+  },
+  {
+   "text": " The",
+   "startMs": 18810,
+   "endMs": 19084
+  },
+  {
+   "text": " Line.",
+   "startMs": 19084,
+   "endMs": 19440
+  },
+  {
+   "text": " Imagine",
+   "startMs": 19940,
+   "endMs": 20895
+  },
+  {
+   "text": " two",
+   "startMs": 20895,
+   "endMs": 21238
+  },
+  {
+   "text": " parallel",
+   "startMs": 21238,
+   "endMs": 22091
+  },
+  {
+   "text": " skyscrapers",
+   "startMs": 22091,
+   "endMs": 22944
+  },
+  {
+   "text": " taller",
+   "startMs": 22944,
+   "endMs": 23542
+  },
+  {
+   "text": " than",
+   "startMs": 23542,
+   "endMs": 23885
+  },
+  {
+   "text": " the",
+   "startMs": 23885,
+   "endMs": 24229
+  },
+  {
+   "text": " Empire",
+   "startMs": 24229,
+   "endMs": 24929
+  },
+  {
+   "text": " State",
+   "startMs": 24929,
+   "endMs": 25374
+  },
+  {
+   "text": " Building,",
+   "startMs": 25374,
+   "endMs": 25972
+  },
+  {
+   "text": " just",
+   "startMs": 26229,
+   "endMs": 26391
+  },
+  {
+   "text": " two",
+   "startMs": 26391,
+   "endMs": 26552
+  },
+  {
+   "text": " hundred",
+   "startMs": 26552,
+   "endMs": 26834
+  },
+  {
+   "text": " metres",
+   "startMs": 26834,
+   "endMs": 27116
+  },
+  {
+   "text": " apart,",
+   "startMs": 27116,
+   "endMs": 27398
+  },
+  {
+   "text": " slicing",
+   "startMs": 27398,
+   "endMs": 27680
+  },
+  {
+   "text": " straight",
+   "startMs": 27680,
+   "endMs": 27842
+  },
+  {
+   "text": " across",
+   "startMs": 27842,
+   "endMs": 28124
+  },
+  {
+   "text": " the",
+   "startMs": 28124,
+   "endMs": 28286
+  },
+  {
+   "text": " Tabuk",
+   "startMs": 28286,
+   "endMs": 28568
+  },
+  {
+   "text": " desert.",
+   "startMs": 28568,
+   "endMs": 28850
+  },
+  {
+   "text": " No",
+   "startMs": 29350,
+   "endMs": 29756
+  },
+  {
+   "text": " cars.",
+   "startMs": 29756,
+   "endMs": 30161
+  },
+  {
+   "text": " No",
+   "startMs": 30487,
+   "endMs": 30845
+  },
+  {
+   "text": " streets.",
+   "startMs": 30845,
+   "endMs": 31202
+  },
+  {
+   "text": " Nine",
+   "startMs": 31918,
+   "endMs": 32247
+  },
+  {
+   "text": " million",
+   "startMs": 32247,
+   "endMs": 32687
+  },
+  {
+   "text": " residents",
+   "startMs": 32687,
+   "endMs": 33315
+  },
+  {
+   "text": " stacked",
+   "startMs": 33315,
+   "endMs": 33756
+  },
+  {
+   "text": " vertically",
+   "startMs": 33756,
+   "endMs": 34572
+  },
+  {
+   "text": " inside",
+   "startMs": 34572,
+   "endMs": 35087
+  },
+  {
+   "text": " thirty-four",
+   "startMs": 35087,
+   "endMs": 35716
+  },
+  {
+   "text": " square",
+   "startMs": 35716,
+   "endMs": 36044
+  },
+  {
+   "text": " kilometres,",
+   "startMs": 36044,
+   "endMs": 36859
+  },
+  {
+   "text": " with",
+   "startMs": 37093,
+   "endMs": 37320
+  },
+  {
+   "text": " high-speed",
+   "startMs": 37320,
+   "endMs": 37716
+  },
+  {
+   "text": " rail",
+   "startMs": 37716,
+   "endMs": 37943
+  },
+  {
+   "text": " crossing",
+   "startMs": 37943,
+   "endMs": 38338
+  },
+  {
+   "text": " end",
+   "startMs": 38338,
+   "endMs": 38565
+  },
+  {
+   "text": " to",
+   "startMs": 38565,
+   "endMs": 38793
+  },
+  {
+   "text": " end",
+   "startMs": 38793,
+   "endMs": 39020
+  },
+  {
+   "text": " in",
+   "startMs": 39020,
+   "endMs": 39247
+  },
+  {
+   "text": " twenty",
+   "startMs": 39247,
+   "endMs": 39642
+  },
+  {
+   "text": " minutes.",
+   "startMs": 39642,
+   "endMs": 40206
+  },
+  {
+   "text": " Pushing",
+   "startMs": 40706,
+   "endMs": 41210
+  },
+  {
+   "text": " a",
+   "startMs": 41210,
+   "endMs": 41500
+  },
+  {
+   "text": " five-hundred-metre",
+   "startMs": 41500,
+   "endMs": 42734
+  },
+  {
+   "text": " mirror",
+   "startMs": 42734,
+   "endMs": 43239
+  },
+  {
+   "text": " canyon",
+   "startMs": 43239,
+   "endMs": 43743
+  },
+  {
+   "text": " across",
+   "startMs": 43743,
+   "endMs": 44248
+  },
+  {
+   "text": " empty",
+   "startMs": 44248,
+   "endMs": 44752
+  },
+  {
+   "text": " sand",
+   "startMs": 44752,
+   "endMs": 45042
+  },
+  {
+   "text": " strained",
+   "startMs": 45042,
+   "endMs": 45546
+  },
+  {
+   "text": " global",
+   "startMs": 45546,
+   "endMs": 46050
+  },
+  {
+   "text": " steel",
+   "startMs": 46050,
+   "endMs": 46340
+  },
+  {
+   "text": " and",
+   "startMs": 46340,
+   "endMs": 46630
+  },
+  {
+   "text": " budgets.",
+   "startMs": 46630,
+   "endMs": 47134
+  },
+  {
+   "text": " By",
+   "startMs": 47420,
+   "endMs": 47621
+  },
+  {
+   "text": " 2024,",
+   "startMs": 47621,
+   "endMs": 48575
+  },
+  {
+   "text": " reports",
+   "startMs": 48575,
+   "endMs": 48925
+  },
+  {
+   "text": " cut",
+   "startMs": 48925,
+   "endMs": 49126
+  },
+  {
+   "text": " the",
+   "startMs": 49126,
+   "endMs": 49328
+  },
+  {
+   "text": " 2030",
+   "startMs": 49328,
+   "endMs": 50281
+  },
+  {
+   "text": " target",
+   "startMs": 50281,
+   "endMs": 50632
+  },
+  {
+   "text": " to",
+   "startMs": 50632,
+   "endMs": 50833
+  },
+  {
+   "text": " just",
+   "startMs": 50833,
+   "endMs": 51034
+  },
+  {
+   "text": " two",
+   "startMs": 51034,
+   "endMs": 51235
+  },
+  {
+   "text": " point",
+   "startMs": 51235,
+   "endMs": 51437
+  },
+  {
+   "text": " four",
+   "startMs": 51437,
+   "endMs": 51638
+  },
+  {
+   "text": " kilometres.",
+   "startMs": 51638,
+   "endMs": 52286
+  },
+  {
+   "text": " Less",
+   "startMs": 52786,
+   "endMs": 52989
+  },
+  {
+   "text": " than",
+   "startMs": 52989,
+   "endMs": 53192
+  },
+  {
+   "text": " two",
+   "startMs": 53192,
+   "endMs": 53395
+  },
+  {
+   "text": " percent",
+   "startMs": 53395,
+   "endMs": 53749
+  },
+  {
+   "text": " of",
+   "startMs": 53749,
+   "endMs": 53952
+  },
+  {
+   "text": " the",
+   "startMs": 53952,
+   "endMs": 54155
+  },
+  {
+   "text": " original",
+   "startMs": 54155,
+   "endMs": 54809
+  },
+  {
+   "text": " line.",
+   "startMs": 54809,
+   "endMs": 55072
+  },
+  {
+   "text": " The",
+   "startMs": 55601,
+   "endMs": 55906
+  },
+  {
+   "text": " founding",
+   "startMs": 55906,
+   "endMs": 56437
+  },
+  {
+   "text": " CEO",
+   "startMs": 56437,
+   "endMs": 56743
+  },
+  {
+   "text": " stepped",
+   "startMs": 56743,
+   "endMs": 57274
+  },
+  {
+   "text": " down.",
+   "startMs": 57274,
+   "endMs": 57579
+  },
+  {
+   "text": " A",
+   "startMs": 57820,
+   "endMs": 58085
+  },
+  {
+   "text": " leaked",
+   "startMs": 58085,
+   "endMs": 58548
+  },
+  {
+   "text": " audit",
+   "startMs": 58548,
+   "endMs": 59011
+  },
+  {
+   "text": " warned",
+   "startMs": 59011,
+   "endMs": 59473
+  },
+  {
+   "text": " full",
+   "startMs": 59473,
+   "endMs": 59739
+  },
+  {
+   "text": " build-out",
+   "startMs": 59739,
+   "endMs": 60202
+  },
+  {
+   "text": " could",
+   "startMs": 60202,
+   "endMs": 60468
+  },
+  {
+   "text": " reach",
+   "startMs": 60468,
+   "endMs": 60733
+  },
+  {
+   "text": " eight",
+   "startMs": 60733,
+   "endMs": 60999
+  },
+  {
+   "text": " point",
+   "startMs": 60999,
+   "endMs": 61265
+  },
+  {
+   "text": " eight",
+   "startMs": 61265,
+   "endMs": 61531
+  },
+  {
+   "text": " trillion",
+   "startMs": 61531,
+   "endMs": 61993
+  },
+  {
+   "text": " dollars.",
+   "startMs": 61993,
+   "endMs": 62456
+  },
+  {
+   "text": " After",
+   "startMs": 62956,
+   "endMs": 63435
+  },
+  {
+   "text": " roughly",
+   "startMs": 63435,
+   "endMs": 63914
+  },
+  {
+   "text": " fifty",
+   "startMs": 63914,
+   "endMs": 64393
+  },
+  {
+   "text": " billion",
+   "startMs": 64393,
+   "endMs": 64872
+  },
+  {
+   "text": " dollars",
+   "startMs": 64872,
+   "endMs": 65351
+  },
+  {
+   "text": " spent",
+   "startMs": 65351,
+   "endMs": 65626
+  },
+  {
+   "text": " across",
+   "startMs": 65626,
+   "endMs": 66105
+  },
+  {
+   "text": " NEOM,",
+   "startMs": 66105,
+   "endMs": 66380
+  },
+  {
+   "text": " construction",
+   "startMs": 66380,
+   "endMs": 67063
+  },
+  {
+   "text": " on",
+   "startMs": 67063,
+   "endMs": 67338
+  },
+  {
+   "text": " The",
+   "startMs": 67338,
+   "endMs": 67613
+  },
+  {
+   "text": " Line",
+   "startMs": 67613,
+   "endMs": 67970
+  },
+  {
+   "text": " paused",
+   "startMs": 67970,
+   "endMs": 68449
+  },
+  {
+   "text": " in",
+   "startMs": 68449,
+   "endMs": 68724
+  },
+  {
+   "text": " late",
+   "startMs": 68724,
+   "endMs": 69081
+  },
+  {
+   "text": " 2025,",
+   "startMs": 69081,
+   "endMs": 70386
+  },
+  {
+   "text": " leaving",
+   "startMs": 70386,
+   "endMs": 70865
+  },
+  {
+   "text": " a",
+   "startMs": 70865,
+   "endMs": 71140
+  },
+  {
+   "text": " vast",
+   "startMs": 71140,
+   "endMs": 71415
+  },
+  {
+   "text": " desert",
+   "startMs": 71415,
+   "endMs": 71894
+  },
+  {
+   "text": " trench",
+   "startMs": 71894,
+   "endMs": 72169
+  },
+  {
+   "text": " and",
+   "startMs": 72169,
+   "endMs": 72444
+  },
+  {
+   "text": " foundation",
+   "startMs": 72444,
+   "endMs": 73127
+  },
+  {
+   "text": " piles.",
+   "startMs": 73127,
+   "endMs": 73606
+  },
+  {
+   "text": " In",
+   "startMs": 74106,
+   "endMs": 74339
+  },
+  {
+   "text": " early",
+   "startMs": 74339,
+   "endMs": 74745
+  },
+  {
+   "text": " 2026,",
+   "startMs": 74745,
+   "endMs": 75851
+  },
+  {
+   "text": " the",
+   "startMs": 75851,
+   "endMs": 76066
+  },
+  {
+   "text": " 2029",
+   "startMs": 76066,
+   "endMs": 77082
+  },
+  {
+   "text": " Asian",
+   "startMs": 77082,
+   "endMs": 77455
+  },
+  {
+   "text": " Winter",
+   "startMs": 77455,
+   "endMs": 77828
+  },
+  {
+   "text": " Games",
+   "startMs": 77828,
+   "endMs": 78201
+  },
+  {
+   "text": " planned",
+   "startMs": 78201,
+   "endMs": 78575
+  },
+  {
+   "text": " for",
+   "startMs": 78575,
+   "endMs": 78789
+  },
+  {
+   "text": " NEOM's",
+   "startMs": 78789,
+   "endMs": 79003
+  },
+  {
+   "text": " mountain",
+   "startMs": 79003,
+   "endMs": 79377
+  },
+  {
+   "text": " resort",
+   "startMs": 79377,
+   "endMs": 79750
+  },
+  {
+   "text": " moved",
+   "startMs": 79750,
+   "endMs": 80123
+  },
+  {
+   "text": " to",
+   "startMs": 80123,
+   "endMs": 80337
+  },
+  {
+   "text": " Kazakhstan.",
+   "startMs": 80337,
+   "endMs": 80869
+  },
+  {
+   "text": " Months",
+   "startMs": 81260,
+   "endMs": 81497
+  },
+  {
+   "text": " later,",
+   "startMs": 81497,
+   "endMs": 81908
+  },
+  {
+   "text": " its",
+   "startMs": 81908,
+   "endMs": 82145
+  },
+  {
+   "text": " suspended",
+   "startMs": 82145,
+   "endMs": 82731
+  },
+  {
+   "text": " World",
+   "startMs": 82731,
+   "endMs": 82968
+  },
+  {
+   "text": " Cup",
+   "startMs": 82968,
+   "endMs": 83204
+  },
+  {
+   "text": " stadium",
+   "startMs": 83204,
+   "endMs": 83616
+  },
+  {
+   "text": " was",
+   "startMs": 83616,
+   "endMs": 83852
+  },
+  {
+   "text": " reportedly",
+   "startMs": 83852,
+   "endMs": 84614
+  },
+  {
+   "text": " shelved.",
+   "startMs": 84614,
+   "endMs": 85026
+  },
+  {
+   "text": " Saudi",
+   "startMs": 85526,
+   "endMs": 86038
+  },
+  {
+   "text": " Arabia's",
+   "startMs": 86038,
+   "endMs": 86769
+  },
+  {
+   "text": " wealth",
+   "startMs": 86769,
+   "endMs": 87063
+  },
+  {
+   "text": " fund",
+   "startMs": 87063,
+   "endMs": 87357
+  },
+  {
+   "text": " insists",
+   "startMs": 87357,
+   "endMs": 87870
+  },
+  {
+   "text": " nothing",
+   "startMs": 87870,
+   "endMs": 88382
+  },
+  {
+   "text": " is",
+   "startMs": 88382,
+   "endMs": 88677
+  },
+  {
+   "text": " cancelled.",
+   "startMs": 88677,
+   "endMs": 89407
+  },
+  {
+   "text": " They",
+   "startMs": 89631,
+   "endMs": 89835
+  },
+  {
+   "text": " say",
+   "startMs": 89835,
+   "endMs": 90039
+  },
+  {
+   "text": " The",
+   "startMs": 90039,
+   "endMs": 90243
+  },
+  {
+   "text": " Line",
+   "startMs": 90243,
+   "endMs": 90508
+  },
+  {
+   "text": " isn't",
+   "startMs": 90508,
+   "endMs": 90712
+  },
+  {
+   "text": " essential",
+   "startMs": 90712,
+   "endMs": 91218
+  },
+  {
+   "text": " by",
+   "startMs": 91218,
+   "endMs": 91422
+  },
+  {
+   "text": " 2030,",
+   "startMs": 91422,
+   "endMs": 92389
+  },
+  {
+   "text": " as",
+   "startMs": 92629,
+   "endMs": 92921
+  },
+  {
+   "text": " funds",
+   "startMs": 92921,
+   "endMs": 93212
+  },
+  {
+   "text": " shift",
+   "startMs": 93212,
+   "endMs": 93503
+  },
+  {
+   "text": " to",
+   "startMs": 93503,
+   "endMs": 93794
+  },
+  {
+   "text": " Riyadh's",
+   "startMs": 93794,
+   "endMs": 94085
+  },
+  {
+   "text": " Expo",
+   "startMs": 94085,
+   "endMs": 94592
+  },
+  {
+   "text": " and",
+   "startMs": 94592,
+   "endMs": 94884
+  },
+  {
+   "text": " World",
+   "startMs": 94884,
+   "endMs": 95175
+  },
+  {
+   "text": " Cup.",
+   "startMs": 95175,
+   "endMs": 95466
+  },
+  {
+   "text": " And",
+   "startMs": 95966,
+   "endMs": 96330
+  },
+  {
+   "text": " NEOM",
+   "startMs": 96330,
+   "endMs": 96693
+  },
+  {
+   "text": " isn't",
+   "startMs": 96693,
+   "endMs": 97057
+  },
+  {
+   "text": " empty.",
+   "startMs": 97057,
+   "endMs": 97690
+  },
+  {
+   "text": " Its",
+   "startMs": 97859,
+   "endMs": 98098
+  },
+  {
+   "text": " Red",
+   "startMs": 98098,
+   "endMs": 98338
+  },
+  {
+   "text": " Sea",
+   "startMs": 98338,
+   "endMs": 98577
+  },
+  {
+   "text": " port",
+   "startMs": 98577,
+   "endMs": 98816
+  },
+  {
+   "text": " is",
+   "startMs": 98816,
+   "endMs": 99055
+  },
+  {
+   "text": " running.",
+   "startMs": 99055,
+   "endMs": 99472
+  },
+  {
+   "text": " An",
+   "startMs": 99819,
+   "endMs": 100108
+  },
+  {
+   "text": " eight-point-four-billion-dollar",
+   "startMs": 100108,
+   "endMs": 101684
+  },
+  {
+   "text": " green",
+   "startMs": 101684,
+   "endMs": 101974
+  },
+  {
+   "text": " hydrogen",
+   "startMs": 101974,
+   "endMs": 102692
+  },
+  {
+   "text": " plant",
+   "startMs": 102692,
+   "endMs": 102981
+  },
+  {
+   "text": " is",
+   "startMs": 102981,
+   "endMs": 103271
+  },
+  {
+   "text": " nearly",
+   "startMs": 103271,
+   "endMs": 103775
+  },
+  {
+   "text": " done.",
+   "startMs": 103775,
+   "endMs": 104150
+  },
+  {
+   "text": " Resort",
+   "startMs": 104460,
+   "endMs": 104834
+  },
+  {
+   "text": " island",
+   "startMs": 104834,
+   "endMs": 105208
+  },
+  {
+   "text": " Sindalah",
+   "startMs": 105208,
+   "endMs": 105740
+  },
+  {
+   "text": " already",
+   "startMs": 105740,
+   "endMs": 106273
+  },
+  {
+   "text": " debuted.",
+   "startMs": 106273,
+   "endMs": 106806
+  },
+  {
+   "text": " The",
+   "startMs": 107306,
+   "endMs": 107555
+  },
+  {
+   "text": " Line",
+   "startMs": 107555,
+   "endMs": 107877
+  },
+  {
+   "text": " became",
+   "startMs": 107877,
+   "endMs": 108383
+  },
+  {
+   "text": " the",
+   "startMs": 108383,
+   "endMs": 108632
+  },
+  {
+   "text": " century's",
+   "startMs": 108632,
+   "endMs": 109248
+  },
+  {
+   "text": " most",
+   "startMs": 109248,
+   "endMs": 109497
+  },
+  {
+   "text": " famous",
+   "startMs": 109497,
+   "endMs": 109930
+  },
+  {
+   "text": " render.",
+   "startMs": 109930,
+   "endMs": 110362
+  },
+  {
+   "text": " But",
+   "startMs": 110680,
+   "endMs": 111033
+  },
+  {
+   "text": " renders",
+   "startMs": 111033,
+   "endMs": 111647
+  },
+  {
+   "text": " erase",
+   "startMs": 111647,
+   "endMs": 112366
+  },
+  {
+   "text": " gravity,",
+   "startMs": 112366,
+   "endMs": 113242
+  },
+  {
+   "text": " budgets,",
+   "startMs": 113513,
+   "endMs": 113998
+  },
+  {
+   "text": " and",
+   "startMs": 113998,
+   "endMs": 114169
+  },
+  {
+   "text": " deserts.",
+   "startMs": 114169,
+   "endMs": 114466
+  },
+  {
+   "text": " Concrete",
+   "startMs": 114837,
+   "endMs": 115376
+  },
+  {
+   "text": " never",
+   "startMs": 115376,
+   "endMs": 115836
+  },
+  {
+   "text": " forgets.",
+   "startMs": 115836,
+   "endMs": 116296
+  },
+  {
+   "text": " So",
+   "startMs": 116796,
+   "endMs": 117012
+  },
+  {
+   "text": " what's",
+   "startMs": 117012,
+   "endMs": 117229
+  },
+  {
+   "text": " your",
+   "startMs": 117229,
+   "endMs": 117445
+  },
+  {
+   "text": " verdict?",
+   "startMs": 117445,
+   "endMs": 117821
+  },
+  {
+   "text": " Was",
+   "startMs": 118340,
+   "endMs": 118670
+  },
+  {
+   "text": " NEOM",
+   "startMs": 118670,
+   "endMs": 119000
+  },
+  {
+   "text": " bold",
+   "startMs": 119000,
+   "endMs": 119330
+  },
+  {
+   "text": " vision",
+   "startMs": 119330,
+   "endMs": 119904
+  },
+  {
+   "text": " architecture",
+   "startMs": 119904,
+   "endMs": 121065
+  },
+  {
+   "text": " needed,",
+   "startMs": 121065,
+   "endMs": 121639
+  },
+  {
+   "text": " or",
+   "startMs": 121833,
+   "endMs": 122011
+  },
+  {
+   "text": " the",
+   "startMs": 122011,
+   "endMs": 122189
+  },
+  {
+   "text": " costliest",
+   "startMs": 122189,
+   "endMs": 122498
+  },
+  {
+   "text": " lesson",
+   "startMs": 122498,
+   "endMs": 122807
+  },
+  {
+   "text": " in",
+   "startMs": 122807,
+   "endMs": 122985
+  },
+  {
+   "text": " urban",
+   "startMs": 122985,
+   "endMs": 123295
+  },
+  {
+   "text": " planning?",
+   "startMs": 123295,
+   "endMs": 123604
+  },
+  {
+   "text": " Tell",
+   "startMs": 124230,
+   "endMs": 124372
+  },
+  {
+   "text": " me",
+   "startMs": 124372,
+   "endMs": 124514
+  },
+  {
+   "text": " in",
+   "startMs": 124514,
+   "endMs": 124656
+  },
+  {
+   "text": " the",
+   "startMs": 124656,
+   "endMs": 124799
+  },
+  {
+   "text": " comments.",
+   "startMs": 124799,
+   "endMs": 125046
+  }
+ ],
+ "total": 130.546,
+ "music": "ep04/music.wav"
+}

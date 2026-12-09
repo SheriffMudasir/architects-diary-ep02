@@ -1,0 +1,21 @@
+provider: lyria
+
+Instrumental underscore for a 131-second short architecture documentary: "What Really Happened to NEOM?". No vocals. It sits under a spoken voiceover, so keep it sparse, mid-low register, nothing busy in the speech frequencies.
+
+Instruments: sleek analog synth pulse, warm oud motif, deep cinematic cello drone, minimalist felt piano, subtle architectural ticking percussion. Key: C minor moving to E-flat major. Tempo around 88 BPM. Modern investigative architectural documentary score.
+
+Structure (timestamps):
+- 0s–19s: mysterious and investigative: sparse synth pulse and plucked oud building curiosity.
+- 20s–40s: futuristic wonder: shimmering airy pads and crisp rising piano arpeggios.
+- 41s–74s: sobering tension: low cello drone and heavy muted pulse as numbers scale down.
+- 74s–95s: measured documentary drive: steady ticking rhythm and restrained strings.
+- 96s–116s: grounded clarity: warm piano and acoustic textures replacing futuristic synths.
+- 117s–131s: reflective open question: sparse felt piano and oud resolving cleanly into silence.
+
+--- model notes ---
+[[A0]]
+[[B1]]
+[[C2]]
+[[D3]]
+[[C4]]
+[[E5]]

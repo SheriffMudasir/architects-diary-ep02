@@ -1,0 +1,53 @@
+[
+  {
+    "name": "tabuk-desert",
+    "file": "ep04/media/tabuk-desert.jpg",
+    "provider": "openverse",
+    "title": "Hisma Desert - Neom, Saudi Arabia",
+    "creator": "traveltastediscover",
+    "license": "CC PDM 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://www.flickr.com/photos/199641751@N05/53621774297"
+  },
+  {
+    "name": "red-sea-iss",
+    "file": "ep04/media/red-sea-iss.jpg",
+    "provider": "wikimedia",
+    "title": "ISS-66 Northwestern coast of Saudi Arabia on the Red Sea.jpg",
+    "creator": "NASA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS-66_Northwestern_coast_of_Saudi_Arabia_on_the_Red_Sea.jpg"
+  },
+  {
+    "name": "neom-mirror-wall",
+    "file": "ep04/media/neom-mirror-wall.jpg",
+    "title": "The Line: Twin Mirrored Walls in Desert",
+    "creator": "Architect's Diary (AI Editorial)",
+    "license": "Original",
+    "source": "Generated for Architect's Diary Ep. 04"
+  },
+  {
+    "name": "neom-vertical-cutaway",
+    "file": "ep04/media/neom-vertical-cutaway.jpg",
+    "title": "Vertical Zero-Car City Cutaway",
+    "creator": "Architect's Diary (AI Editorial)",
+    "license": "Original",
+    "source": "Generated for Architect's Diary Ep. 04"
+  },
+  {
+    "name": "neom-desert-trench",
+    "file": "ep04/media/neom-desert-trench.jpg",
+    "title": "Desert Trench vs. Unbuilt 500 m Vision",
+    "creator": "Architect's Diary (AI Editorial)",
+    "license": "Original",
+    "source": "Generated for Architect's Diary Ep. 04"
+  },
+  {
+    "name": "neom-port-hydrogen",
+    "file": "ep04/media/neom-port-hydrogen.jpg",
+    "title": "Oxagon Port & Green Hydrogen Complex",
+    "creator": "Architect's Diary (AI Editorial)",
+    "license": "Original",
+    "source": "Generated for Architect's Diary Ep. 04"
+  }
+]
