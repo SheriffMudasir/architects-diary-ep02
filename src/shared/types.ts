@@ -88,8 +88,30 @@ export type Tag = {
 
 export type World = { items: Item[]; tags: Tag[] };
 
+export type ThumbnailCallout = {
+  text: string;
+  at: V3;
+  tone?: "ink" | "accent" | "paper";
+  dy?: number;
+};
+
+export type ThumbnailSpec = {
+  eyebrow: string;
+  titleLines: string[];
+  accentLine: string;
+  footerLeft: string;
+  footerRight: string;
+  /** Optional isometric 3D hero scene (omit if using heroImage). */
+  cam?: Cam;
+  items?: Item[];
+  callouts?: ThumbnailCallout[];
+  /** Optional bespoke AI editorial illustration path in public/ (e.g. "ep04/media/cover-art.jpg"). */
+  heroImage?: string;
+};
+
 export type EpisodeDef = EpisodeScript & {
   compositionId: string;
   worldAt: (tl: Timeline, t: number) => World;
   camAt: (tl: Timeline, t: number, sx: number, sy: number) => Cam;
+  thumbnail?: ThumbnailSpec;
 };

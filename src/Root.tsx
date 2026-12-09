@@ -1,6 +1,7 @@
-import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
+import { CalculateMetadataFunction, Composition, Still, staticFile } from "remotion";
 import { EPISODES } from "./episodes";
 import { Episode, EpisodeProps } from "./shared/Episode";
+import { Thumbnail } from "./shared/Thumbnail";
 import { loadTimeline } from "./shared/timeline";
 import { FPS, H, W } from "./theme";
 
@@ -32,6 +33,16 @@ export const RemotionRoot: React.FC = () => {
           height={H}
           defaultProps={{ episodeId: ep.id, timeline: null, credits: [] }}
           calculateMetadata={calculateMetadata}
+        />
+      ))}
+      {EPISODES.filter((ep) => ep.thumbnail).map((ep) => (
+        <Still
+          key={`${ep.id}-thumb`}
+          id={`${ep.compositionId}Thumb`}
+          component={Thumbnail}
+          width={W}
+          height={H}
+          defaultProps={{ episodeId: ep.id }}
         />
       ))}
     </>

@@ -2,4 +2,10 @@ import type { EpisodeDef } from "../shared/types";
 import { SCRIPT } from "./script";
 import { camAt, worldAt } from "./world";
 
-export const __CONST__: EpisodeDef = { ...SCRIPT, compositionId: "__COMP__", worldAt, camAt };
+export const __CONST__: EpisodeDef = {
+  ...SCRIPT,
+  compositionId: "__COMP__",
+  worldAt,
+  camAt,
+  // Define `thumbnail` here (3D isometric cam+items or AI editorial `heroImage`) to enable `npm run thumbnail -- __EP__`.
+};
