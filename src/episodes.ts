@@ -3,11 +3,13 @@ import type { EpisodeDef } from "./shared/types";
 import { EP02 } from "./ep02";
 import { EP03 } from "./ep03";
 import { EP04 } from "./ep04";
+import { EP05 } from "./ep05";
 // @new-episode-import
 
 export const EPISODES: EpisodeDef[] = [
   EP02,
   EP03,
   EP04,
+  EP05,
   // @new-episode-entry
 ];

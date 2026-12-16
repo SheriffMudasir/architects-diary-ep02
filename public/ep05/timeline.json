@@ -1,0 +1,3651 @@
+{
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.5,
+   "end": 16.57,
+   "audio": "ep05/audio/hook.wav"
+  },
+  {
+   "id": "bedford",
+   "start": 17.07,
+   "end": 36.49,
+   "audio": "ep05/audio/bedford.wav"
+  },
+  {
+   "id": "unit9",
+   "start": 36.99,
+   "end": 54.53,
+   "audio": "ep05/audio/unit9.wav"
+  },
+  {
+   "id": "malevich",
+   "start": 55.03,
+   "end": 69.52,
+   "audio": "ep05/audio/malevich.wav"
+  },
+  {
+   "id": "suprematism",
+   "start": 70.02,
+   "end": 86.1,
+   "audio": "ep05/audio/suprematism.wav"
+  },
+  {
+   "id": "arkhitekton",
+   "start": 86.6,
+   "end": 105.57,
+   "audio": "ep05/audio/arkhitekton.wav"
+  },
+  {
+   "id": "brief",
+   "start": 106.07,
+   "end": 121.3,
+   "audio": "ep05/audio/brief.wav"
+  },
+  {
+   "id": "hotel",
+   "start": 121.8,
+   "end": 139.94,
+   "audio": "ep05/audio/hotel.wav"
+  },
+  {
+   "id": "tictic",
+   "start": 140.44,
+   "end": 161.14,
+   "audio": "ep05/audio/tictic.wav"
+  },
+  {
+   "id": "painting",
+   "start": 161.64,
+   "end": 179.93,
+   "audio": "ep05/audio/painting.wav"
+  },
+  {
+   "id": "canvas",
+   "start": 180.43,
+   "end": 199.747,
+   "audio": "ep05/audio/canvas.wav"
+  },
+  {
+   "id": "orbit",
+   "start": 200.247,
+   "end": 213.467,
+   "audio": "ep05/audio/orbit.wav"
+  },
+  {
+   "id": "deg89",
+   "start": 213.967,
+   "end": 232.847,
+   "audio": "ep05/audio/deg89.wav"
+  },
+  {
+   "id": "staircase",
+   "start": 233.347,
+   "end": 251.323,
+   "audio": "ep05/audio/staircase.wav"
+  },
+  {
+   "id": "paper",
+   "start": 251.823,
+   "end": 272.442,
+   "audio": "ep05/audio/paper.wav"
+  },
+  {
+   "id": "vitra",
+   "start": 272.942,
+   "end": 292.522,
+   "audio": "ep05/audio/vitra.wav"
+  },
+  {
+   "id": "pritzker",
+   "start": 293.022,
+   "end": 312.142,
+   "audio": "ep05/audio/pritzker.wav"
+  },
+  {
+   "id": "coda",
+   "start": 312.642,
+   "end": 327.252,
+   "audio": "ep05/audio/coda.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "In",
+   "startMs": 500,
+   "endMs": 728
+  },
+  {
+   "text": " 1976,",
+   "startMs": 728,
+   "endMs": 1806
+  },
+  {
+   "text": " a",
+   "startMs": 1806,
+   "endMs": 1997
+  },
+  {
+   "text": " twenty-six-year-old",
+   "startMs": 1997,
+   "endMs": 2753
+  },
+  {
+   "text": " architecture",
+   "startMs": 2753,
+   "endMs": 3424
+  },
+  {
+   "text": " student",
+   "startMs": 3424,
+   "endMs": 3756
+  },
+  {
+   "text": " in",
+   "startMs": 3756,
+   "endMs": 3947
+  },
+  {
+   "text": " London",
+   "startMs": 3947,
+   "endMs": 4279
+  },
+  {
+   "text": " scribbled",
+   "startMs": 4279,
+   "endMs": 4611
+  },
+  {
+   "text": " a",
+   "startMs": 4611,
+   "endMs": 4801
+  },
+  {
+   "text": " confession",
+   "startMs": 4801,
+   "endMs": 5275
+  },
+  {
+   "text": " in",
+   "startMs": 5275,
+   "endMs": 5465
+  },
+  {
+   "text": " her",
+   "startMs": 5465,
+   "endMs": 5656
+  },
+  {
+   "text": " notebook:",
+   "startMs": 5656,
+   "endMs": 6129
+  },
+  {
+   "text": " the",
+   "startMs": 6428,
+   "endMs": 6648
+  },
+  {
+   "text": " lecture",
+   "startMs": 6648,
+   "endMs": 7096
+  },
+  {
+   "text": " on",
+   "startMs": 7096,
+   "endMs": 7316
+  },
+  {
+   "text": " Russian",
+   "startMs": 7316,
+   "endMs": 7699
+  },
+  {
+   "text": " abstract",
+   "startMs": 7699,
+   "endMs": 8082
+  },
+  {
+   "text": " art",
+   "startMs": 8082,
+   "endMs": 8302
+  },
+  {
+   "text": " was",
+   "startMs": 8302,
+   "endMs": 8522
+  },
+  {
+   "text": " one",
+   "startMs": 8522,
+   "endMs": 8808
+  },
+  {
+   "text": " of",
+   "startMs": 8808,
+   "endMs": 9028
+  },
+  {
+   "text": " the",
+   "startMs": 9028,
+   "endMs": 9248
+  },
+  {
+   "text": " most",
+   "startMs": 9248,
+   "endMs": 9468
+  },
+  {
+   "text": " boring",
+   "startMs": 9468,
+   "endMs": 9851
+  },
+  {
+   "text": " she",
+   "startMs": 9851,
+   "endMs": 10071
+  },
+  {
+   "text": " had",
+   "startMs": 10071,
+   "endMs": 10291
+  },
+  {
+   "text": " ever",
+   "startMs": 10291,
+   "endMs": 10674
+  },
+  {
+   "text": " attended.",
+   "startMs": 10674,
+   "endMs": 11220
+  },
+  {
+   "text": " Yet",
+   "startMs": 11512,
+   "endMs": 11759
+  },
+  {
+   "text": " that",
+   "startMs": 11759,
+   "endMs": 12007
+  },
+  {
+   "text": " artist's",
+   "startMs": 12007,
+   "endMs": 12437
+  },
+  {
+   "text": " ideas",
+   "startMs": 12437,
+   "endMs": 12868
+  },
+  {
+   "text": " would",
+   "startMs": 12868,
+   "endMs": 13115
+  },
+  {
+   "text": " help",
+   "startMs": 13115,
+   "endMs": 13363
+  },
+  {
+   "text": " her",
+   "startMs": 13363,
+   "endMs": 13610
+  },
+  {
+   "text": " break",
+   "startMs": 13610,
+   "endMs": 13858
+  },
+  {
+   "text": " architecture's",
+   "startMs": 13858,
+   "endMs": 14838
+  },
+  {
+   "text": " ninety-degree",
+   "startMs": 14838,
+   "endMs": 15709
+  },
+  {
+   "text": " box",
+   "startMs": 15709,
+   "endMs": 15956
+  },
+  {
+   "text": " forever.",
+   "startMs": 15956,
+   "endMs": 16570
+  },
+  {
+   "text": " Born",
+   "startMs": 17070,
+   "endMs": 17330
+  },
+  {
+   "text": " in",
+   "startMs": 17330,
+   "endMs": 17589
+  },
+  {
+   "text": " Baghdad",
+   "startMs": 17589,
+   "endMs": 18041
+  },
+  {
+   "text": " and",
+   "startMs": 18041,
+   "endMs": 18300
+  },
+  {
+   "text": " trained",
+   "startMs": 18300,
+   "endMs": 18752
+  },
+  {
+   "text": " in",
+   "startMs": 18752,
+   "endMs": 19012
+  },
+  {
+   "text": " mathematics",
+   "startMs": 19012,
+   "endMs": 19848
+  },
+  {
+   "text": " in",
+   "startMs": 19848,
+   "endMs": 20107
+  },
+  {
+   "text": " Beirut,",
+   "startMs": 20107,
+   "endMs": 20559
+  },
+  {
+   "text": " Zaha",
+   "startMs": 20748,
+   "endMs": 21138
+  },
+  {
+   "text": " Hadid",
+   "startMs": 21138,
+   "endMs": 21528
+  },
+  {
+   "text": " arrived",
+   "startMs": 21528,
+   "endMs": 22084
+  },
+  {
+   "text": " at",
+   "startMs": 22084,
+   "endMs": 22308
+  },
+  {
+   "text": " London's",
+   "startMs": 22308,
+   "endMs": 22698
+  },
+  {
+   "text": " Architectural",
+   "startMs": 22698,
+   "endMs": 23585
+  },
+  {
+   "text": " Association",
+   "startMs": 23585,
+   "endMs": 24307
+  },
+  {
+   "text": " in",
+   "startMs": 24307,
+   "endMs": 24531
+  },
+  {
+   "text": " 1972.",
+   "startMs": 24531,
+   "endMs": 25593
+  },
+  {
+   "text": " Unlike",
+   "startMs": 26144,
+   "endMs": 26642
+  },
+  {
+   "text": " conventional",
+   "startMs": 26642,
+   "endMs": 27428
+  },
+  {
+   "text": " universities,",
+   "startMs": 27428,
+   "endMs": 28396
+  },
+  {
+   "text": " the",
+   "startMs": 28396,
+   "endMs": 28667
+  },
+  {
+   "text": " AA",
+   "startMs": 28667,
+   "endMs": 28939
+  },
+  {
+   "text": " had",
+   "startMs": 28939,
+   "endMs": 29210
+  },
+  {
+   "text": " no",
+   "startMs": 29210,
+   "endMs": 29481
+  },
+  {
+   "text": " fixed",
+   "startMs": 29481,
+   "endMs": 29953
+  },
+  {
+   "text": " syllabus—just",
+   "startMs": 29953,
+   "endMs": 30827
+  },
+  {
+   "text": " competing",
+   "startMs": 30827,
+   "endMs": 31500
+  },
+  {
+   "text": " studio",
+   "startMs": 31500,
+   "endMs": 31973
+  },
+  {
+   "text": " laboratories",
+   "startMs": 31973,
+   "endMs": 33048
+  },
+  {
+   "text": " called",
+   "startMs": 33048,
+   "endMs": 33520
+  },
+  {
+   "text": " units,",
+   "startMs": 33520,
+   "endMs": 33992
+  },
+  {
+   "text": " pushing",
+   "startMs": 34159,
+   "endMs": 34483
+  },
+  {
+   "text": " architecture",
+   "startMs": 34483,
+   "endMs": 35138
+  },
+  {
+   "text": " past",
+   "startMs": 35138,
+   "endMs": 35324
+  },
+  {
+   "text": " every",
+   "startMs": 35324,
+   "endMs": 35786
+  },
+  {
+   "text": " accepted",
+   "startMs": 35786,
+   "endMs": 36249
+  },
+  {
+   "text": " rule.",
+   "startMs": 36249,
+   "endMs": 36490
+  },
+  {
+   "text": " She",
+   "startMs": 36990,
+   "endMs": 37208
+  },
+  {
+   "text": " joined",
+   "startMs": 37208,
+   "endMs": 37588
+  },
+  {
+   "text": " Diploma",
+   "startMs": 37588,
+   "endMs": 38129
+  },
+  {
+   "text": " Unit",
+   "startMs": 38129,
+   "endMs": 38508
+  },
+  {
+   "text": " Nine,",
+   "startMs": 38508,
+   "endMs": 38791
+  },
+  {
+   "text": " led",
+   "startMs": 39082,
+   "endMs": 39550
+  },
+  {
+   "text": " by",
+   "startMs": 39550,
+   "endMs": 40019
+  },
+  {
+   "text": " two",
+   "startMs": 40019,
+   "endMs": 40487
+  },
+  {
+   "text": " radical",
+   "startMs": 40487,
+   "endMs": 41649
+  },
+  {
+   "text": " tutors",
+   "startMs": 41649,
+   "endMs": 42465
+  },
+  {
+   "text": " who",
+   "startMs": 42465,
+   "endMs": 42933
+  },
+  {
+   "text": " had",
+   "startMs": 42933,
+   "endMs": 43402
+  },
+  {
+   "text": " just",
+   "startMs": 43402,
+   "endMs": 43870
+  },
+  {
+   "text": " co-founded",
+   "startMs": 43870,
+   "endMs": 45032
+  },
+  {
+   "text": " OMA:",
+   "startMs": 45032,
+   "endMs": 45848
+  },
+  {
+   "text": " Rem",
+   "startMs": 46092,
+   "endMs": 46289
+  },
+  {
+   "text": " Koolhaas",
+   "startMs": 46289,
+   "endMs": 46632
+  },
+  {
+   "text": " and",
+   "startMs": 46632,
+   "endMs": 46829
+  },
+  {
+   "text": " Elia",
+   "startMs": 46829,
+   "endMs": 47172
+  },
+  {
+   "text": " Zenghelis.",
+   "startMs": 47172,
+   "endMs": 47660
+  },
+  {
+   "text": " Their",
+   "startMs": 47660,
+   "endMs": 47857
+  },
+  {
+   "text": " studio",
+   "startMs": 47857,
+   "endMs": 48200
+  },
+  {
+   "text": " chased",
+   "startMs": 48200,
+   "endMs": 48543
+  },
+  {
+   "text": " the",
+   "startMs": 48543,
+   "endMs": 48740
+  },
+  {
+   "text": " unfinished",
+   "startMs": 48740,
+   "endMs": 49374
+  },
+  {
+   "text": " dream",
+   "startMs": 49374,
+   "endMs": 49571
+  },
+  {
+   "text": " of",
+   "startMs": 49571,
+   "endMs": 49768
+  },
+  {
+   "text": " utopian",
+   "startMs": 49768,
+   "endMs": 50256
+  },
+  {
+   "text": " modernism—especially",
+   "startMs": 50256,
+   "endMs": 51328
+  },
+  {
+   "text": " the",
+   "startMs": 51328,
+   "endMs": 51525
+  },
+  {
+   "text": " explosive",
+   "startMs": 51525,
+   "endMs": 52072
+  },
+  {
+   "text": " Russian",
+   "startMs": 52072,
+   "endMs": 52415
+  },
+  {
+   "text": " avant-garde",
+   "startMs": 52415,
+   "endMs": 52962
+  },
+  {
+   "text": " of",
+   "startMs": 52962,
+   "endMs": 53159
+  },
+  {
+   "text": " the",
+   "startMs": 53159,
+   "endMs": 53356
+  },
+  {
+   "text": " early",
+   "startMs": 53356,
+   "endMs": 53699
+  },
+  {
+   "text": " twentieth",
+   "startMs": 53699,
+   "endMs": 54041
+  },
+  {
+   "text": " century.",
+   "startMs": 54041,
+   "endMs": 54530
+  },
+  {
+   "text": " At",
+   "startMs": 55030,
+   "endMs": 55253
+  },
+  {
+   "text": " the",
+   "startMs": 55253,
+   "endMs": 55477
+  },
+  {
+   "text": " center",
+   "startMs": 55477,
+   "endMs": 55865
+  },
+  {
+   "text": " of",
+   "startMs": 55865,
+   "endMs": 56089
+  },
+  {
+   "text": " that",
+   "startMs": 56089,
+   "endMs": 56312
+  },
+  {
+   "text": " revolution",
+   "startMs": 56312,
+   "endMs": 57031
+  },
+  {
+   "text": " stood",
+   "startMs": 57031,
+   "endMs": 57255
+  },
+  {
+   "text": " Kazimir",
+   "startMs": 57255,
+   "endMs": 57809
+  },
+  {
+   "text": " Malevich.",
+   "startMs": 57809,
+   "endMs": 58363
+  },
+  {
+   "text": " In",
+   "startMs": 58650,
+   "endMs": 58897
+  },
+  {
+   "text": " 1915,",
+   "startMs": 58897,
+   "endMs": 60064
+  },
+  {
+   "text": " he",
+   "startMs": 60064,
+   "endMs": 60479
+  },
+  {
+   "text": " shocked",
+   "startMs": 60479,
+   "endMs": 61203
+  },
+  {
+   "text": " the",
+   "startMs": 61203,
+   "endMs": 61618
+  },
+  {
+   "text": " art",
+   "startMs": 61618,
+   "endMs": 62034
+  },
+  {
+   "text": " world",
+   "startMs": 62034,
+   "endMs": 62449
+  },
+  {
+   "text": " with",
+   "startMs": 62449,
+   "endMs": 62865
+  },
+  {
+   "text": " Black",
+   "startMs": 62865,
+   "endMs": 63280
+  },
+  {
+   "text": " Square,",
+   "startMs": 63280,
+   "endMs": 63819
+  },
+  {
+   "text": " launching",
+   "startMs": 64003,
+   "endMs": 64330
+  },
+  {
+   "text": " Suprematism—a",
+   "startMs": 64330,
+   "endMs": 65075
+  },
+  {
+   "text": " radical",
+   "startMs": 65075,
+   "endMs": 65541
+  },
+  {
+   "text": " art",
+   "startMs": 65541,
+   "endMs": 65729
+  },
+  {
+   "text": " movement",
+   "startMs": 65729,
+   "endMs": 66195
+  },
+  {
+   "text": " that",
+   "startMs": 66195,
+   "endMs": 66383
+  },
+  {
+   "text": " stripped",
+   "startMs": 66383,
+   "endMs": 66710
+  },
+  {
+   "text": " away",
+   "startMs": 66710,
+   "endMs": 67037
+  },
+  {
+   "text": " realism,",
+   "startMs": 67037,
+   "endMs": 67363
+  },
+  {
+   "text": " gravity,",
+   "startMs": 67363,
+   "endMs": 67830
+  },
+  {
+   "text": " and",
+   "startMs": 67830,
+   "endMs": 68017
+  },
+  {
+   "text": " the",
+   "startMs": 68017,
+   "endMs": 68205
+  },
+  {
+   "text": " horizon",
+   "startMs": 68205,
+   "endMs": 68671
+  },
+  {
+   "text": " line",
+   "startMs": 68671,
+   "endMs": 68915
+  },
+  {
+   "text": " altogether.",
+   "startMs": 68915,
+   "endMs": 69520
+  },
+  {
+   "text": " Alongside",
+   "startMs": 70020,
+   "endMs": 70860
+  },
+  {
+   "text": " Russian",
+   "startMs": 70860,
+   "endMs": 71387
+  },
+  {
+   "text": " Constructivism,",
+   "startMs": 71387,
+   "endMs": 72362
+  },
+  {
+   "text": " Suprematism",
+   "startMs": 72362,
+   "endMs": 73337
+  },
+  {
+   "text": " treated",
+   "startMs": 73337,
+   "endMs": 73864
+  },
+  {
+   "text": " rectangles,",
+   "startMs": 73864,
+   "endMs": 74614
+  },
+  {
+   "text": " bars,",
+   "startMs": 74614,
+   "endMs": 74917
+  },
+  {
+   "text": " and",
+   "startMs": 74917,
+   "endMs": 75218
+  },
+  {
+   "text": " diagonals",
+   "startMs": 75218,
+   "endMs": 75964
+  },
+  {
+   "text": " as",
+   "startMs": 75964,
+   "endMs": 76264
+  },
+  {
+   "text": " pure",
+   "startMs": 76264,
+   "endMs": 76654
+  },
+  {
+   "text": " weightless",
+   "startMs": 76654,
+   "endMs": 77178
+  },
+  {
+   "text": " forces",
+   "startMs": 77178,
+   "endMs": 77701
+  },
+  {
+   "text": " drifting",
+   "startMs": 77701,
+   "endMs": 78225
+  },
+  {
+   "text": " in",
+   "startMs": 78225,
+   "endMs": 78525
+  },
+  {
+   "text": " infinite",
+   "startMs": 78525,
+   "endMs": 79361
+  },
+  {
+   "text": " space.",
+   "startMs": 79361,
+   "endMs": 79750
+  },
+  {
+   "text": " No",
+   "startMs": 80004,
+   "endMs": 80626
+  },
+  {
+   "text": " up,",
+   "startMs": 80626,
+   "endMs": 81248
+  },
+  {
+   "text": " no",
+   "startMs": 81444,
+   "endMs": 81885
+  },
+  {
+   "text": " down,",
+   "startMs": 81885,
+   "endMs": 82325
+  },
+  {
+   "text": " no",
+   "startMs": 82604,
+   "endMs": 82811
+  },
+  {
+   "text": " ornament—only",
+   "startMs": 82811,
+   "endMs": 83631
+  },
+  {
+   "text": " kinetic",
+   "startMs": 83631,
+   "endMs": 84145
+  },
+  {
+   "text": " tension",
+   "startMs": 84145,
+   "endMs": 84505
+  },
+  {
+   "text": " between",
+   "startMs": 84505,
+   "endMs": 84865
+  },
+  {
+   "text": " floating",
+   "startMs": 84865,
+   "endMs": 85226
+  },
+  {
+   "text": " geometric",
+   "startMs": 85226,
+   "endMs": 85740
+  },
+  {
+   "text": " planes.",
+   "startMs": 85740,
+   "endMs": 86100
+  },
+  {
+   "text": " By",
+   "startMs": 86600,
+   "endMs": 86886
+  },
+  {
+   "text": " 1920,",
+   "startMs": 86886,
+   "endMs": 88243
+  },
+  {
+   "text": " Malevich",
+   "startMs": 88243,
+   "endMs": 88857
+  },
+  {
+   "text": " extruded",
+   "startMs": 88857,
+   "endMs": 89472
+  },
+  {
+   "text": " those",
+   "startMs": 89472,
+   "endMs": 89794
+  },
+  {
+   "text": " flat",
+   "startMs": 89794,
+   "endMs": 90041
+  },
+  {
+   "text": " canvases",
+   "startMs": 90041,
+   "endMs": 90656
+  },
+  {
+   "text": " into",
+   "startMs": 90656,
+   "endMs": 91087
+  },
+  {
+   "text": " three-dimensional",
+   "startMs": 91087,
+   "endMs": 92069
+  },
+  {
+   "text": " white",
+   "startMs": 92069,
+   "endMs": 92390
+  },
+  {
+   "text": " plaster",
+   "startMs": 92390,
+   "endMs": 92822
+  },
+  {
+   "text": " models",
+   "startMs": 92822,
+   "endMs": 93253
+  },
+  {
+   "text": " called",
+   "startMs": 93253,
+   "endMs": 93684
+  },
+  {
+   "text": " Arkhitektons.",
+   "startMs": 93684,
+   "endMs": 94483
+  },
+  {
+   "text": " His",
+   "startMs": 94809,
+   "endMs": 95188
+  },
+  {
+   "text": " horizontal",
+   "startMs": 95188,
+   "endMs": 96409
+  },
+  {
+   "text": " Architekton",
+   "startMs": 96409,
+   "endMs": 97630
+  },
+  {
+   "text": " Alpha",
+   "startMs": 97630,
+   "endMs": 98290
+  },
+  {
+   "text": " had",
+   "startMs": 98290,
+   "endMs": 98669
+  },
+  {
+   "text": " no",
+   "startMs": 98669,
+   "endMs": 99048
+  },
+  {
+   "text": " doors,",
+   "startMs": 99048,
+   "endMs": 99427
+  },
+  {
+   "text": " no",
+   "startMs": 99654,
+   "endMs": 99923
+  },
+  {
+   "text": " scale,",
+   "startMs": 99923,
+   "endMs": 100272
+  },
+  {
+   "text": " no",
+   "startMs": 100437,
+   "endMs": 101004
+  },
+  {
+   "text": " site,",
+   "startMs": 101004,
+   "endMs": 101738
+  },
+  {
+   "text": " and",
+   "startMs": 102016,
+   "endMs": 102207
+  },
+  {
+   "text": " no",
+   "startMs": 102207,
+   "endMs": 102398
+  },
+  {
+   "text": " function—a",
+   "startMs": 102398,
+   "endMs": 102873
+  },
+  {
+   "text": " gravity-free",
+   "startMs": 102873,
+   "endMs": 103404
+  },
+  {
+   "text": " sculpture",
+   "startMs": 103404,
+   "endMs": 103793
+  },
+  {
+   "text": " waiting",
+   "startMs": 103793,
+   "endMs": 104126
+  },
+  {
+   "text": " to",
+   "startMs": 104126,
+   "endMs": 104317
+  },
+  {
+   "text": " become",
+   "startMs": 104317,
+   "endMs": 104706
+  },
+  {
+   "text": " real",
+   "startMs": 104706,
+   "endMs": 104897
+  },
+  {
+   "text": " architecture.",
+   "startMs": 104897,
+   "endMs": 105570
+  },
+  {
+   "text": " For",
+   "startMs": 106070,
+   "endMs": 106319
+  },
+  {
+   "text": " her",
+   "startMs": 106319,
+   "endMs": 106568
+  },
+  {
+   "text": " breakthrough",
+   "startMs": 106568,
+   "endMs": 107001
+  },
+  {
+   "text": " fourth-year",
+   "startMs": 107001,
+   "endMs": 107434
+  },
+  {
+   "text": " Unit",
+   "startMs": 107434,
+   "endMs": 107868
+  },
+  {
+   "text": " Nine",
+   "startMs": 107868,
+   "endMs": 108190
+  },
+  {
+   "text": " project—the",
+   "startMs": 108190,
+   "endMs": 108697
+  },
+  {
+   "text": " work",
+   "startMs": 108697,
+   "endMs": 108946
+  },
+  {
+   "text": " that",
+   "startMs": 108946,
+   "endMs": 109195
+  },
+  {
+   "text": " launched",
+   "startMs": 109195,
+   "endMs": 109629
+  },
+  {
+   "text": " her",
+   "startMs": 109629,
+   "endMs": 109878
+  },
+  {
+   "text": " graduation",
+   "startMs": 109878,
+   "endMs": 110495
+  },
+  {
+   "text": " thesis",
+   "startMs": 110495,
+   "endMs": 110928
+  },
+  {
+   "text": " and",
+   "startMs": 110928,
+   "endMs": 111177
+  },
+  {
+   "text": " won",
+   "startMs": 111177,
+   "endMs": 111426
+  },
+  {
+   "text": " the",
+   "startMs": 111426,
+   "endMs": 111675
+  },
+  {
+   "text": " 1977",
+   "startMs": 111675,
+   "endMs": 112855
+  },
+  {
+   "text": " AA",
+   "startMs": 112855,
+   "endMs": 113104
+  },
+  {
+   "text": " Diploma",
+   "startMs": 113104,
+   "endMs": 113722
+  },
+  {
+   "text": " Prize—Zaha",
+   "startMs": 113722,
+   "endMs": 114524
+  },
+  {
+   "text": " took",
+   "startMs": 114524,
+   "endMs": 114773
+  },
+  {
+   "text": " Malevich's",
+   "startMs": 114773,
+   "endMs": 115391
+  },
+  {
+   "text": " weightless",
+   "startMs": 115391,
+   "endMs": 115824
+  },
+  {
+   "text": " Alpha",
+   "startMs": 115824,
+   "endMs": 116257
+  },
+  {
+   "text": " sculpture",
+   "startMs": 116257,
+   "endMs": 116764
+  },
+  {
+   "text": " and",
+   "startMs": 116764,
+   "endMs": 117013
+  },
+  {
+   "text": " crashed",
+   "startMs": 117013,
+   "endMs": 117446
+  },
+  {
+   "text": " it",
+   "startMs": 117446,
+   "endMs": 117695
+  },
+  {
+   "text": " straight",
+   "startMs": 117695,
+   "endMs": 117944
+  },
+  {
+   "text": " onto",
+   "startMs": 117944,
+   "endMs": 118378
+  },
+  {
+   "text": " London's",
+   "startMs": 118378,
+   "endMs": 118811
+  },
+  {
+   "text": " Hungerford",
+   "startMs": 118811,
+   "endMs": 119429
+  },
+  {
+   "text": " Bridge",
+   "startMs": 119429,
+   "endMs": 119751
+  },
+  {
+   "text": " over",
+   "startMs": 119751,
+   "endMs": 120184
+  },
+  {
+   "text": " the",
+   "startMs": 120184,
+   "endMs": 120433
+  },
+  {
+   "text": " River",
+   "startMs": 120433,
+   "endMs": 120867
+  },
+  {
+   "text": " Thames.",
+   "startMs": 120867,
+   "endMs": 121300
+  },
+  {
+   "text": " She",
+   "startMs": 121800,
+   "endMs": 122069
+  },
+  {
+   "text": " named",
+   "startMs": 122069,
+   "endMs": 122536
+  },
+  {
+   "text": " the",
+   "startMs": 122536,
+   "endMs": 122805
+  },
+  {
+   "text": " project",
+   "startMs": 122805,
+   "endMs": 123273
+  },
+  {
+   "text": " Malevich's",
+   "startMs": 123273,
+   "endMs": 123940
+  },
+  {
+   "text": " Tektonik.",
+   "startMs": 123940,
+   "endMs": 124607
+  },
+  {
+   "text": " It",
+   "startMs": 124955,
+   "endMs": 125180
+  },
+  {
+   "text": " was",
+   "startMs": 125180,
+   "endMs": 125405
+  },
+  {
+   "text": " a",
+   "startMs": 125405,
+   "endMs": 125630
+  },
+  {
+   "text": " fourteen-story",
+   "startMs": 125630,
+   "endMs": 126354
+  },
+  {
+   "text": " horizontal",
+   "startMs": 126354,
+   "endMs": 127078
+  },
+  {
+   "text": " skyscraper",
+   "startMs": 127078,
+   "endMs": 127636
+  },
+  {
+   "text": " housing",
+   "startMs": 127636,
+   "endMs": 128027
+  },
+  {
+   "text": " a",
+   "startMs": 128027,
+   "endMs": 128252
+  },
+  {
+   "text": " hotel",
+   "startMs": 128252,
+   "endMs": 128643
+  },
+  {
+   "text": " and",
+   "startMs": 128643,
+   "endMs": 128868
+  },
+  {
+   "text": " social",
+   "startMs": 128868,
+   "endMs": 129259
+  },
+  {
+   "text": " club",
+   "startMs": 129259,
+   "endMs": 129484
+  },
+  {
+   "text": " suspended",
+   "startMs": 129484,
+   "endMs": 130042
+  },
+  {
+   "text": " over",
+   "startMs": 130042,
+   "endMs": 130433
+  },
+  {
+   "text": " the",
+   "startMs": 130433,
+   "endMs": 130658
+  },
+  {
+   "text": " water.",
+   "startMs": 130658,
+   "endMs": 131049
+  },
+  {
+   "text": " Instead",
+   "startMs": 131382,
+   "endMs": 131873
+  },
+  {
+   "text": " of",
+   "startMs": 131873,
+   "endMs": 132156
+  },
+  {
+   "text": " rising",
+   "startMs": 132156,
+   "endMs": 132647
+  },
+  {
+   "text": " vertically",
+   "startMs": 132647,
+   "endMs": 133558
+  },
+  {
+   "text": " like",
+   "startMs": 133558,
+   "endMs": 133924
+  },
+  {
+   "text": " a",
+   "startMs": 133924,
+   "endMs": 134206
+  },
+  {
+   "text": " conventional",
+   "startMs": 134206,
+   "endMs": 135116
+  },
+  {
+   "text": " tower,",
+   "startMs": 135116,
+   "endMs": 135608
+  },
+  {
+   "text": " it",
+   "startMs": 135888,
+   "endMs": 136076
+  },
+  {
+   "text": " stretched",
+   "startMs": 136076,
+   "endMs": 136402
+  },
+  {
+   "text": " sideways—stitching",
+   "startMs": 136402,
+   "endMs": 137144
+  },
+  {
+   "text": " London's",
+   "startMs": 137144,
+   "endMs": 137470
+  },
+  {
+   "text": " Brutalist",
+   "startMs": 137470,
+   "endMs": 137935
+  },
+  {
+   "text": " South",
+   "startMs": 137935,
+   "endMs": 138122
+  },
+  {
+   "text": " Bank",
+   "startMs": 138122,
+   "endMs": 138310
+  },
+  {
+   "text": " to",
+   "startMs": 138310,
+   "endMs": 138497
+  },
+  {
+   "text": " the",
+   "startMs": 138497,
+   "endMs": 138684
+  },
+  {
+   "text": " nineteenth-century",
+   "startMs": 138684,
+   "endMs": 139565
+  },
+  {
+   "text": " North",
+   "startMs": 139565,
+   "endMs": 139753
+  },
+  {
+   "text": " Bank.",
+   "startMs": 139753,
+   "endMs": 139940
+  },
+  {
+   "text": " Rather",
+   "startMs": 140440,
+   "endMs": 141447
+  },
+  {
+   "text": " than",
+   "startMs": 141447,
+   "endMs": 142025
+  },
+  {
+   "text": " dividing",
+   "startMs": 142025,
+   "endMs": 143461
+  },
+  {
+   "text": " the",
+   "startMs": 143461,
+   "endMs": 144039
+  },
+  {
+   "text": " studio",
+   "startMs": 144039,
+   "endMs": 145046
+  },
+  {
+   "text": " brief",
+   "startMs": 145046,
+   "endMs": 145625
+  },
+  {
+   "text": " with",
+   "startMs": 145625,
+   "endMs": 146203
+  },
+  {
+   "text": " classmates,",
+   "startMs": 146203,
+   "endMs": 147639
+  },
+  {
+   "text": " Zaha",
+   "startMs": 147858,
+   "endMs": 148395
+  },
+  {
+   "text": " ignored",
+   "startMs": 148395,
+   "endMs": 149160
+  },
+  {
+   "text": " the",
+   "startMs": 149160,
+   "endMs": 149469
+  },
+  {
+   "text": " rules",
+   "startMs": 149469,
+   "endMs": 150006
+  },
+  {
+   "text": " and",
+   "startMs": 150006,
+   "endMs": 150314
+  },
+  {
+   "text": " mutated",
+   "startMs": 150314,
+   "endMs": 151080
+  },
+  {
+   "text": " the",
+   "startMs": 151080,
+   "endMs": 151388
+  },
+  {
+   "text": " whole",
+   "startMs": 151388,
+   "endMs": 151788
+  },
+  {
+   "text": " sculpture",
+   "startMs": 151788,
+   "endMs": 152417
+  },
+  {
+   "text": " single-handed.",
+   "startMs": 152417,
+   "endMs": 153411
+  },
+  {
+   "text": " Inside",
+   "startMs": 153613,
+   "endMs": 153728
+  },
+  {
+   "text": " Malevich's",
+   "startMs": 153728,
+   "endMs": 153869
+  },
+  {
+   "text": " seemingly",
+   "startMs": 153869,
+   "endMs": 154010
+  },
+  {
+   "text": " random",
+   "startMs": 154010,
+   "endMs": 154108
+  },
+  {
+   "text": " blocks,",
+   "startMs": 154108,
+   "endMs": 154165
+  },
+  {
+   "text": " she",
+   "startMs": 154360,
+   "endMs": 154535
+  },
+  {
+   "text": " uncovered",
+   "startMs": 154535,
+   "endMs": 155101
+  },
+  {
+   "text": " a",
+   "startMs": 155101,
+   "endMs": 155276
+  },
+  {
+   "text": " rhythmic",
+   "startMs": 155276,
+   "endMs": 155582
+  },
+  {
+   "text": " system",
+   "startMs": 155582,
+   "endMs": 155887
+  },
+  {
+   "text": " she",
+   "startMs": 155887,
+   "endMs": 156063
+  },
+  {
+   "text": " called",
+   "startMs": 156063,
+   "endMs": 156368
+  },
+  {
+   "text": " tic-tic—sliding",
+   "startMs": 156368,
+   "endMs": 156933
+  },
+  {
+   "text": " and",
+   "startMs": 156933,
+   "endMs": 157109
+  },
+  {
+   "text": " snapping",
+   "startMs": 157109,
+   "endMs": 157414
+  },
+  {
+   "text": " slabs",
+   "startMs": 157414,
+   "endMs": 157590
+  },
+  {
+   "text": " apart",
+   "startMs": 157590,
+   "endMs": 157895
+  },
+  {
+   "text": " to",
+   "startMs": 157895,
+   "endMs": 158070
+  },
+  {
+   "text": " carve",
+   "startMs": 158070,
+   "endMs": 158298
+  },
+  {
+   "text": " out",
+   "startMs": 158298,
+   "endMs": 158473
+  },
+  {
+   "text": " hotel",
+   "startMs": 158473,
+   "endMs": 158779
+  },
+  {
+   "text": " rooms,",
+   "startMs": 158779,
+   "endMs": 158954
+  },
+  {
+   "text": " clubs,",
+   "startMs": 159114,
+   "endMs": 159340
+  },
+  {
+   "text": " lobbies,",
+   "startMs": 159340,
+   "endMs": 159734
+  },
+  {
+   "text": " and",
+   "startMs": 159734,
+   "endMs": 159960
+  },
+  {
+   "text": " public",
+   "startMs": 159960,
+   "endMs": 160353
+  },
+  {
+   "text": " river",
+   "startMs": 160353,
+   "endMs": 160747
+  },
+  {
+   "text": " crossings.",
+   "startMs": 160747,
+   "endMs": 161140
+  },
+  {
+   "text": " How",
+   "startMs": 161640,
+   "endMs": 161896
+  },
+  {
+   "text": " did",
+   "startMs": 161896,
+   "endMs": 162151
+  },
+  {
+   "text": " she",
+   "startMs": 162151,
+   "endMs": 162407
+  },
+  {
+   "text": " finish",
+   "startMs": 162407,
+   "endMs": 162851
+  },
+  {
+   "text": " the",
+   "startMs": 162851,
+   "endMs": 163107
+  },
+  {
+   "text": " project?",
+   "startMs": 163107,
+   "endMs": 163552
+  },
+  {
+   "text": " She",
+   "startMs": 164038,
+   "endMs": 164295
+  },
+  {
+   "text": " found",
+   "startMs": 164295,
+   "endMs": 164553
+  },
+  {
+   "text": " flat",
+   "startMs": 164553,
+   "endMs": 164811
+  },
+  {
+   "text": " architectural",
+   "startMs": 164811,
+   "endMs": 165831
+  },
+  {
+   "text": " blueprints",
+   "startMs": 165831,
+   "endMs": 166280
+  },
+  {
+   "text": " and",
+   "startMs": 166280,
+   "endMs": 166538
+  },
+  {
+   "text": " rigid",
+   "startMs": 166538,
+   "endMs": 166986
+  },
+  {
+   "text": " orthographic",
+   "startMs": 166986,
+   "endMs": 167816
+  },
+  {
+   "text": " elevations",
+   "startMs": 167816,
+   "endMs": 168646
+  },
+  {
+   "text": " far",
+   "startMs": 168646,
+   "endMs": 168904
+  },
+  {
+   "text": " too",
+   "startMs": 168904,
+   "endMs": 169161
+  },
+  {
+   "text": " limiting.",
+   "startMs": 169161,
+   "endMs": 169801
+  },
+  {
+   "text": " So",
+   "startMs": 169991,
+   "endMs": 170224
+  },
+  {
+   "text": " she",
+   "startMs": 170224,
+   "endMs": 170458
+  },
+  {
+   "text": " traded",
+   "startMs": 170458,
+   "endMs": 170864
+  },
+  {
+   "text": " technical",
+   "startMs": 170864,
+   "endMs": 171443
+  },
+  {
+   "text": " drafting",
+   "startMs": 171443,
+   "endMs": 171850
+  },
+  {
+   "text": " for",
+   "startMs": 171850,
+   "endMs": 172083
+  },
+  {
+   "text": " vivid",
+   "startMs": 172083,
+   "endMs": 172489
+  },
+  {
+   "text": " acrylic",
+   "startMs": 172489,
+   "endMs": 173069
+  },
+  {
+   "text": " paintings,",
+   "startMs": 173069,
+   "endMs": 173475
+  },
+  {
+   "text": " Constructivist",
+   "startMs": 173724,
+   "endMs": 174479
+  },
+  {
+   "text": " collages,",
+   "startMs": 174479,
+   "endMs": 175061
+  },
+  {
+   "text": " and",
+   "startMs": 175061,
+   "endMs": 175295
+  },
+  {
+   "text": " exploded",
+   "startMs": 175295,
+   "endMs": 175876
+  },
+  {
+   "text": " axonometrics",
+   "startMs": 175876,
+   "endMs": 176805
+  },
+  {
+   "text": " showing",
+   "startMs": 176805,
+   "endMs": 177213
+  },
+  {
+   "text": " multiple",
+   "startMs": 177213,
+   "endMs": 177691
+  },
+  {
+   "text": " perspectives",
+   "startMs": 177691,
+   "endMs": 178446
+  },
+  {
+   "text": " at",
+   "startMs": 178446,
+   "endMs": 178680
+  },
+  {
+   "text": " the",
+   "startMs": 178680,
+   "endMs": 178914
+  },
+  {
+   "text": " exact",
+   "startMs": 178914,
+   "endMs": 179322
+  },
+  {
+   "text": " same",
+   "startMs": 179322,
+   "endMs": 179626
+  },
+  {
+   "text": " time.",
+   "startMs": 179626,
+   "endMs": 179930
+  },
+  {
+   "text": " Look",
+   "startMs": 180430,
+   "endMs": 180698
+  },
+  {
+   "text": " closely",
+   "startMs": 180698,
+   "endMs": 181364
+  },
+  {
+   "text": " at",
+   "startMs": 181364,
+   "endMs": 181632
+  },
+  {
+   "text": " her",
+   "startMs": 181632,
+   "endMs": 181900
+  },
+  {
+   "text": " actual",
+   "startMs": 181900,
+   "endMs": 182367
+  },
+  {
+   "text": " painting:",
+   "startMs": 182367,
+   "endMs": 182833
+  },
+  {
+   "text": " the",
+   "startMs": 183199,
+   "endMs": 183476
+  },
+  {
+   "text": " cobalt",
+   "startMs": 183476,
+   "endMs": 183960
+  },
+  {
+   "text": " River",
+   "startMs": 183960,
+   "endMs": 184444
+  },
+  {
+   "text": " Thames",
+   "startMs": 184444,
+   "endMs": 184927
+  },
+  {
+   "text": " bends",
+   "startMs": 184927,
+   "endMs": 185205
+  },
+  {
+   "text": " diagonally",
+   "startMs": 185205,
+   "endMs": 186101
+  },
+  {
+   "text": " beneath",
+   "startMs": 186101,
+   "endMs": 186584
+  },
+  {
+   "text": " a",
+   "startMs": 186584,
+   "endMs": 186862
+  },
+  {
+   "text": " razor-sharp",
+   "startMs": 186862,
+   "endMs": 187552
+  },
+  {
+   "text": " white",
+   "startMs": 187552,
+   "endMs": 187912
+  },
+  {
+   "text": " strip",
+   "startMs": 187912,
+   "endMs": 188190
+  },
+  {
+   "text": " of",
+   "startMs": 188190,
+   "endMs": 188468
+  },
+  {
+   "text": " bridge,",
+   "startMs": 188468,
+   "endMs": 188828
+  },
+  {
+   "text": " while",
+   "startMs": 188828,
+   "endMs": 189188
+  },
+  {
+   "text": " black,",
+   "startMs": 189188,
+   "endMs": 189466
+  },
+  {
+   "text": " grey,",
+   "startMs": 189466,
+   "endMs": 189744
+  },
+  {
+   "text": " and",
+   "startMs": 189744,
+   "endMs": 189973
+  },
+  {
+   "text": " vermilion",
+   "startMs": 189973,
+   "endMs": 190542
+  },
+  {
+   "text": " volumes",
+   "startMs": 190542,
+   "endMs": 191111
+  },
+  {
+   "text": " fracture",
+   "startMs": 191111,
+   "endMs": 191578
+  },
+  {
+   "text": " outward",
+   "startMs": 191578,
+   "endMs": 191977
+  },
+  {
+   "text": " like",
+   "startMs": 191977,
+   "endMs": 192274
+  },
+  {
+   "text": " a",
+   "startMs": 192274,
+   "endMs": 192503
+  },
+  {
+   "text": " controlled",
+   "startMs": 192503,
+   "endMs": 193072
+  },
+  {
+   "text": " detonation.",
+   "startMs": 193072,
+   "endMs": 193811
+  },
+  {
+   "text": " For",
+   "startMs": 194310,
+   "endMs": 194650
+  },
+  {
+   "text": " Zaha,",
+   "startMs": 194650,
+   "endMs": 195243
+  },
+  {
+   "text": " painting",
+   "startMs": 195437,
+   "endMs": 195920
+  },
+  {
+   "text": " was",
+   "startMs": 195920,
+   "endMs": 196198
+  },
+  {
+   "text": " never",
+   "startMs": 196198,
+   "endMs": 196682
+  },
+  {
+   "text": " mere",
+   "startMs": 196682,
+   "endMs": 197042
+  },
+  {
+   "text": " illustration—it",
+   "startMs": 197042,
+   "endMs": 198142
+  },
+  {
+   "text": " was",
+   "startMs": 198142,
+   "endMs": 198420
+  },
+  {
+   "text": " her",
+   "startMs": 198420,
+   "endMs": 198698
+  },
+  {
+   "text": " design",
+   "startMs": 198698,
+   "endMs": 199181
+  },
+  {
+   "text": " engine.",
+   "startMs": 199181,
+   "endMs": 199747
+  },
+  {
+   "text": " Her",
+   "startMs": 200247,
+   "endMs": 200482
+  },
+  {
+   "text": " teachers",
+   "startMs": 200482,
+   "endMs": 200892
+  },
+  {
+   "text": " knew",
+   "startMs": 200892,
+   "endMs": 201127
+  },
+  {
+   "text": " immediately",
+   "startMs": 201127,
+   "endMs": 202059
+  },
+  {
+   "text": " they",
+   "startMs": 202059,
+   "endMs": 202294
+  },
+  {
+   "text": " were",
+   "startMs": 202294,
+   "endMs": 202599
+  },
+  {
+   "text": " watching",
+   "startMs": 202599,
+   "endMs": 203008
+  },
+  {
+   "text": " architecture",
+   "startMs": 203008,
+   "endMs": 203836
+  },
+  {
+   "text": " shift",
+   "startMs": 203836,
+   "endMs": 204071
+  },
+  {
+   "text": " on",
+   "startMs": 204071,
+   "endMs": 204306
+  },
+  {
+   "text": " its",
+   "startMs": 204306,
+   "endMs": 204541
+  },
+  {
+   "text": " axis.",
+   "startMs": 204541,
+   "endMs": 204951
+  },
+  {
+   "text": " At",
+   "startMs": 205161,
+   "endMs": 205421
+  },
+  {
+   "text": " her",
+   "startMs": 205421,
+   "endMs": 205682
+  },
+  {
+   "text": " 1977",
+   "startMs": 205682,
+   "endMs": 206915
+  },
+  {
+   "text": " graduation,",
+   "startMs": 206915,
+   "endMs": 207561
+  },
+  {
+   "text": " Rem",
+   "startMs": 207561,
+   "endMs": 207819
+  },
+  {
+   "text": " Koolhaas",
+   "startMs": 207819,
+   "endMs": 208270
+  },
+  {
+   "text": " described",
+   "startMs": 208270,
+   "endMs": 208913
+  },
+  {
+   "text": " Zaha",
+   "startMs": 208913,
+   "endMs": 209363
+  },
+  {
+   "text": " Hadid",
+   "startMs": 209363,
+   "endMs": 209814
+  },
+  {
+   "text": " in",
+   "startMs": 209814,
+   "endMs": 210073
+  },
+  {
+   "text": " six",
+   "startMs": 210073,
+   "endMs": 210332
+  },
+  {
+   "text": " unforgettable",
+   "startMs": 210332,
+   "endMs": 211243
+  },
+  {
+   "text": " words:",
+   "startMs": 211243,
+   "endMs": 211502
+  },
+  {
+   "text": " a",
+   "startMs": 211776,
+   "endMs": 212002
+  },
+  {
+   "text": " planet",
+   "startMs": 212002,
+   "endMs": 212396
+  },
+  {
+   "text": " in",
+   "startMs": 212396,
+   "endMs": 212622
+  },
+  {
+   "text": " her",
+   "startMs": 212622,
+   "endMs": 212848
+  },
+  {
+   "text": " own",
+   "startMs": 212848,
+   "endMs": 213074
+  },
+  {
+   "text": " orbit.",
+   "startMs": 213074,
+   "endMs": 213467
+  },
+  {
+   "text": " Elia",
+   "startMs": 213967,
+   "endMs": 214453
+  },
+  {
+   "text": " Zenghelis",
+   "startMs": 214453,
+   "endMs": 215146
+  },
+  {
+   "text": " called",
+   "startMs": 215146,
+   "endMs": 215632
+  },
+  {
+   "text": " her",
+   "startMs": 215632,
+   "endMs": 215911
+  },
+  {
+   "text": " the",
+   "startMs": 215911,
+   "endMs": 216191
+  },
+  {
+   "text": " most",
+   "startMs": 216191,
+   "endMs": 216470
+  },
+  {
+   "text": " outstanding",
+   "startMs": 216470,
+   "endMs": 217163
+  },
+  {
+   "text": " student",
+   "startMs": 217163,
+   "endMs": 217649
+  },
+  {
+   "text": " he",
+   "startMs": 217649,
+   "endMs": 217928
+  },
+  {
+   "text": " had",
+   "startMs": 217928,
+   "endMs": 218207
+  },
+  {
+   "text": " ever",
+   "startMs": 218207,
+   "endMs": 218693
+  },
+  {
+   "text": " taught—and",
+   "startMs": 218693,
+   "endMs": 219179
+  },
+  {
+   "text": " nicknamed",
+   "startMs": 219179,
+   "endMs": 219872
+  },
+  {
+   "text": " her",
+   "startMs": 219872,
+   "endMs": 220152
+  },
+  {
+   "text": " the",
+   "startMs": 220152,
+   "endMs": 220431
+  },
+  {
+   "text": " inventor",
+   "startMs": 220431,
+   "endMs": 221124
+  },
+  {
+   "text": " of",
+   "startMs": 221124,
+   "endMs": 221403
+  },
+  {
+   "text": " the",
+   "startMs": 221403,
+   "endMs": 221682
+  },
+  {
+   "text": " eighty-nine",
+   "startMs": 221682,
+   "endMs": 222458
+  },
+  {
+   "text": " degrees.",
+   "startMs": 222458,
+   "endMs": 222944
+  },
+  {
+   "text": " Nothing",
+   "startMs": 223263,
+   "endMs": 223669
+  },
+  {
+   "text": " in",
+   "startMs": 223669,
+   "endMs": 223903
+  },
+  {
+   "text": " her",
+   "startMs": 223903,
+   "endMs": 224136
+  },
+  {
+   "text": " drawings",
+   "startMs": 224136,
+   "endMs": 224543
+  },
+  {
+   "text": " ever",
+   "startMs": 224543,
+   "endMs": 224949
+  },
+  {
+   "text": " stayed",
+   "startMs": 224949,
+   "endMs": 225183
+  },
+  {
+   "text": " at",
+   "startMs": 225183,
+   "endMs": 225417
+  },
+  {
+   "text": " ninety",
+   "startMs": 225417,
+   "endMs": 225996
+  },
+  {
+   "text": " degrees.",
+   "startMs": 225996,
+   "endMs": 226403
+  },
+  {
+   "text": " In",
+   "startMs": 226812,
+   "endMs": 227072
+  },
+  {
+   "text": " Zenghelis's",
+   "startMs": 227072,
+   "endMs": 227720
+  },
+  {
+   "text": " words,",
+   "startMs": 227720,
+   "endMs": 227981
+  },
+  {
+   "text": " every",
+   "startMs": 228216,
+   "endMs": 228865
+  },
+  {
+   "text": " building",
+   "startMs": 228865,
+   "endMs": 229320
+  },
+  {
+   "text": " she",
+   "startMs": 229320,
+   "endMs": 229582
+  },
+  {
+   "text": " designed",
+   "startMs": 229582,
+   "endMs": 230231
+  },
+  {
+   "text": " was",
+   "startMs": 230231,
+   "endMs": 230493
+  },
+  {
+   "text": " exploding",
+   "startMs": 230493,
+   "endMs": 231142
+  },
+  {
+   "text": " into",
+   "startMs": 231142,
+   "endMs": 231597
+  },
+  {
+   "text": " tiny",
+   "startMs": 231597,
+   "endMs": 232053
+  },
+  {
+   "text": " little",
+   "startMs": 232053,
+   "endMs": 232392
+  },
+  {
+   "text": " pieces.",
+   "startMs": 232392,
+   "endMs": 232847
+  },
+  {
+   "text": " He",
+   "startMs": 233347,
+   "endMs": 233531
+  },
+  {
+   "text": " even",
+   "startMs": 233531,
+   "endMs": 233852
+  },
+  {
+   "text": " joked",
+   "startMs": 233852,
+   "endMs": 234172
+  },
+  {
+   "text": " about",
+   "startMs": 234172,
+   "endMs": 234493
+  },
+  {
+   "text": " her",
+   "startMs": 234493,
+   "endMs": 234677
+  },
+  {
+   "text": " staircases:",
+   "startMs": 234677,
+   "endMs": 235134
+  },
+  {
+   "text": " draw",
+   "startMs": 235507,
+   "endMs": 235754
+  },
+  {
+   "text": " one",
+   "startMs": 235754,
+   "endMs": 236073
+  },
+  {
+   "text": " Zaha's",
+   "startMs": 236073,
+   "endMs": 236502
+  },
+  {
+   "text": " way,",
+   "startMs": 236502,
+   "endMs": 236749
+  },
+  {
+   "text": " and",
+   "startMs": 236749,
+   "endMs": 236979
+  },
+  {
+   "text": " you",
+   "startMs": 236979,
+   "endMs": 237210
+  },
+  {
+   "text": " would",
+   "startMs": 237210,
+   "endMs": 237441
+  },
+  {
+   "text": " smash",
+   "startMs": 237441,
+   "endMs": 237672
+  },
+  {
+   "text": " your",
+   "startMs": 237672,
+   "endMs": 237903
+  },
+  {
+   "text": " head",
+   "startMs": 237903,
+   "endMs": 238134
+  },
+  {
+   "text": " straight",
+   "startMs": 238134,
+   "endMs": 238365
+  },
+  {
+   "text": " into",
+   "startMs": 238365,
+   "endMs": 238767
+  },
+  {
+   "text": " the",
+   "startMs": 238767,
+   "endMs": 238997
+  },
+  {
+   "text": " ceiling",
+   "startMs": 238997,
+   "endMs": 239399
+  },
+  {
+   "text": " as",
+   "startMs": 239399,
+   "endMs": 239630
+  },
+  {
+   "text": " the",
+   "startMs": 239630,
+   "endMs": 239861
+  },
+  {
+   "text": " space",
+   "startMs": 239861,
+   "endMs": 240160
+  },
+  {
+   "text": " narrowed",
+   "startMs": 240160,
+   "endMs": 240733
+  },
+  {
+   "text": " to",
+   "startMs": 240733,
+   "endMs": 240964
+  },
+  {
+   "text": " a",
+   "startMs": 240964,
+   "endMs": 241195
+  },
+  {
+   "text": " point.",
+   "startMs": 241195,
+   "endMs": 241426
+  },
+  {
+   "text": " She",
+   "startMs": 241772,
+   "endMs": 242013
+  },
+  {
+   "text": " refused",
+   "startMs": 242013,
+   "endMs": 242611
+  },
+  {
+   "text": " to",
+   "startMs": 242611,
+   "endMs": 242852
+  },
+  {
+   "text": " obsess",
+   "startMs": 242852,
+   "endMs": 243272
+  },
+  {
+   "text": " over",
+   "startMs": 243272,
+   "endMs": 243691
+  },
+  {
+   "text": " tiny",
+   "startMs": 243691,
+   "endMs": 244111
+  },
+  {
+   "text": " details—her",
+   "startMs": 244111,
+   "endMs": 244708
+  },
+  {
+   "text": " mind",
+   "startMs": 244708,
+   "endMs": 244949
+  },
+  {
+   "text": " was",
+   "startMs": 244949,
+   "endMs": 245190
+  },
+  {
+   "text": " on",
+   "startMs": 245190,
+   "endMs": 245431
+  },
+  {
+   "text": " the",
+   "startMs": 245431,
+   "endMs": 245672
+  },
+  {
+   "text": " broader",
+   "startMs": 245672,
+   "endMs": 246092
+  },
+  {
+   "text": " picture.",
+   "startMs": 246092,
+   "endMs": 246582
+  },
+  {
+   "text": " The",
+   "startMs": 246743,
+   "endMs": 246906
+  },
+  {
+   "text": " joinery",
+   "startMs": 246906,
+   "endMs": 247309
+  },
+  {
+   "text": " could",
+   "startMs": 247309,
+   "endMs": 247472
+  },
+  {
+   "text": " be",
+   "startMs": 247472,
+   "endMs": 247635
+  },
+  {
+   "text": " fixed",
+   "startMs": 247635,
+   "endMs": 247918
+  },
+  {
+   "text": " later.",
+   "startMs": 247918,
+   "endMs": 248201
+  },
+  {
+   "text": " And",
+   "startMs": 248799,
+   "endMs": 249058
+  },
+  {
+   "text": " as",
+   "startMs": 249058,
+   "endMs": 249316
+  },
+  {
+   "text": " Zenghelis",
+   "startMs": 249316,
+   "endMs": 249957
+  },
+  {
+   "text": " admitted,",
+   "startMs": 249957,
+   "endMs": 250598
+  },
+  {
+   "text": " she",
+   "startMs": 250758,
+   "endMs": 250947
+  },
+  {
+   "text": " was",
+   "startMs": 250947,
+   "endMs": 251135
+  },
+  {
+   "text": " right.",
+   "startMs": 251135,
+   "endMs": 251323
+  },
+  {
+   "text": " Koolhaas",
+   "startMs": 251823,
+   "endMs": 252306
+  },
+  {
+   "text": " and",
+   "startMs": 252306,
+   "endMs": 252584
+  },
+  {
+   "text": " Zenghelis",
+   "startMs": 252584,
+   "endMs": 253273
+  },
+  {
+   "text": " invited",
+   "startMs": 253273,
+   "endMs": 253963
+  },
+  {
+   "text": " her",
+   "startMs": 253963,
+   "endMs": 254240
+  },
+  {
+   "text": " straight",
+   "startMs": 254240,
+   "endMs": 254518
+  },
+  {
+   "text": " into",
+   "startMs": 254518,
+   "endMs": 255002
+  },
+  {
+   "text": " OMA",
+   "startMs": 255002,
+   "endMs": 255485
+  },
+  {
+   "text": " before",
+   "startMs": 255485,
+   "endMs": 256051
+  },
+  {
+   "text": " she",
+   "startMs": 256051,
+   "endMs": 256329
+  },
+  {
+   "text": " founded",
+   "startMs": 256329,
+   "endMs": 256812
+  },
+  {
+   "text": " her",
+   "startMs": 256812,
+   "endMs": 257090
+  },
+  {
+   "text": " own",
+   "startMs": 257090,
+   "endMs": 257368
+  },
+  {
+   "text": " London",
+   "startMs": 257368,
+   "endMs": 257851
+  },
+  {
+   "text": " studio.",
+   "startMs": 257851,
+   "endMs": 258335
+  },
+  {
+   "text": " Through",
+   "startMs": 258703,
+   "endMs": 258984
+  },
+  {
+   "text": " the",
+   "startMs": 258984,
+   "endMs": 259265
+  },
+  {
+   "text": " 1980s,",
+   "startMs": 259265,
+   "endMs": 259546
+  },
+  {
+   "text": " she",
+   "startMs": 259546,
+   "endMs": 259828
+  },
+  {
+   "text": " won",
+   "startMs": 259828,
+   "endMs": 260109
+  },
+  {
+   "text": " global",
+   "startMs": 260109,
+   "endMs": 260599
+  },
+  {
+   "text": " competitions—from",
+   "startMs": 260599,
+   "endMs": 261713
+  },
+  {
+   "text": " Hong",
+   "startMs": 261713,
+   "endMs": 261994
+  },
+  {
+   "text": " Kong's",
+   "startMs": 261994,
+   "endMs": 262276
+  },
+  {
+   "text": " Peak",
+   "startMs": 262276,
+   "endMs": 262557
+  },
+  {
+   "text": " to",
+   "startMs": 262557,
+   "endMs": 262838
+  },
+  {
+   "text": " MoMA's",
+   "startMs": 262838,
+   "endMs": 263328
+  },
+  {
+   "text": " Deconstructivism",
+   "startMs": 263328,
+   "endMs": 264442
+  },
+  {
+   "text": " exhibition—yet",
+   "startMs": 264442,
+   "endMs": 265557
+  },
+  {
+   "text": " critics",
+   "startMs": 265557,
+   "endMs": 266046
+  },
+  {
+   "text": " dismissed",
+   "startMs": 266046,
+   "endMs": 266744
+  },
+  {
+   "text": " her",
+   "startMs": 266744,
+   "endMs": 267025
+  },
+  {
+   "text": " as",
+   "startMs": 267025,
+   "endMs": 267307
+  },
+  {
+   "text": " a",
+   "startMs": 267307,
+   "endMs": 267588
+  },
+  {
+   "text": " paper",
+   "startMs": 267588,
+   "endMs": 268078
+  },
+  {
+   "text": " architect",
+   "startMs": 268078,
+   "endMs": 268775
+  },
+  {
+   "text": " whose",
+   "startMs": 268775,
+   "endMs": 269140
+  },
+  {
+   "text": " explosive",
+   "startMs": 269140,
+   "endMs": 269921
+  },
+  {
+   "text": " paintings",
+   "startMs": 269921,
+   "endMs": 270411
+  },
+  {
+   "text": " could",
+   "startMs": 270411,
+   "endMs": 270692
+  },
+  {
+   "text": " never",
+   "startMs": 270692,
+   "endMs": 271182
+  },
+  {
+   "text": " actually",
+   "startMs": 271182,
+   "endMs": 271880
+  },
+  {
+   "text": " be",
+   "startMs": 271880,
+   "endMs": 272161
+  },
+  {
+   "text": " built.",
+   "startMs": 272161,
+   "endMs": 272442
+  },
+  {
+   "text": " Sixteen",
+   "startMs": 272942,
+   "endMs": 273787
+  },
+  {
+   "text": " years",
+   "startMs": 273787,
+   "endMs": 274272
+  },
+  {
+   "text": " after",
+   "startMs": 274272,
+   "endMs": 275117
+  },
+  {
+   "text": " Malevich's",
+   "startMs": 275117,
+   "endMs": 276322
+  },
+  {
+   "text": " Tektonik,",
+   "startMs": 276322,
+   "endMs": 277526
+  },
+  {
+   "text": " she",
+   "startMs": 277956,
+   "endMs": 278135
+  },
+  {
+   "text": " proved",
+   "startMs": 278135,
+   "endMs": 278446
+  },
+  {
+   "text": " them",
+   "startMs": 278446,
+   "endMs": 278624
+  },
+  {
+   "text": " all",
+   "startMs": 278624,
+   "endMs": 278803
+  },
+  {
+   "text": " wrong.",
+   "startMs": 278803,
+   "endMs": 278982
+  },
+  {
+   "text": " In",
+   "startMs": 279164,
+   "endMs": 279413
+  },
+  {
+   "text": " 1993,",
+   "startMs": 279413,
+   "endMs": 280592
+  },
+  {
+   "text": " Germany's",
+   "startMs": 280592,
+   "endMs": 281186
+  },
+  {
+   "text": " Vitra",
+   "startMs": 281186,
+   "endMs": 281603
+  },
+  {
+   "text": " Fire",
+   "startMs": 281603,
+   "endMs": 281913
+  },
+  {
+   "text": " Station",
+   "startMs": 281913,
+   "endMs": 282330
+  },
+  {
+   "text": " opened—razor-sharp",
+   "startMs": 282330,
+   "endMs": 283456
+  },
+  {
+   "text": " cantilevered",
+   "startMs": 283456,
+   "endMs": 284405
+  },
+  {
+   "text": " concrete",
+   "startMs": 284405,
+   "endMs": 284893
+  },
+  {
+   "text": " slabs",
+   "startMs": 284893,
+   "endMs": 285132
+  },
+  {
+   "text": " slicing",
+   "startMs": 285132,
+   "endMs": 285549
+  },
+  {
+   "text": " the",
+   "startMs": 285549,
+   "endMs": 285788
+  },
+  {
+   "text": " sky",
+   "startMs": 285788,
+   "endMs": 286028
+  },
+  {
+   "text": " without",
+   "startMs": 286028,
+   "endMs": 286445
+  },
+  {
+   "text": " a",
+   "startMs": 286445,
+   "endMs": 286684
+  },
+  {
+   "text": " single",
+   "startMs": 286684,
+   "endMs": 286994
+  },
+  {
+   "text": " right",
+   "startMs": 286994,
+   "endMs": 287234
+  },
+  {
+   "text": " angle.",
+   "startMs": 287234,
+   "endMs": 287544
+  },
+  {
+   "text": " A",
+   "startMs": 287756,
+   "endMs": 288011
+  },
+  {
+   "text": " literal",
+   "startMs": 288011,
+   "endMs": 288645
+  },
+  {
+   "text": " frozen",
+   "startMs": 288645,
+   "endMs": 289090
+  },
+  {
+   "text": " explosion,",
+   "startMs": 289090,
+   "endMs": 289724
+  },
+  {
+   "text": " lifted",
+   "startMs": 290117,
+   "endMs": 290490
+  },
+  {
+   "text": " straight",
+   "startMs": 290490,
+   "endMs": 290705
+  },
+  {
+   "text": " off",
+   "startMs": 290705,
+   "endMs": 290919
+  },
+  {
+   "text": " her",
+   "startMs": 290919,
+   "endMs": 291133
+  },
+  {
+   "text": " 1976",
+   "startMs": 291133,
+   "endMs": 292149
+  },
+  {
+   "text": " canvas.",
+   "startMs": 292149,
+   "endMs": 292522
+  },
+  {
+   "text": " In",
+   "startMs": 293022,
+   "endMs": 293210
+  },
+  {
+   "text": " 2004,",
+   "startMs": 293210,
+   "endMs": 294102
+  },
+  {
+   "text": " Zaha",
+   "startMs": 294304,
+   "endMs": 294703
+  },
+  {
+   "text": " Hadid",
+   "startMs": 294703,
+   "endMs": 295102
+  },
+  {
+   "text": " became",
+   "startMs": 295102,
+   "endMs": 295570
+  },
+  {
+   "text": " the",
+   "startMs": 295570,
+   "endMs": 295799
+  },
+  {
+   "text": " first",
+   "startMs": 295799,
+   "endMs": 296029
+  },
+  {
+   "text": " woman",
+   "startMs": 296029,
+   "endMs": 296428
+  },
+  {
+   "text": " to",
+   "startMs": 296428,
+   "endMs": 296657
+  },
+  {
+   "text": " win",
+   "startMs": 296657,
+   "endMs": 296887
+  },
+  {
+   "text": " the",
+   "startMs": 296887,
+   "endMs": 297116
+  },
+  {
+   "text": " Pritzker",
+   "startMs": 297116,
+   "endMs": 297515
+  },
+  {
+   "text": " Prize.",
+   "startMs": 297515,
+   "endMs": 297813
+  },
+  {
+   "text": " Even",
+   "startMs": 298239,
+   "endMs": 298729
+  },
+  {
+   "text": " when",
+   "startMs": 298729,
+   "endMs": 299010
+  },
+  {
+   "text": " digital",
+   "startMs": 299010,
+   "endMs": 299707
+  },
+  {
+   "text": " software",
+   "startMs": 299707,
+   "endMs": 300279
+  },
+  {
+   "text": " finally",
+   "startMs": 300279,
+   "endMs": 300976
+  },
+  {
+   "text": " caught",
+   "startMs": 300976,
+   "endMs": 301257
+  },
+  {
+   "text": " up",
+   "startMs": 301257,
+   "endMs": 301538
+  },
+  {
+   "text": " to",
+   "startMs": 301538,
+   "endMs": 301819
+  },
+  {
+   "text": " let",
+   "startMs": 301819,
+   "endMs": 302100
+  },
+  {
+   "text": " her",
+   "startMs": 302100,
+   "endMs": 302381
+  },
+  {
+   "text": " sculpt",
+   "startMs": 302381,
+   "endMs": 302662
+  },
+  {
+   "text": " fluid",
+   "startMs": 302662,
+   "endMs": 302943
+  },
+  {
+   "text": " curves—and",
+   "startMs": 302943,
+   "endMs": 303640
+  },
+  {
+   "text": " flawless",
+   "startMs": 303640,
+   "endMs": 304129
+  },
+  {
+   "text": " sweeping",
+   "startMs": 304129,
+   "endMs": 304618
+  },
+  {
+   "text": " staircases—later",
+   "startMs": 304618,
+   "endMs": 305732
+  },
+  {
+   "text": " landmarks",
+   "startMs": 305732,
+   "endMs": 306221
+  },
+  {
+   "text": " like",
+   "startMs": 306221,
+   "endMs": 306585
+  },
+  {
+   "text": " Antwerp's",
+   "startMs": 306585,
+   "endMs": 307074
+  },
+  {
+   "text": " hovering",
+   "startMs": 307074,
+   "endMs": 307771
+  },
+  {
+   "text": " Port",
+   "startMs": 307771,
+   "endMs": 308052
+  },
+  {
+   "text": " House",
+   "startMs": 308052,
+   "endMs": 308417
+  },
+  {
+   "text": " still",
+   "startMs": 308417,
+   "endMs": 308698
+  },
+  {
+   "text": " carried",
+   "startMs": 308698,
+   "endMs": 309187
+  },
+  {
+   "text": " the",
+   "startMs": 309187,
+   "endMs": 309468
+  },
+  {
+   "text": " exact",
+   "startMs": 309468,
+   "endMs": 309957
+  },
+  {
+   "text": " DNA",
+   "startMs": 309957,
+   "endMs": 310238
+  },
+  {
+   "text": " of",
+   "startMs": 310238,
+   "endMs": 310519
+  },
+  {
+   "text": " her",
+   "startMs": 310519,
+   "endMs": 310800
+  },
+  {
+   "text": " Thames",
+   "startMs": 310800,
+   "endMs": 311289
+  },
+  {
+   "text": " bridge",
+   "startMs": 311289,
+   "endMs": 311653
+  },
+  {
+   "text": " hotel.",
+   "startMs": 311653,
+   "endMs": 312142
+  },
+  {
+   "text": " One",
+   "startMs": 312642,
+   "endMs": 312990
+  },
+  {
+   "text": " rebellious",
+   "startMs": 312990,
+   "endMs": 313655
+  },
+  {
+   "text": " student",
+   "startMs": 313655,
+   "endMs": 314122
+  },
+  {
+   "text": " project—sparked",
+   "startMs": 314122,
+   "endMs": 314986
+  },
+  {
+   "text": " by",
+   "startMs": 314986,
+   "endMs": 315254
+  },
+  {
+   "text": " a",
+   "startMs": 315254,
+   "endMs": 315522
+  },
+  {
+   "text": " lecture",
+   "startMs": 315522,
+   "endMs": 316069
+  },
+  {
+   "text": " she",
+   "startMs": 316069,
+   "endMs": 316337
+  },
+  {
+   "text": " called",
+   "startMs": 316337,
+   "endMs": 316804
+  },
+  {
+   "text": " boring—rewrote",
+   "startMs": 316804,
+   "endMs": 317747
+  },
+  {
+   "text": " the",
+   "startMs": 317747,
+   "endMs": 318016
+  },
+  {
+   "text": " geometry",
+   "startMs": 318016,
+   "endMs": 318681
+  },
+  {
+   "text": " of",
+   "startMs": 318681,
+   "endMs": 318949
+  },
+  {
+   "text": " twenty-first-century",
+   "startMs": 318949,
+   "endMs": 320211
+  },
+  {
+   "text": " architecture.",
+   "startMs": 320211,
+   "endMs": 321154
+  },
+  {
+   "text": " All",
+   "startMs": 321683,
+   "endMs": 321925
+  },
+  {
+   "text": " it",
+   "startMs": 321925,
+   "endMs": 322168
+  },
+  {
+   "text": " took",
+   "startMs": 322168,
+   "endMs": 322411
+  },
+  {
+   "text": " was",
+   "startMs": 322411,
+   "endMs": 322653
+  },
+  {
+   "text": " refusing",
+   "startMs": 322653,
+   "endMs": 323255
+  },
+  {
+   "text": " the",
+   "startMs": 323255,
+   "endMs": 323497
+  },
+  {
+   "text": " ninety-degree",
+   "startMs": 323497,
+   "endMs": 324351
+  },
+  {
+   "text": " box,",
+   "startMs": 324351,
+   "endMs": 324593
+  },
+  {
+   "text": " and",
+   "startMs": 324593,
+   "endMs": 324836
+  },
+  {
+   "text": " letting",
+   "startMs": 324836,
+   "endMs": 325258
+  },
+  {
+   "text": " a",
+   "startMs": 325258,
+   "endMs": 325500
+  },
+  {
+   "text": " painting",
+   "startMs": 325500,
+   "endMs": 325923
+  },
+  {
+   "text": " fly",
+   "startMs": 325923,
+   "endMs": 326165
+  },
+  {
+   "text": " across",
+   "startMs": 326165,
+   "endMs": 326587
+  },
+  {
+   "text": " the",
+   "startMs": 326587,
+   "endMs": 326830
+  },
+  {
+   "text": " Thames.",
+   "startMs": 326830,
+   "endMs": 327252
+  }
+ ],
+ "total": 332.752,
+ "music": "ep05/music.wav"
+}

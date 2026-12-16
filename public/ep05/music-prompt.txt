@@ -1,0 +1,21 @@
+provider: lyria
+
+Instrumental underscore for a 333-second short architecture documentary: "Zaha Hadid's Rebel Thesis: Malevich's Tektonik". No vocals. It sits under a spoken voiceover, so keep it sparse, mid-low register, nothing busy in the speech frequencies.
+
+Modernist minimalist chamber documentary score in D minor, 94 BPM: taut muted upright piano ostinato, dry pizzicato cello and double bass, crisp light brushed snare and woodblock ticks, warm sustained viola and subtle analog synth pads. Clean, architectural, intellectually gripping, never overpowering speech.
+
+Structure (timestamps):
+- 0s–55s: Crisp inquisitive solo piano and plucked bass pulses, London 1970s art-school intrigue.
+- 55s–106s: Stark avant-garde Russian minimalist tension: spare low strings, angular piano intervals, hovering open fifths.
+- 106s–200s: Kinetic forward momentum: rhythmic woodblock 'tic-tic' pulse, driving cello ostinato, bright architectural energy.
+- 200s–251s: Playful yet reverent chamber lift, lighter upper piano voicings and warm suspended viola.
+- 252s–312s: Deep determined build from tense sparse chords in the paper years into triumphant swelling strings for Vitra and Pritzker.
+- 313s–333s: Reflective spacious piano and warm decaying cello harmonic resolving cleanly to stillness.
+
+--- model notes ---
+[[A0]]
+[[B1]]
+[[C2]]
+[[D3]]
+[[B4]]
+[[E5]]

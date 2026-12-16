@@ -1,0 +1,190 @@
+[
+  {
+    "name": "bedford-square",
+    "file": "ep05/media/bedford-square.jpg",
+    "provider": "openverse",
+    "title": "Bedford Square, London UK",
+    "creator": "Stefano Vigorelli",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=130057018"
+  },
+  {
+    "name": "hungerford-bridge",
+    "file": "ep05/media/hungerford-bridge.jpg",
+    "provider": "openverse",
+    "title": "File:Charing Cross railway station and Hungerford Bridge, London-22April2009.jpg",
+    "creator": "Keith Roper",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=8326117"
+  },
+  {
+    "name": "rem-koolhaas",
+    "file": "ep05/media/rem-koolhaas.jpg",
+    "provider": "wikimedia",
+    "title": "Rem Koolhaas 1987.jpg",
+    "creator": "Rob Bogaerts for Anefo",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Rem_Koolhaas_1987.jpg"
+  },
+  {
+    "name": "zaha-antwerp",
+    "file": "ep05/media/zaha-antwerp.jpg",
+    "provider": "wikimedia",
+    "title": "Antwerp Port House Zaha Hadid.jpg",
+    "creator": "Edison McCullen",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antwerp_Port_House_Zaha_Hadid.jpg"
+  },
+  {
+    "name": "zaha-hadid",
+    "file": "ep05/media/zaha-hadid.jpg",
+    "provider": "openverse",
+    "title": "zaha hadid",
+    "creator": "Knight Foundation",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/9133668@N08/5600473413"
+  },
+  {
+    "name": "vitra-fire-station",
+    "file": "ep05/media/vitra-fire-station.jpg",
+    "provider": "wikimedia",
+    "title": "Vitra Campus - Hadid Fire Station - full view, blue sky.jpg",
+    "creator": "Marsupium ",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitra_Campus_-_Hadid_Fire_Station_-_full_view,_blue_sky.jpg"
+  },
+  {
+    "name": "kazimir-malevich",
+    "file": "ep05/media/kazimir-malevich.jpg",
+    "provider": "wikimedia",
+    "title": "Casimir Malevich photo.jpg",
+    "creator": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Casimir_Malevich_photo.jpg"
+  },
+  {
+    "name": "malevich-architekton-alpha",
+    "file": "ep05/media/malevich-architekton-alpha.jpg",
+    "provider": "openverse",
+    "title": "Architekton Alpha by Malevich (1920, GRM) by shakko 01",
+    "creator": "shakko",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=98365923"
+  },
+  {
+    "name": "malevich-black-square",
+    "file": "ep05/media/malevich-black-square.jpg",
+    "provider": "openverse",
+    "title": "Black Square (Malevich, 1915, GTG) by shakko 01",
+    "creator": "Shakko",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=107742537"
+  },
+  {
+    "name": "malevich-suprematism",
+    "file": "ep05/media/malevich-suprematism.jpg",
+    "provider": "openverse",
+    "title": "Kazimir Malevich's Suprematist Composition (1916)",
+    "creator": null,
+    "license": "CC CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.rawpixel.com/image/25234398/kazimir-malevichs-suprematist-composition-1916"
+  },
+  {
+    "name": "malevich-dynamic-suprematism",
+    "file": "ep05/media/malevich-dynamic-suprematism.jpg",
+    "provider": "wikimedia",
+    "title": "Dynamic Suprematism (Malevich, 1916).jpg",
+    "creator": "Kazimir Malevich",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dynamic_Suprematism_(Malevich,_1916).jpg"
+  },
+  {
+    "name": "zaha-hadid-hermitage",
+    "file": "ep05/media/zaha-hadid-hermitage.jpg",
+    "provider": "wikimedia",
+    "title": "Zaha Hadid at the Winter Palace.jpg",
+    "creator": "Ninadanilova",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaha_Hadid_at_the_Winter_Palace.jpg"
+  },
+  {
+    "name": "heydar-aliyev-center",
+    "file": "ep05/media/heydar-aliyev-center.jpg",
+    "provider": "wikimedia",
+    "title": "Heydar Aliyev International Conference Center Baku Azerbaijan.jpg",
+    "creator": "Fanti Salms",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heydar_Aliyev_International_Conference_Center_Baku_Azerbaijan.jpg"
+  },
+  {
+    "name": "malevichs-tektonik-painting",
+    "file": "ep05/media/malevichs-tektonik-painting.jpg",
+    "provider": "user-supplied",
+    "title": "Malevich's Tektonik, London (1976-77), acrylic on card",
+    "creator": "Zaha Hadid Foundation",
+    "license": "Archive",
+    "license_url": "",
+    "source": "user upload"
+  },
+  {
+    "name": "elia-zenghelis",
+    "file": "ep05/media/elia-zenghelis.jpg",
+    "provider": "user-supplied",
+    "title": "Elia Zenghelis portrait",
+    "creator": "Archival",
+    "license": "Editorial",
+    "license_url": "",
+    "source": "user upload"
+  },
+  {
+    "name": "zaha-hadid-young",
+    "file": "ep05/media/zaha-hadid-young.jpg",
+    "provider": "user-supplied",
+    "title": "Zaha Hadid (1980s archival portrait)",
+    "creator": "Archival",
+    "license": "Editorial",
+    "license_url": "",
+    "source": "user upload"
+  },
+  {
+    "name": "ai-thames-tektonik",
+    "file": "ep05/media/ai-thames-tektonik.jpg",
+    "provider": "ai-editorial",
+    "title": "Horizontal Tektonik Over the Thames (AI Editorial Illustration)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-aa-studio",
+    "file": "ep05/media/ai-aa-studio.jpg",
+    "provider": "ai-editorial",
+    "title": "AA Studio Painting Table (AI Editorial Illustration)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-89-explosion",
+    "file": "ep05/media/ai-89-explosion.jpg",
+    "provider": "ai-editorial",
+    "title": "The 89-Degree Explosion (AI Editorial Illustration)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  }
+]

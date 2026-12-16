@@ -34,9 +34,19 @@ export const requireKey = (provider, purpose) => {
 };
 
 // ---------------------------------------------------------------- http
-export const http = async (url, { method = "GET", headers = {}, body, json = true, raw = false, tries = 4 } = {}) => {
+export const http = async (url, { method = "GET", headers = {}, body, json = true, raw = false, tries = 4, timeoutMs = 120_000 } = {}) => {
   for (let attempt = 1; attempt <= tries; attempt++) {
-    const res = await fetch(url, { method, headers, body });
+    let res;
+    try {
+      res = await fetch(url, { method, headers, body, signal: AbortSignal.timeout(timeoutMs) });
+    } catch (err) {
+      if (attempt < tries) {
+        console.warn(`  network/timeout (${err?.name ?? err}), retrying (${attempt}/${tries})…`);
+        await new Promise((r) => setTimeout(r, 2000 * attempt));
+        continue;
+      }
+      throw err;
+    }
     if (res.ok) {
       if (raw) return res;
       return json ? res.json() : res.text();
@@ -101,14 +111,19 @@ export const silences = (f, db = -38, min = 0.16) => {
  */
 export const finishClip = (input, output, rawFormat) => {
   const pcm = rawFormat?.pcm ? ["-f", "s16le", "-ar", String(rawFormat.rate ?? 24000), "-ac", "1"] : [];
-  // measure leading silence on a decoded copy
+  // measure leading & trailing silence on a decoded copy (avoids ffmpeg 6.1 areverse+loudnorm EOF deadlock)
   const probe = `${output}.probe.wav`;
   execFileSync("ffmpeg", ["-v", "error", "-y", ...pcm, "-i", input, "-ar", "48000", "-ac", "1", probe]);
-  const first = silences(probe, -45, 0.05)[0];
+  const dur = duration(probe);
+  const gaps = silences(probe, -45, 0.05);
+  const first = gaps[0];
   const lead = first && first.s < 0.02 ? Math.max(0, first.e - 0.04) : 0;
+  const last = gaps[gaps.length - 1];
+  const tailEnd = last && last.e >= dur - 0.05 ? Math.min(dur, last.s + 0.12) : dur;
+  const clipDur = Math.max(0.2, tailEnd - lead);
   execFileSync("ffmpeg", [
-    "-v", "error", "-y", "-ss", lead.toFixed(3), "-i", probe,
-    "-af", "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse,loudnorm=I=-14:TP=-1.2:LRA=7",
+    "-v", "error", "-y", "-ss", lead.toFixed(3), "-t", clipDur.toFixed(3), "-i", probe,
+    "-af", "loudnorm=I=-14:TP=-1.2:LRA=7",
     "-ar", "48000", "-ac", "1", output,
   ]);
   fs.rmSync(probe, { force: true });
