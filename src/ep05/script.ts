@@ -175,84 +175,138 @@ export const SCRIPT: EpisodeScript = {
     dips: ["orbit", "vitra"],
   },
   sfx: [
-    { sfx: "whoosh", beat: "bedford", offset: 0, volume: 0.32 },
-    { sfx: "thud", beat: "malevich", offset: 0.35, volume: 0.45 },
-    { sfx: "whoosh", beat: "brief", offset: 0.1, volume: 0.35 },
-    { sfx: "tick", beat: "tictic", offset: 0.25, volume: 0.36 },
-    { sfx: "thud", beat: "tictic", offset: 0.56, volume: 0.48 },
-    { sfx: "whoosh", beat: "canvas", offset: 0.05, volume: 0.32 },
-    { sfx: "swell", beat: "orbit", offset: 0.1, volume: 0.4 },
-    { sfx: "thud", beat: "deg89", offset: 0.08, volume: 0.42 },
+    { sfx: "whoosh", beat: "hook", offset: 0.25, volume: 0.30 },
+    { sfx: "thud", beat: "hook", offset: 0.52, volume: 0.42 },
+    { sfx: "whoosh", beat: "bedford", offset: 0.02, volume: 0.32 },
+    { sfx: "tick", beat: "bedford", offset: 0.56, volume: 0.28 },
+    { sfx: "whoosh", beat: "unit9", offset: 0.04, volume: 0.30 },
+    { sfx: "thud", beat: "malevich", offset: 0.28, volume: 0.46 },
+    { sfx: "whoosh", beat: "suprematism", offset: 0.04, volume: 0.32 },
+    { sfx: "tick", beat: "suprematism", offset: 0.62, volume: 0.28 },
+    { sfx: "whoosh", beat: "arkhitekton", offset: 0.05, volume: 0.32 },
+    { sfx: "whoosh", beat: "brief", offset: 0.05, volume: 0.36 },
+    { sfx: "thud", beat: "brief", offset: 0.68, volume: 0.44 },
+    { sfx: "thud", beat: "hotel", offset: 0.06, volume: 0.44 },
+    { sfx: "whoosh", beat: "hotel", offset: 0.48, volume: 0.32 },
+    { sfx: "tick", beat: "tictic", offset: 0.20, volume: 0.36 },
+    { sfx: "tick", beat: "tictic", offset: 0.45, volume: 0.36 },
+    { sfx: "thud", beat: "tictic", offset: 0.72, volume: 0.48 },
+    { sfx: "whoosh", beat: "painting", offset: 0.04, volume: 0.34 },
+    { sfx: "whoosh", beat: "canvas", offset: 0.04, volume: 0.34 },
+    { sfx: "swell", beat: "orbit", offset: 0.08, volume: 0.42 },
+    { sfx: "thud", beat: "deg89", offset: 0.05, volume: 0.46 },
+    { sfx: "whoosh", beat: "deg89", offset: 0.54, volume: 0.34 },
+    { sfx: "tick", beat: "staircase", offset: 0.32, volume: 0.34 },
     { sfx: "thud", beat: "paper", offset: 0.52, volume: 0.48 },
-    { sfx: "swell", beat: "vitra", offset: 0.05, volume: 0.44 },
-    { sfx: "swell", beat: "pritzker", offset: 0.05, volume: 0.42 },
+    { sfx: "swell", beat: "vitra", offset: 0.04, volume: 0.44 },
+    { sfx: "whoosh", beat: "vitra", offset: 0.48, volume: 0.34 },
+    { sfx: "swell", beat: "pritzker", offset: 0.04, volume: 0.44 },
+    { sfx: "whoosh", beat: "coda", offset: 0.04, volume: 0.34 },
   ],
   inserts: [
-    // Beat 1: Hook — Young Zaha portrait card, then her actual AA notebook quote
-    { kind: "photo", beat: "hook", from: 0.04, to: 0.46, src: "zaha-hadid-young", layout: "card", side: "left", tilt: -2.2, grade: "mono", caption: "Zaha Hadid · London", focus: [0.5, 0.22] },
-    { kind: "quote", beat: "hook", from: 0.48, to: 0.96, text: "One of the most boring lectures I've been to.", by: "Zaha Hadid · AA Notebook, 1976" },
+    // ── Beat 1: hook (~16s) -> 5 rapid cuts (~3s each) ──
+    { kind: "video", beat: "hook", from: 0.00, to: 0.30, src: "vid-aa-sketchbook" },
+    { kind: "photo", beat: "hook", from: 0.30, to: 0.50, src: "zaha-hadid-young", layout: "card", side: "left", tilt: -2.2, grade: "mono", caption: "Zaha Hadid · London", focus: [0.5, 0.22] },
+    { kind: "quote", beat: "hook", from: 0.50, to: 0.72, text: "One of the most boring lectures I've been to.", by: "Zaha Hadid · AA Notebook, 1976" },
+    { kind: "video", beat: "hook", from: 0.72, to: 0.99, src: "vid-89-shatter" },
 
-    // Beat 2: Bedford Square — Real Georgian square photo + Zaha person card
-    { kind: "photo", beat: "bedford", from: 0.05, to: 0.55, src: "bedford-square", layout: "card", side: "right", tilt: 2.0, grade: "warm", caption: "Bedford Square · AA" },
-    { kind: "person", beat: "bedford", from: 0.50, to: 0.96, name: "Zaha Hadid", role: "AA Student · 1972–1977", photo: "zaha-hadid-young" },
+    // ── Beat 2: bedford (~19s) -> 6 rapid cuts (~3s each) ──
+    { kind: "photo", beat: "bedford", from: 0.02, to: 0.24, src: "ai-baghdad-to-london", layout: "card", side: "left", tilt: -2.0, caption: "Baghdad to London" },
+    { kind: "person", beat: "bedford", from: 0.24, to: 0.44, name: "Zaha Hadid", role: "AA Student · 1972–1977", photo: "zaha-hadid-young" },
+    { kind: "photo", beat: "bedford", from: 0.44, to: 0.64, src: "bedford-square", layout: "card", side: "right", tilt: 2.2, grade: "warm", caption: "Bedford Square · AA" },
+    { kind: "stamp", beat: "bedford", from: 0.64, to: 0.80, text: "NO RULES", sub: "COMPETING AA STUDIO UNITS" },
+    { kind: "photo", beat: "bedford", from: 0.80, to: 0.98, src: "ai-aa-studio", layout: "card", side: "left", tilt: -1.8, caption: "AA Studio Laboratory" },
 
-    // Beat 3: Unit 9 — Both tutors stacked cleanly on left
-    { kind: "person", beat: "unit9", from: 0.06, to: 0.96, name: "Rem Koolhaas", role: "Unit 9 Tutor · OMA Co-Founder", photo: "rem-koolhaas" },
-    { kind: "person", beat: "unit9", from: 0.38, to: 0.96, name: "Elia Zenghelis", role: "Unit 9 Tutor · OMA Co-Founder", photo: "elia-zenghelis" },
+    // ── Beat 3: unit9 (~17.5s) -> 5 rapid cuts (~3.3s each) ──
+    { kind: "person", beat: "unit9", from: 0.02, to: 0.30, name: "Rem Koolhaas", role: "Unit 9 Tutor · OMA Co-Founder", photo: "rem-koolhaas" },
+    { kind: "person", beat: "unit9", from: 0.18, to: 0.46, name: "Elia Zenghelis", role: "Unit 9 Tutor · OMA Co-Founder", photo: "elia-zenghelis" },
+    { kind: "photo", beat: "unit9", from: 0.46, to: 0.66, src: "ai-malevich-gallery", layout: "card", side: "right", tilt: 2.0, caption: "Russian Avant-Garde" },
+    { kind: "video", beat: "unit9", from: 0.66, to: 0.98, src: "vid-suprematism-motion" },
 
-    // Beat 4: Kazimir Malevich & Black Square (1915)
-    { kind: "person", beat: "malevich", from: 0.04, to: 0.48, name: "Kazimir Malevich", role: "Founder of Suprematism · 1879–1935", photo: "kazimir-malevich" },
-    { kind: "photo", beat: "malevich", from: 0.46, to: 0.98, src: "malevich-black-square", layout: "card", side: "right", tilt: 2.0, caption: "Black Square · 1915" },
+    // ── Beat 4: malevich (~14.5s) -> 5 rapid cuts (~2.8s each) ──
+    { kind: "person", beat: "malevich", from: 0.02, to: 0.26, name: "Kazimir Malevich", role: "Founder of Suprematism · 1879–1935", photo: "kazimir-malevich" },
+    { kind: "number", beat: "malevich", from: 0.26, to: 0.44, value: 1915, format: "plain", label: "PETROGRAD · ZERO GRAVITY", sub: "The birth of Suprematism", accent: true },
+    { kind: "photo", beat: "malevich", from: 0.44, to: 0.68, src: "malevich-black-square", layout: "card", side: "right", tilt: 2.0, caption: "Black Square · 1915" },
+    { kind: "photo", beat: "malevich", from: 0.68, to: 0.98, src: "ai-malevich-gallery", layout: "full", focus: [0.5, 0.45] },
 
-    // Beat 5: Suprematist paintings (real Public Domain scans)
-    { kind: "photo", beat: "suprematism", from: 0.04, to: 0.50, src: "malevich-suprematism", layout: "card", side: "left", tilt: -2.4, caption: "Suprematist Composition" },
-    { kind: "photo", beat: "suprematism", from: 0.52, to: 0.98, src: "malevich-dynamic-suprematism", layout: "card", side: "right", tilt: 2.2, caption: "Dynamic Suprematism" },
+    // ── Beat 5: suprematism (~16s) -> 5 rapid cuts (~3s each) ──
+    { kind: "video", beat: "suprematism", from: 0.00, to: 0.34, src: "vid-suprematism-motion" },
+    { kind: "photo", beat: "suprematism", from: 0.34, to: 0.56, src: "malevich-suprematism", layout: "card", side: "left", tilt: -2.4, caption: "Suprematist Composition" },
+    { kind: "stamp", beat: "suprematism", from: 0.56, to: 0.72, text: "ZERO-G", sub: "PURE FLOATING GEOMETRY" },
+    { kind: "photo", beat: "suprematism", from: 0.72, to: 0.98, src: "malevich-dynamic-suprematism", layout: "card", side: "right", tilt: 2.2, caption: "Dynamic Suprematism" },
 
-    // Beat 6: Actual Architekton Alpha (1920) plaster model photo
-    { kind: "photo", beat: "arkhitekton", from: 0.14, to: 0.95, src: "malevich-architekton-alpha", layout: "card", side: "right", tilt: 1.8, grade: "warm", caption: "Architekton Alpha · 1920" },
+    // ── Beat 6: arkhitekton (~19s) -> 5 rapid cuts (~3.5s each) ──
+    { kind: "video", beat: "arkhitekton", from: 0.00, to: 0.36, src: "vid-arkhitekton-extrude" },
+    { kind: "photo", beat: "arkhitekton", from: 0.36, to: 0.62, src: "malevich-architekton-alpha", layout: "card", side: "right", tilt: 1.8, grade: "warm", caption: "Architekton Alpha · 1920" },
+    { kind: "stamp", beat: "arkhitekton", from: 0.62, to: 0.78, text: "NO SITE", sub: "NO DOORS · NO SCALE · NO FUNCTION" },
+    { kind: "video", beat: "arkhitekton", from: 0.78, to: 0.98, src: "vid-arkhitekton-extrude" },
 
-    // Beat 7: Real Hungerford Bridge photo over the Thames
-    { kind: "photo", beat: "brief", from: 0.12, to: 0.94, src: "hungerford-bridge", layout: "card", side: "left", tilt: -2.0, grade: "warm", caption: "Hungerford Bridge" },
+    // ── Beat 7: brief (~15s) -> 5 rapid cuts (~3s each) ──
+    { kind: "number", beat: "brief", from: 0.02, to: 0.24, value: 1977, format: "plain", label: "AA DIPLOMA PRIZE", sub: "Breakthrough Unit 9 project", accent: true },
+    { kind: "photo", beat: "brief", from: 0.24, to: 0.48, src: "hungerford-bridge", layout: "card", side: "left", tilt: -2.0, grade: "warm", caption: "Hungerford Bridge" },
+    { kind: "video", beat: "brief", from: 0.48, to: 0.98, src: "vid-tektonik-assemble" },
 
-    // Beat 8: 14 levels big number, then bespoke AI risograph print full-bleed
-    { kind: "number", beat: "hotel", from: 0.04, to: 0.42, value: 14, suffix: " levels", label: "HORIZONTAL SKYSCRAPER", sub: "Hotel & club · River Thames", accent: true },
-    { kind: "photo", beat: "hotel", from: 0.44, to: 0.98, src: "ai-thames-tektonik", layout: "full", focus: [0.5, 0.45] },
+    // ── Beat 8: hotel (~18s) -> 5 rapid cuts (~3.5s each) ──
+    { kind: "number", beat: "hotel", from: 0.02, to: 0.24, value: 14, suffix: " levels", label: "HORIZONTAL SKYSCRAPER", sub: "Hotel & club · River Thames", accent: true },
+    { kind: "photo", beat: "hotel", from: 0.24, to: 0.52, src: "ai-thames-tektonik", layout: "full", focus: [0.5, 0.45] },
+    { kind: "photo", beat: "hotel", from: 0.52, to: 0.74, src: "ai-tictic-section", layout: "card", side: "right", tilt: 1.8, caption: "14-Level Bridge Section" },
+    { kind: "video", beat: "hotel", from: 0.74, to: 0.99, src: "vid-thames-finale" },
 
-    // Beat 9: 3D animated "tic-tic" cutaway + stamp impact
-    { kind: "stamp", beat: "tictic", from: 0.54, to: 0.96, text: "TIC-TIC", sub: "SLABS MUTATE TO FIT PROGRAMME" },
+    // ── Beat 9: tictic (~20.5s) -> 6 rapid cuts (~3.2s each) ──
+    { kind: "photo", beat: "tictic", from: 0.04, to: 0.26, src: "ai-tictic-section", layout: "full", focus: [0.5, 0.48] },
+    { kind: "video", beat: "tictic", from: 0.26, to: 0.50, src: "vid-tektonik-assemble" },
+    { kind: "stamp", beat: "tictic", from: 0.50, to: 0.68, text: "TIC-TIC", sub: "SLABS MUTATE TO FIT PROGRAMME" },
+    { kind: "photo", beat: "tictic", from: 0.68, to: 0.86, src: "ai-thames-tektonik", layout: "card", side: "left", tilt: -2.0, caption: "Hotel, Club & Crossings" },
 
-    // Beat 10: AI studio desk editorial print
-    { kind: "photo", beat: "painting", from: 0.08, to: 0.94, src: "ai-aa-studio", layout: "card", side: "left", tilt: -2.0, caption: "AA Studio Painting" },
+    // ── Beat 10: painting (~18.3s) -> 5 rapid cuts (~3.5s each) ──
+    { kind: "photo", beat: "painting", from: 0.02, to: 0.26, src: "ai-aa-studio", layout: "full", focus: [0.5, 0.5] },
+    { kind: "stamp", beat: "painting", from: 0.26, to: 0.42, text: "PAINTED", sub: "NO TRADITIONAL BLUEPRINTS" },
+    { kind: "video", beat: "painting", from: 0.42, to: 0.74, src: "vid-acrylic-explode" },
+    { kind: "photo", beat: "painting", from: 0.74, to: 0.98, src: "malevichs-tektonik-painting", layout: "card", side: "right", tilt: 1.6, caption: "Malevich's Tektonik", focus: [0.5, 0.46] },
 
-    // Beat 11: Zaha Hadid's ACTUAL Malevich's Tektonik (1976-77) painting!
-    { kind: "photo", beat: "canvas", from: 0.04, to: 0.96, src: "malevichs-tektonik-painting", layout: "card", side: "right", tilt: 1.2, caption: "Malevich's Tektonik", focus: [0.5, 0.46] },
+    // ── Beat 11: canvas (~19.3s) -> 5 rapid cuts (~3.6s each) ──
+    { kind: "photo", beat: "canvas", from: 0.02, to: 0.34, src: "malevichs-tektonik-painting", layout: "card", side: "left", tilt: -1.2, caption: "Malevich's Tektonik", focus: [0.5, 0.35] },
+    { kind: "video", beat: "canvas", from: 0.34, to: 0.68, src: "vid-acrylic-explode" },
+    { kind: "photo", beat: "canvas", from: 0.68, to: 0.98, src: "malevichs-tektonik-painting", layout: "card", side: "right", tilt: 1.4, caption: "Acrylic on Card · 1976", focus: [0.5, 0.65] },
 
-    // Beat 12: Rem Koolhaas verdict
-    { kind: "person", beat: "orbit", from: 0.04, to: 0.44, name: "Rem Koolhaas", role: "AA Graduation · 1977", photo: "rem-koolhaas" },
-    { kind: "quote", beat: "orbit", from: 0.44, to: 0.96, text: "A planet in her own orbit.", by: "Rem Koolhaas · 1977" },
+    // ── Beat 12: orbit (~13.2s) -> 4 rapid cuts (~3.2s each) ──
+    { kind: "person", beat: "orbit", from: 0.02, to: 0.28, name: "Rem Koolhaas", role: "AA Graduation · 1977", photo: "rem-koolhaas" },
+    { kind: "photo", beat: "orbit", from: 0.28, to: 0.56, src: "ai-planet-orbit", layout: "card", side: "right", tilt: 2.0, caption: "Her Own Orbit" },
+    { kind: "quote", beat: "orbit", from: 0.56, to: 0.96, text: "A planet in her own orbit.", by: "Rem Koolhaas · 1977" },
 
-    // Beat 13: 89 degrees big number + AI 89-degree explosion print
-    { kind: "number", beat: "deg89", from: 0.04, to: 0.44, value: 89, suffix: "°", label: "NO RIGHT ANGLES", sub: "Elia Zenghelis · AA Unit 9", accent: true },
-    { kind: "photo", beat: "deg89", from: 0.46, to: 0.98, src: "ai-89-explosion", layout: "card", side: "right", tilt: 2.0, caption: "The 89° Explosion" },
+    // ── Beat 13: deg89 (~18.8s) -> 6 rapid cuts (~3s each) ──
+    { kind: "person", beat: "deg89", from: 0.02, to: 0.22, name: "Elia Zenghelis", role: "AA Diploma Unit 9 Tutor", photo: "elia-zenghelis" },
+    { kind: "number", beat: "deg89", from: 0.22, to: 0.44, value: 89, suffix: "°", label: "NO RIGHT ANGLES", sub: "Elia Zenghelis · AA Unit 9", accent: true },
+    { kind: "video", beat: "deg89", from: 0.44, to: 0.74, src: "vid-89-shatter" },
+    { kind: "photo", beat: "deg89", from: 0.74, to: 0.98, src: "ai-89-explosion", layout: "card", side: "right", tilt: 2.0, caption: "The 89° Explosion" },
 
-    // Beat 14: Elia Zenghelis staircase quote
-    { kind: "person", beat: "staircase", from: 0.04, to: 0.44, name: "Elia Zenghelis", role: "AA Diploma Unit 9 Tutor", photo: "elia-zenghelis" },
-    { kind: "quote", beat: "staircase", from: 0.44, to: 0.96, text: "We could fix the joinery later. She was right.", by: "Elia Zenghelis" },
+    // ── Beat 14: staircase (~18s) -> 5 rapid cuts (~3.4s each) ──
+    { kind: "photo", beat: "staircase", from: 0.02, to: 0.30, src: "ai-staircase-ceiling", layout: "full", focus: [0.52, 0.48] },
+    { kind: "person", beat: "staircase", from: 0.30, to: 0.54, name: "Elia Zenghelis", role: "On Zaha's Staircases", photo: "elia-zenghelis" },
+    { kind: "photo", beat: "staircase", from: 0.54, to: 0.72, src: "ai-staircase-ceiling", layout: "card", side: "left", tilt: -2.0, caption: "Acute Headroom" },
+    { kind: "quote", beat: "staircase", from: 0.72, to: 0.98, text: "We could fix the joinery later. She was right.", by: "Elia Zenghelis" },
 
-    // Beat 15: Paper Architect decade — Hermitage exhibition photo + UNBUILT stamp
-    { kind: "photo", beat: "paper", from: 0.04, to: 0.50, src: "zaha-hadid-hermitage", layout: "card", side: "left", tilt: -2.0, caption: "Paintings & Models" },
-    { kind: "stamp", beat: "paper", from: 0.52, to: 0.96, text: "UNBUILT", sub: "16 YEARS BEFORE HER FIRST BUILDING" },
+    // ── Beat 15: paper (~20.6s) -> 6 rapid cuts (~3.3s each) ──
+    { kind: "photo", beat: "paper", from: 0.02, to: 0.24, src: "zaha-hadid-young", layout: "card", side: "right", tilt: 2.0, grade: "mono", caption: "London Studio · 1980s", focus: [0.5, 0.22] },
+    { kind: "photo", beat: "paper", from: 0.24, to: 0.48, src: "zaha-hadid-hermitage", layout: "card", side: "left", tilt: -2.0, caption: "Paintings & Models" },
+    { kind: "stamp", beat: "paper", from: 0.48, to: 0.68, text: "UNBUILT", sub: "16 YEARS BEFORE HER FIRST BUILDING" },
+    { kind: "photo", beat: "paper", from: 0.68, to: 0.98, src: "ai-paper-to-concrete", layout: "full", focus: [0.35, 0.5] },
 
-    // Beat 16: Vitra Fire Station (1993) — 3D reveal into full-bleed real photo
-    { kind: "photo", beat: "vitra", from: 0.16, to: 0.96, src: "vitra-fire-station", layout: "full", focus: [0.46, 0.44] },
+    // ── Beat 16: vitra (~19.5s) -> 5 rapid cuts (~3.6s each) ──
+    { kind: "photo", beat: "vitra", from: 0.02, to: 0.26, src: "ai-paper-to-concrete", layout: "card", side: "left", tilt: -1.8, caption: "From Paper to Concrete" },
+    { kind: "video", beat: "vitra", from: 0.26, to: 0.60, src: "vid-vitra-concrete" },
+    { kind: "photo", beat: "vitra", from: 0.60, to: 0.82, src: "vitra-fire-station", layout: "full", focus: [0.46, 0.44] },
+    { kind: "stamp", beat: "vitra", from: 0.82, to: 0.98, text: "BUILT!", sub: "VITRA FIRE STATION · 1993" },
 
-    // Beat 17: Pritzker 2004 + Heydar Aliyev Staircase + Antwerp Port House
-    { kind: "number", beat: "pritzker", from: 0.03, to: 0.36, value: 2004, format: "plain", label: "FIRST WOMAN · PRITZKER PRIZE", sub: "Architecture's highest honor", accent: true },
-    { kind: "photo", beat: "pritzker", from: 0.38, to: 0.68, src: "heydar-aliyev-center", layout: "card", side: "left", tilt: -2.0, caption: "Heydar Aliyev Center" },
-    { kind: "photo", beat: "pritzker", from: 0.70, to: 0.98, src: "zaha-antwerp", layout: "card", side: "right", tilt: 2.0, caption: "Antwerp Port House" },
+    // ── Beat 17: pritzker (~19.1s) -> 5 rapid cuts (~3.6s each) ──
+    { kind: "number", beat: "pritzker", from: 0.02, to: 0.24, value: 2004, format: "plain", label: "FIRST WOMAN · PRITZKER PRIZE", sub: "Architecture's highest honor", accent: true },
+    { kind: "photo", beat: "pritzker", from: 0.24, to: 0.48, src: "heydar-aliyev-center", layout: "card", side: "left", tilt: -2.0, caption: "Heydar Aliyev Center" },
+    { kind: "photo", beat: "pritzker", from: 0.48, to: 0.72, src: "zaha-antwerp", layout: "card", side: "right", tilt: 2.0, caption: "Antwerp Port House" },
+    { kind: "video", beat: "pritzker", from: 0.72, to: 0.98, src: "vid-thames-finale" },
 
-    // Beat 18: Coda — Clean person card + Zaha's quote on painting
-    { kind: "person", beat: "coda", from: 0.04, to: 0.46, name: "Dame Zaha Hadid", role: "1950–2016 · Pritzker Laureate", photo: "zaha-hadid-young" },
-    { kind: "quote", beat: "coda", from: 0.50, to: 0.96, text: "Through painting, we discover more than anticipated.", by: "Zaha Hadid" },
+    // ── Beat 18: coda (~14.6s) -> 4 rapid cuts (~3.4s each) ──
+    { kind: "video", beat: "coda", from: 0.00, to: 0.36, src: "vid-thames-finale" },
+    { kind: "person", beat: "coda", from: 0.36, to: 0.62, name: "Dame Zaha Hadid", role: "1950–2016 · Pritzker Laureate", photo: "zaha-hadid-young" },
+    { kind: "quote", beat: "coda", from: 0.62, to: 0.98, text: "Through painting, we discover more than anticipated.", by: "Zaha Hadid" },
   ],
 };

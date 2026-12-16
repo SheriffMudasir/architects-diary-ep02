@@ -186,5 +186,145 @@
     "license": "Original",
     "license_url": "",
     "source": "original"
+  },
+  {
+    "name": "ai-baghdad-to-london",
+    "file": "ep05/media/ai-baghdad-to-london.jpg",
+    "provider": "ai-editorial",
+    "title": "Baghdad to Bedford Square (AI Editorial)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-malevich-gallery",
+    "file": "ep05/media/ai-malevich-gallery.jpg",
+    "provider": "ai-editorial",
+    "title": "0.10 Exhibition Petrograd 1915 (AI Editorial)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-tictic-section",
+    "file": "ep05/media/ai-tictic-section.jpg",
+    "provider": "ai-editorial",
+    "title": "14-Level Tektonik Section (AI Editorial)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-planet-orbit",
+    "file": "ep05/media/ai-planet-orbit.jpg",
+    "provider": "ai-editorial",
+    "title": "Planet in Her Own Orbit (AI Editorial)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-staircase-ceiling",
+    "file": "ep05/media/ai-staircase-ceiling.jpg",
+    "provider": "ai-editorial",
+    "title": "Diagonal Staircase Cutaway (AI Editorial)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "ai-paper-to-concrete",
+    "file": "ep05/media/ai-paper-to-concrete.jpg",
+    "provider": "ai-editorial",
+    "title": "From Paper to Concrete (AI Editorial)",
+    "creator": "AI Editorial",
+    "license": "Original",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-tektonik-assemble",
+    "file": "ep05/media/vid-tektonik-assemble.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "Tektonik Assembly Over Hungerford Bridge",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-aa-sketchbook",
+    "file": "ep05/media/vid-aa-sketchbook.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "AA Studio Sketchbook Motion",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-suprematism-motion",
+    "file": "ep05/media/vid-suprematism-motion.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "Suprematist Zero-Gravity Motion",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-arkhitekton-extrude",
+    "file": "ep05/media/vid-arkhitekton-extrude.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "Architekton Alpha Extrusion",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-acrylic-explode",
+    "file": "ep05/media/vid-acrylic-explode.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "Acrylic Canvas to 3D Axonometric",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-89-shatter",
+    "file": "ep05/media/vid-89-shatter.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "90° Box Shattering to 89°",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-vitra-concrete",
+    "file": "ep05/media/vid-vitra-concrete.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "Vitra Concrete Cantilever Flight",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
+  },
+  {
+    "name": "vid-thames-finale",
+    "file": "ep05/media/vid-thames-finale.mp4",
+    "provider": "gemini-omni-1.2",
+    "title": "Thames Horizontal Skyscraper Flight",
+    "creator": "Gemini Omni 1.2",
+    "license": "AI Video",
+    "license_url": "",
+    "source": "original"
   }
 ]

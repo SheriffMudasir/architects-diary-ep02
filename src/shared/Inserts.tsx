@@ -70,16 +70,23 @@ export const FullBleed: React.FC<{ actives: Active[]; t: number; ep: string }> =
               <Video
                 src={staticFile(`${ep}/media/${ins.src}.mp4`)}
                 muted
+                loop
                 style={{
                   width: "100%",
                   height: "100%",
                   objectFit: "cover",
                   objectPosition: `${fx * 100}% ${fy * 100}%`,
-                  filter: ins.grade === "mono" ? "grayscale(1) contrast(1.05)" : "sepia(0.18) saturate(0.88) contrast(1.04)",
+                  filter: ins.grade === "mono" ? "grayscale(1) contrast(1.05)" : "sepia(0.12) saturate(0.95) contrast(1.04)",
                 }}
               />
             </Sequence>
-            <AbsoluteFill style={{ background: C.paper, opacity: 0.12, mixBlendMode: "multiply" }} />
+            <AbsoluteFill style={{ background: C.paper, opacity: 0.08, mixBlendMode: "multiply" }} />
+            <AbsoluteFill
+              style={{
+                background: C.paper,
+                clipPath: `inset(0 0 ${interpolate(a.local, [0, 0.42], [0, 100], { ...clamp, easing: Easing.bezier(0.7, 0, 0.2, 1) })}% 0)`,
+              }}
+            />
           </AbsoluteFill>
         );
       }
